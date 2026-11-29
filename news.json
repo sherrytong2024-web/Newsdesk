@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 03:24",
+ "updated": "2026-11-29 09:46",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 46.2
+   "heat": 53.2
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "agg"
     }
    ],
-   "heat": 45.3
+   "heat": 52.2
   },
   {
    "cat": "macro",
@@ -41,7 +41,21 @@
      "t": "sec"
     }
    ],
-   "heat": 43.1
+   "heat": 42.1
+  },
+  {
+   "cat": "macro",
+   "time": "2026-11-29 01:15",
+   "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
+     "t": "agg"
+    }
+   ],
+   "heat": 40.6
   },
   {
    "cat": "macro",
@@ -55,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 38.1
+   "heat": 37.0
   },
   {
    "cat": "macro",
@@ -69,7 +83,7 @@
      "t": "agg"
     }
    ],
-   "heat": 37.9
+   "heat": 36.9
   },
   {
    "cat": "macro",
@@ -83,35 +97,7 @@
      "t": "agg"
     }
    ],
-   "heat": 37.7
-  },
-  {
-   "cat": "macro",
-   "time": "2026-11-27 15:47",
-   "title": "GBP/USD: Pound Has Chances to Close the Week With Moderate Gains",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/gbpusd-pound-has-chances-to-close-the-week-with-moderate-gains-200692412",
-     "t": "agg"
-    }
-   ],
-   "heat": 36.1
-  },
-  {
-   "cat": "macro",
-   "time": "2026-11-26 05:56",
-   "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-   "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 36.0
+   "heat": 36.6
   },
   {
    "cat": "macro",
@@ -129,17 +115,45 @@
   },
   {
    "cat": "macro",
-   "time": "2026-11-28 21:04",
-   "title": "Higher Prices Test Holiday Shoppers",
-   "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. …",
+   "time": "2026-11-27 15:47",
+   "title": "GBP/USD: Pound Has Chances to Close the Week With Moderate Gains",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/gbpusd-pound-has-chances-to-close-the-week-with-moderate-gains-200692412",
+     "t": "agg"
+    }
+   ],
+   "heat": 35.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-11-29 07:40",
+   "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+   "summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
      "t": "sec"
     }
    ],
-   "heat": 22.9
+   "heat": 31.6
+  },
+  {
+   "cat": "macro",
+   "time": "2026-11-29 06:28",
+   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+   "summary": "The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.4
   },
   {
    "cat": "macro",
@@ -153,21 +167,7 @@
      "t": "sec"
     }
    ],
-   "heat": 21.8
-  },
-  {
-   "cat": "macro",
-   "time": "2026-11-28 06:00",
-   "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-   "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 20.4
+   "heat": 28.8
   },
   {
    "cat": "macro",
@@ -181,119 +181,91 @@
      "t": "sec"
     }
    ],
-   "heat": 16.0
+   "heat": 24.0
   },
   {
    "cat": "macro",
-   "time": "2026-11-25 11:20",
-   "title": "Dow, S&P 500, Nasdaq Futures Edge Lower Amid Tech Selloff Ahead Of Key Inflation Data: DELL, AMBA, SOXL, MSTR In Focus -",
-   "summary": "Dow, S&P 500, Nasdaq Futures Edge Lower Amid Tech Selloff Ahead Of Key Inflation Data: DELL, AMBA, SOXL, MSTR In Focus &nbsp;&nbsp; TradingView",
+   "time": "2026-11-28 21:04",
+   "title": "Higher Prices Test Holiday Shoppers",
+   "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. …",
    "srcs": [
     {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZ2xuTlZuWGlaNDh2aWlnTHhmXzNVZ3JHSDdjSjJqX1AxWVNZVHluak9XeGpsbVhMSjZEeGRCYmNHMlFydDdab0RVU2J0NF9VTUEzOGhVbkg4VWhqODZTVVVienVKajAwa2U3dzlxdlpNZkUzWklCS1p4WTZvQXhDMk1KaXRIUmVyV2xXVUxOelNxVFFNTExFTzQ2U21vZmlGei1iWElJNlZlMjJHWGpzVUZ2OEVYNlhQVzJOemtOVm13V1paU0JKMFFCTi1wd2pKSWlsR0NfbVdrWTBGSUI5OGZtYmYwaXA5YkNueEN3YjY3V0dkdF9Mck1neDJHR0VMLUpj?oc=5",
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
      "t": "sec"
     }
    ],
-   "heat": 16.0
+   "heat": 21.9
   },
   {
    "cat": "macro",
-   "time": "2026-11-26 15:35",
-   "title": "Gold Rebounds Despite Inflation Risks",
-   "summary": "",
+   "time": "2026-11-28 06:00",
+   "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+   "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
    "srcs": [
     {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/gold-rebounds-despite-inflation-risks-200692373",
-     "t": "agg"
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+     "t": "sec"
     }
    ],
-   "heat": 14.0
+   "heat": 19.4
   },
   {
    "cat": "sector",
-   "time": "2026-11-28 11:47",
-   "title": "American Airlines Jets Clip Wings, Nvidia Chip Used in China",
-   "summary": "Source: Bloomberg, 5:26",
+   "time": "2026-11-29 09:33",
+   "title": "Netanyahu Offers Unity Deal: WPT: Iran Used Starlink Against US",
+   "summary": "Source: Bloomberg, 5:35",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china",
+     "u": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us",
      "t": "sec"
     }
    ],
-   "heat": 253.4
+   "heat": 232.0
   },
   {
    "cat": "sector",
-   "time": "2026-11-28 11:06",
-   "title": "American Airlines Jets Clip Wings,Nvidia Chip Used in China,More",
-   "summary": "Source: Bloomberg, 5:13",
+   "time": "2026-11-29 08:22",
+   "title": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US",
+   "summary": "Source: Bloomberg, 5:15",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china-more-mwztwk2v",
+     "u": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
      "t": "sec"
     }
    ],
-   "heat": 253.3
+   "heat": 231.8
   },
   {
    "cat": "sector",
-   "time": "2026-11-28 09:04",
-   "title": "Nvidia Chip Used in China, Reuters: US Air Force Hacked, More",
-   "summary": "Source: Bloomberg, 5:30",
+   "time": "2026-11-29 07:25",
+   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-29 07:10",
+   "title": "Netanyahu Offers Unity Deal, WPT: Iran Used Starlink Against US",
+   "summary": "Source: Bloomberg, 4:31",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-chip-used-in-china-reuters-us-air-force-hacked-more",
+     "u": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us-mx10wufr",
      "t": "sec"
     }
    ],
-   "heat": 252.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-27 12:20",
-   "title": "Weekly Must-Read: Jensen Huang’s Exit Tests Nvidia — and the AI Boom",
-   "summary": "Weekly Must-Read: Jensen Huang’s Exit Tests Nvidia — and the AI Boom &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEJCcWFhejR0eXBpbVAtRERoaTVLb3l4RnNxNmctTHdhTFFLcTZFWk5xSTk2UEtqNk9naVhsRTc2RmFZWW9aQmVVdXhTbXNQMUlLQVRkWnRqZ29wUUgzaGd2SzlPX3FYMmRNWkhZeVZrNVl5WGRkc2ZBSzVtaXJ1UGZRSDlWN1l4TEhIZEtvVG1rYVNIQV80MHFwcXNDLVVScFZ0STZEWjFaOUhTQnRVNzN1NlZLUGR0X1pv?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 249.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-24 22:44",
-   "title": "Nasdaq opens 1.6% lower as Nvidia rally fades, AI stocks slide - TradingView",
-   "summary": "Nasdaq opens 1.6% lower as Nvidia rally fades, AI stocks slide &nbsp;&nbsp; TradingView",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0RpNkxIVHV2b1V6T0kzSmMtanphSTFhZUkyaDlIRVpvd3dsTGlIdzd5OVBFWTFNOGdPY2MyRkFtTmxWWjJFRHdZOUVFTkduaUlXSS1UN1NETG1sR1dzNTJ3TG9hWWZJS3ZWak9fNXJzY3VubGp6T1dLajVqZ2o2RzZCeERNeDh1OWpoX0hmN19nd2tjYWxhVFdmNS02Z2hJMHZHc0I5dS1sWEpZQUtTUGJwdm9ZUlR2?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-24 12:39",
-   "title": "Trump Praises Nvidia Chief’s Return",
-   "summary": "Trump Praises Nvidia Chief’s Return &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUhDUV8wMHZKY1RuR1haZW9OUDMxWTBmZ3BXWEp0ZGtEelZDdkRxSFBnc3plam1TMGJyREpfcEpmMEx2N1RjUTJnRkRSWlN5QkpiaGlDdnpaY0ZwZHA1UDU1R25WSHhBbEJNNk5LaXJhUjBHYzZjRzkyRlNQLXMzc2tFUUZyTXlmMElPcllYVG5TR1k?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
+   "heat": 231.6
   },
   {
    "cat": "sector",
@@ -307,7 +279,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.5
+   "heat": 230.4
   },
   {
    "cat": "sector",
@@ -321,7 +293,21 @@
      "t": "sec"
     }
    ],
-   "heat": 247.4
+   "heat": 230.4
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-28 22:06",
+   "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+   "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 230.1
   },
   {
    "cat": "sector",
@@ -335,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.1
+   "heat": 230.0
   },
   {
    "cat": "sector",
@@ -349,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.1
+   "heat": 230.0
   },
   {
    "cat": "sector",
@@ -363,7 +349,21 @@
      "t": "sec"
     }
    ],
-   "heat": 246.9
+   "heat": 229.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-28 20:47",
+   "title": "SA regains investment-grade status from S&P Global Ratings - SABC News",
+   "summary": "SA regains investment-grade status from S&P Global Ratings &nbsp;&nbsp; SABC News",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SWkFyb19xRWxBbWNGYkNMNGgwaEkwTUd1NS1xaXRPU0g0ZDdvRGhITFNjdTNtUFpBQWI3cVZhSlJ3V05tZkszSnFRVFZfZm5EYUhnVHRCWQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 229.8
   },
   {
    "cat": "sector",
@@ -377,7 +377,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.9
+   "heat": 229.8
   },
   {
    "cat": "sector",
@@ -391,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.6
+   "heat": 229.5
   },
   {
    "cat": "sector",
@@ -405,7 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.5
+   "heat": 229.4
   },
   {
    "cat": "stock",
@@ -419,7 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 97.8
+   "heat": 92.7
   },
   {
    "cat": "stock",
@@ -433,21 +433,35 @@
      "t": "sec"
     }
    ],
-   "heat": 92.0
+   "heat": 88.0
   },
   {
    "cat": "stock",
-   "time": "2026-11-27 11:33",
-   "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-   "summary": "Emerging-market stocks posted their biggest weekly gain since June as investors piled back into technology shares following a recent selloff, capping a volatile week across global …",
+   "time": "2026-11-29 09:00",
+   "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+   "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
      "t": "sec"
     }
    ],
-   "heat": 89.4
+   "heat": 83.9
+  },
+  {
+   "cat": "stock",
+   "time": "2026-11-29 08:00",
+   "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+   "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+     "t": "sec"
+    }
+   ],
+   "heat": 83.7
   },
   {
    "cat": "stock",
@@ -461,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 87.1
+   "heat": 82.0
   },
   {
    "cat": "stock",
@@ -475,21 +489,63 @@
      "t": "sec"
     }
    ],
-   "heat": 85.8
+   "heat": 80.7
   },
   {
    "cat": "stock",
-   "time": "2026-11-28 17:30",
-   "title": "Kohl’s CFO Jill Timm sells $325,000 in company stock",
+   "time": "2026-11-29 01:31",
+   "title": "Health in Tech executive sells $10,733 in stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
+     "u": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
      "t": "agg"
     }
    ],
-   "heat": 84.3
+   "heat": 80.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-11-29 00:45",
+   "title": "Angel Oak portfolio manager buys $12,530 in trust stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/angel-oak-portfolio-manager-buys-12530-in-trust-stock-93CH-5054461",
+     "t": "agg"
+    }
+   ],
+   "heat": 80.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-11-29 00:30",
+   "title": "Kaltura officer sells $13,489 in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
+     "t": "agg"
+    }
+   ],
+   "heat": 80.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-11-29 00:15",
+   "title": "Horizon Kinetics buys Texas Pacific Land stock for $367",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
+     "t": "agg"
+    }
+   ],
+   "heat": 80.4
   },
   {
    "cat": "stock",
@@ -503,7 +559,7 @@
      "t": "sec"
     }
    ],
-   "heat": 83.7
+   "heat": 78.7
   },
   {
    "cat": "stock",
@@ -517,21 +573,7 @@
      "t": "sec"
     }
    ],
-   "heat": 83.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-11-27 17:11",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound - AOL.com",
-   "summary": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound &nbsp;&nbsp; AOL.com",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iSU5HMHF0eHBRSkdvZng2N0xGcldHSnd4ZEFmZVlnZFpjMzd1d2JkU1lORGVlUEJWNl8wUjFlTmhGdWhmN1hMdzFqMEZpWVJlcWRoSlZySFVNMjRMb3VodWJPQ0lPTzNaRVhXc2VWeExjWXlQRnlV?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 82.3
+   "heat": 78.0
   },
   {
    "cat": "stock",
@@ -545,35 +587,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-11-27 13:00",
-   "title": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
-   "summary": "Chinese authorities gave markets a boost with a rare midday statement pledging support, sending stocks to their best day in more than two years.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-     "t": "sec"
-    }
-   ],
-   "heat": 81.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-11-27 05:59",
-   "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-   "summary": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-     "t": "sec"
-    }
-   ],
-   "heat": 80.4
+   "heat": 77.0
   },
   {
    "cat": "stock",
@@ -587,7 +601,7 @@
      "t": "sec"
     }
    ],
-   "heat": 80.0
+   "heat": 76.0
   },
   {
    "cat": "stock",
@@ -601,35 +615,7 @@
      "t": "sec"
     }
    ],
-   "heat": 80.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-11-25 01:48",
-   "title": "Best Dividend Stocks to Buy for Dependable Dividend Growth - Kiplinger",
-   "summary": "Best Dividend Stocks to Buy for Dependable Dividend Growth &nbsp;&nbsp; Kiplinger",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHNqVUlGMXB2WDlLU3RlTDBpTDQ0TFZTLTBMWVBoRl9YMURRVml4Sk5EVi1fTVdzb0J4NEpLZXpaRy1wQjVkRi1YeVhHcUJNam8zUnNsbllvandtc3JRUnp2Ymp1TnM5ZEVadFhPNXJJR1pJYkRGT2tTNFJjOTVYWnlaZmxPMXFvc3JMR2IxWjlsQXVyemUwdDl0QzE?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 80.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-11-27 20:47",
-   "title": "Firmer Stocks and Oil Leave the US Dollar Mixed",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/firmer-stocks-and-oil-leave-the-us-dollar-mixed-200692439",
-     "t": "agg"
-    }
-   ],
-   "heat": 24.9
+   "heat": 76.0
   },
   {
    "cat": "global",
@@ -643,7 +629,35 @@
      "t": "sec"
     }
    ],
-   "heat": 23.2
+   "heat": 26.1
+  },
+  {
+   "cat": "global",
+   "time": "2026-11-29 01:12",
+   "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+     "t": "agg"
+    }
+   ],
+   "heat": 24.6
+  },
+  {
+   "cat": "global",
+   "time": "2026-11-27 20:47",
+   "title": "Firmer Stocks and Oil Leave the US Dollar Mixed",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/firmer-stocks-and-oil-leave-the-us-dollar-mixed-200692439",
+     "t": "agg"
+    }
+   ],
+   "heat": 23.8
   },
   {
    "cat": "global",
@@ -657,7 +671,7 @@
      "t": "agg"
     }
    ],
-   "heat": 18.2
+   "heat": 21.2
   },
   {
    "cat": "global",
@@ -671,35 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 17.5
-  },
-  {
-   "cat": "global",
-   "time": "2026-11-28 18:47",
-   "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
-     "t": "agg"
-    }
-   ],
-   "heat": 16.6
-  },
-  {
-   "cat": "global",
-   "time": "2026-11-27 15:08",
-   "title": "The Tech Mesh — Is It Time to Stop Buying US Dollar Dips and Start Selling Rips?",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/the-tech-mesh--is-it-time-to-stop-buying-us-dollar-dips-and-start-selling-rips-200692400",
-     "t": "agg"
-    }
-   ],
-   "heat": 12.0
+   "heat": 20.5
   },
   {
    "cat": "global",
@@ -713,7 +699,7 @@
      "t": "sec"
     }
    ],
-   "heat": 11.7
+   "heat": 10.6
   },
   {
    "cat": "global",
@@ -727,7 +713,7 @@
      "t": "sec"
     }
    ],
-   "heat": 10.1
+   "heat": 9.0
   },
   {
    "cat": "global",
@@ -741,7 +727,7 @@
      "t": "agg"
     }
    ],
-   "heat": 9.8
+   "heat": 8.7
   },
   {
    "cat": "global",
@@ -801,6 +787,20 @@
   },
   {
    "cat": "global",
+   "time": "2026-11-27 15:08",
+   "title": "The Tech Mesh — Is It Time to Stop Buying US Dollar Dips and Start Selling Rips?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/the-tech-mesh--is-it-time-to-stop-buying-us-dollar-dips-and-start-selling-rips-200692400",
+     "t": "agg"
+    }
+   ],
+   "heat": 6.9
+  },
+  {
+   "cat": "global",
    "time": "2026-11-27 16:52",
    "title": "FX Outlook: Green Friday",
    "summary": "",
@@ -811,7 +811,7 @@
      "t": "agg"
     }
    ],
-   "heat": 4.2
+   "heat": 3.2
   },
   {
    "cat": "crypto",
@@ -825,7 +825,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.1
+   "heat": 110.0
   },
   {
    "cat": "crypto",
@@ -839,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 107.9
+   "heat": 102.9
   },
   {
    "cat": "crypto",
@@ -853,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 104.0
+   "heat": 98.9
   },
   {
    "cat": "crypto",
@@ -867,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.6
+   "heat": 98.6
   },
   {
    "cat": "crypto",
@@ -881,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.5
+   "heat": 98.4
   },
   {
    "cat": "crypto",
@@ -895,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.3
+   "heat": 98.2
   },
   {
    "cat": "crypto",
@@ -909,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 90.7
+   "heat": 89.6
   },
   {
    "cat": "crypto",
@@ -923,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 86.9
+   "heat": 85.9
   },
   {
    "cat": "crypto",
@@ -937,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 86.4
+   "heat": 81.3
   },
   {
    "cat": "crypto",
@@ -951,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.8
+   "heat": 70.7
   },
   {
    "cat": "crypto",
@@ -965,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.6
+   "heat": 70.5
   },
   {
    "cat": "crypto",
@@ -979,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.2
+   "heat": 70.2
   },
   {
    "cat": "crypto",
@@ -993,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.1
+   "heat": 70.0
   },
   {
    "cat": "crypto",
@@ -1007,7 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.0
+   "heat": 70.0
   },
   {
    "cat": "crypto",
@@ -1021,7 +1021,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.8
+   "heat": 69.7
   },
   {
    "cat": "sector",
@@ -1035,7 +1035,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.3
+   "heat": 226.2
   }
  ]
 }
