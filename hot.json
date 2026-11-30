@@ -1,33 +1,61 @@
 {
- "updated": "2026-11-30 10:20",
+ "updated": "2026-11-30 20:43",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-11-30 06:00",
-   "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
-   "summary": "The cloud-computing giant is gearing up&nbsp;to sell chips to other companies but must persuade them its silicon is good enough.",
+   "time": "2026-11-30 17:02",
+   "title": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
+   "summary": "MediaTek Inc. is in talks with banks for a syndicated loan of around NT$45 billion ($1.4 billion), according to people familiar with the matter, as Taiwan’s largest semiconductor d…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-backed-ai-chip-designer-mediatek-seeks-1-4-billion-loan",
      "t": "sec"
     }
    ],
-   "heat": 267.3
+   "heat": 311.4
   },
   {
    "cat": "sector",
-   "time": "2026-11-30 04:22",
-   "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
-   "summary": "The Nvidia CEO is heading to Washington.",
+   "time": "2026-11-30 13:46",
+   "title": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
+   "summary": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVNCUktJRnd4b3VNZVpTemxGblgzd3IySFhnQVIzOWVxTlM1TVRVMEpsaDJzNWk3UWFkQ080QnZxRE93Qm1qZmducVZ6TVgxeU5IMElwcUtQdEpKZWw4eVVDbkFBUWJHbnFLQngtRFphSjFpbDJlOWdSUVVBbkVSRmcxWTRUamdtcVZWWW9Td1ZqU1FjZWdCZmp0R2FERzF3WXhVZkZ3ZzJ6ZHdSeDZVbks3QmYwSWZVZVd0Xzl2NkFiUQ?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 259.0
+   "heat": 310.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-30 18:31",
+   "title": "Huang’s Nvidia Comeback Tour, AI Trade Extends Rally, More",
+   "summary": "Source: Bloomberg, 6:11",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-11-30/huang-s-nvidia-comeback-tour-ai-trade-extends-rally-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 307.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-30 15:20",
+   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+   "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 307.1
   },
   {
    "cat": "sector",
@@ -41,7 +69,21 @@
      "t": "sec"
     }
    ],
-   "heat": 252.0
+   "heat": 300.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-24 22:44",
+   "title": "Nasdaq opens 1.6% lower as Nvidia rally fades, AI stocks slide - TradingView",
+   "summary": "Nasdaq opens 1.6% lower as Nvidia rally fades, AI stocks slide &nbsp;&nbsp; TradingView",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0RpNkxIVHV2b1V6T0kzSmMtanphSTFhZUkyaDlIRVpvd3dsTGlIdzd5OVBFWTFNOGdPY2MyRkFtTmxWWjJFRHdZOUVFTkduaUlXSS1UN1NETG1sR1dzNTJ3TG9hWWZJS3ZWak9fNXJzY3VubGp6T1dLajVqZ2o2RzZCeERNeDh1OWpoX0hmN19nd2tjYWxhVFdmNS02Z2hJMHZHc0I5dS1sWEpZQUtTUGJwdm9ZUlR2?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 300.0
   },
   {
    "cat": "sector",
@@ -55,12 +97,12 @@
      "t": "sec"
     }
    ],
-   "heat": 252.0
+   "heat": 300.0
   },
   {
    "cat": "sector",
-   "time": "2026-11-30 07:03",
-   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "time": "2026-11-30 17:51",
+   "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
    "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
    "srcs": [
     {
@@ -69,77 +111,35 @@
      "t": "sec"
     }
    ],
-   "heat": 247.5
+   "heat": 291.5
   },
   {
    "cat": "sector",
-   "time": "2026-11-30 06:01",
-   "title": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
-   "summary": "Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
+   "time": "2026-11-30 15:41",
+   "title": "Commentary: AI’s Weak Link Is Infrastructure, Not Chips",
+   "summary": "Commentary: AI’s Weak Link Is Infrastructure, Not Chips &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnNRcDB5MEdMWjQ1SV9qZ1hPSHQyR2doVHlDaGxnQTFPX29nNnEwdlNSVzJVYmxGVkkyZGk2V3Vqc2t0cUtCMEVsb0p0QlFTSjhBUkZYekdXdEhIemJvUy14SlY4TzNoN3Y0WVFjUGM2djJnT2xrdFN1Z1U4M1Q0ZzlDSzhtVURzUzM4dEhvWmdBZGhYZ1FSN20wUlhGZzJNb1JkZ0piNVhvTms?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 247.3
+   "heat": 291.2
   },
   {
    "cat": "sector",
-   "time": "2026-11-27 17:53",
-   "title": "FX Daily: From Petrodollars to Chip US Dollars, Wall Street’s Currency Shift",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/fx-daily-from-petrodollars-to-chip-us-dollars-wall-streets-currency-shift-200692419",
-     "t": "agg"
-    }
-   ],
-   "heat": 238.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-30 10:19",
-   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+   "time": "2026-11-30 20:28",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
      "t": "sec"
     }
    ],
-   "heat": 236.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-30 09:47",
-   "title": "Spain Conservatives Defeat Sanchez, Huang Faces Hearings, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-11-30/spain-conservatives-defeat-sanchez-huang-faces-hearings-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 235.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-30 09:40",
-   "title": "China's factory activity expectedly contracts for a second month in November",
-   "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 235.9
+   "heat": 284.0
   }
  ]
 }
