@@ -1,6 +1,34 @@
 {
- "updated": "2026-11-30 03:45",
+ "updated": "2026-11-30 10:20",
  "items": [
+  {
+   "cat": "sector",
+   "time": "2026-11-30 06:00",
+   "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+   "summary": "The cloud-computing giant is gearing up&nbsp;to sell chips to other companies but must persuade them its silicon is good enough.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-30 04:22",
+   "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+   "summary": "The Nvidia CEO is heading to Washington.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 259.0
+  },
   {
    "cat": "sector",
    "time": "2026-11-27 12:20",
@@ -13,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 248.0
+   "heat": 252.0
   },
   {
    "cat": "sector",
@@ -27,119 +55,91 @@
      "t": "sec"
     }
    ],
-   "heat": 248.0
+   "heat": 252.0
   },
   {
    "cat": "sector",
-   "time": "2026-11-23 07:33",
-   "title": "Cover Story: Jensen Huang’s Exit Tests Nvidia — and the AI Boom",
-   "summary": "Cover Story: Jensen Huang’s Exit Tests Nvidia — and the AI Boom &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnlCYUNtVUJWTTBNOHlZcFNvY1ItS1hHLTlqdmk0N2hYY3gySVVMMVRMcDdjVDRHS0lmM3JTVXItZjZFczBIenp5ZGR5UmVGX3JvblplVHVFY3M5aGdCVzdMczI1ZnpzMGs5enlyYnZmU0JfY1RFYjAtbUV2Y2tmajR6MnlBMGlMbk1JQ0Z4Z2xqOFJONjE3SXFCRFpzS0tIQXNLYjAwUmpObUN6STV3dTVNdFU?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-30 02:46",
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "time": "2026-11-30 07:03",
+   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+     "u": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
      "t": "sec"
     }
    ],
-   "heat": 239.8
+   "heat": 247.5
   },
   {
    "cat": "sector",
-   "time": "2026-11-30 01:36",
-   "title": "Holiday Box Office, Leadership In Time of AI",
-   "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from…",
+   "time": "2026-11-30 06:01",
+   "title": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+   "summary": "Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
      "t": "sec"
     }
    ],
-   "heat": 239.6
+   "heat": 247.3
   },
   {
    "cat": "sector",
-   "time": "2026-11-29 21:00",
-   "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
-   "summary": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
+   "time": "2026-11-27 17:53",
+   "title": "FX Daily: From Petrodollars to Chip US Dollars, Wall Street’s Currency Shift",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/fx-daily-from-petrodollars-to-chip-us-dollars-wall-streets-currency-shift-200692419",
+     "t": "agg"
+    }
+   ],
+   "heat": 238.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-30 10:19",
+   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+     "u": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
      "t": "sec"
     }
    ],
-   "heat": 238.9
+   "heat": 236.0
   },
   {
    "cat": "sector",
-   "time": "2026-11-29 20:59",
-   "title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
-   "summary": "Czech President Petr Pavel said he views Defense Minister Jaromir Zuna’s actions as “destructive” and damaging to the country.",
+   "time": "2026-11-30 09:47",
+   "title": "Spain Conservatives Defeat Sanchez, Huang Faces Hearings, More",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-11-30/spain-conservatives-defeat-sanchez-huang-faces-hearings-more",
      "t": "sec"
     }
    ],
-   "heat": 238.9
+   "heat": 235.9
   },
   {
    "cat": "sector",
-   "time": "2026-11-29 20:12",
-   "title": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
-   "summary": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
-     "t": "sec"
-    }
-   ],
-   "heat": 238.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-29 20:06",
-   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "summary": "The Iran war and disagreements over production capacity threaten another difficult year for OPEC+, as the rival U.S. continues to gain market share.",
+   "time": "2026-11-30 09:40",
+   "title": "China's factory activity expectedly contracts for a second month in November",
+   "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+     "u": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
      "t": "sec"
     }
    ],
-   "heat": 238.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-29 19:50",
-   "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
-   "summary": "He co-wrote the lyrics for \"Fun, Fun, Fun,\" \"I Get Around,\" \"Good Vibrations\" and many other classic songs that remain embedded in American popular culture.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 238.7
+   "heat": 235.9
   }
  ]
 }
