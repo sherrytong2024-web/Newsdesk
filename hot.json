@@ -1,79 +1,79 @@
 {
- "updated": "2026-12-02 08:48",
+ "updated": "2026-12-03 09:23",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-02 07:31",
-   "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
-   "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Institute for Adv…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-01/the-close-12-1-2026-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 295.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-02 07:20",
-   "title": "Alondra Nelson on Jensen Huang Testimony, AI Regulation",
-   "summary": "Alondra Nelson, a Professor at the Institute for Advanced Study and a member of the UN’s Advisory Body on AI, discusses Washington’s growing influence over Nvidia and other technol…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 295.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-02 06:15",
-   "title": "Royal Bank of Canada (RY) Weighs Leaving Its Toronto Home After Decades",
-   "summary": "Plus: Nvidia CEO says affair didn’t compromise US security",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/newsletters/2026-12-01/royal-bank-of-canada-ry-weighs-leaving-its-toronto-home-after-decades",
-     "t": "sec"
-    }
-   ],
-   "heat": 295.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-02 06:05",
-   "title": "Ross Gerber Says AI Demand Will Keep Nvidia's Outlook Strong",
-   "summary": "Ross Gerber, president and CEO of Gerber Kawasaki Wealth and Investment Management, says he does not expect the congressional inquiry into Nvidia CEO Jensen Huang to lead to any ac…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 295.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-02 03:51",
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+   "time": "2026-12-03 09:21",
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+     "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
      "t": "sec"
     }
    ],
-   "heat": 295.2
+   "heat": 272.0
   },
   {
    "cat": "sector",
-   "time": "2026-11-30 13:46",
+   "time": "2026-12-03 08:55",
+   "title": "Alleged Chinese Spy Asked Huang for an Nvidia Job, Lawmaker Says",
+   "summary": "Alice Huang, the former Megaspeed International executive who had an affair with Nvidia Corp. Chief Executive Officer Jensen Huang, had at one point asked the CEO for a government …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 271.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-03 07:14",
+   "title": "Bloomberg Businessweek Daily: Nvidia Chip Curbs (Podcast)",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-02/bloomberg-businessweek-daily-nvidia-chip-curbs-podcast",
+     "t": "sec"
+    }
+   ],
+   "heat": 271.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-03 06:34",
+   "title": "Former NEC Director on Nvidia Testimony, Buffett’s Legacy",
+   "summary": "Gene Sperling challenged Jensen Huang’s argument that restricting chip access could help Chinese competitors such as Huawei build their own technology and standards. Sperling said …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-02/former-nec-director-on-nvidia-testimony-warren-buffett-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 271.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-02 21:47",
+   "title": "Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+   "summary": "Nvidia Corp. General Counsel Tim Teter’s testimony to House committee leaders on Wednesday contradicted parts of what Chief Executive Officer Jensen Huang said the previous day, ac…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+     "t": "sec"
+    }
+   ],
+   "heat": 270.1
+  },
+  {
+   "cat": "sector",
+   "time": "2026-11-30 11:46",
    "title": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
    "summary": "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens &nbsp;&nbsp; Caixin Global",
    "srcs": [
@@ -83,35 +83,21 @@
      "t": "sec"
     }
    ],
-   "heat": 288.8
+   "heat": 264.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-02 05:17",
-   "title": "Marvell Gives Sales Forecast That Disappoints Investors",
-   "summary": "Marvell Technology Inc. gave a forecast for sales in the current quarter that fell short of the highest analysts’ estimates, signaling demand for AI chips may not be as strong as i…",
+   "time": "2026-12-03 00:52",
+   "title": "Tesla scraps AI4.5 chip plan, eyes robot chips for cars- The Information",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/tesla-scraps-ai45-chip-plan-eyes-robot-chips-for-cars-the-information-93CH-5062995",
+     "t": "agg"
     }
    ],
-   "heat": 271.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-02 02:37",
-   "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-   "summary": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.0
+   "heat": 244.6
   },
   {
    "cat": "sector",
@@ -125,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 267.6
+   "heat": 240.0
   },
   {
    "cat": "sector",
@@ -139,7 +125,21 @@
      "t": "sec"
     }
    ],
-   "heat": 265.1
+   "heat": 240.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-03 08:34",
+   "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+   "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.9
   }
  ]
 }
