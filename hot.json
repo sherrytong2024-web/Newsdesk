@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 22:57",
+ "updated": "2026-12-06 06:09",
  "items": [
   {
    "cat": "sector",
@@ -13,21 +13,7 @@
      "t": "sec"
     }
    ],
-   "heat": 334.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 09:49",
-   "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
-   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often pers…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
-     "t": "sec"
-    }
-   ],
-   "heat": 333.8
+   "heat": 313.5
   },
   {
    "cat": "sector",
@@ -41,21 +27,21 @@
      "t": "sec"
     }
    ],
-   "heat": 328.0
+   "heat": 308.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-05 21:52",
-   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+   "time": "2026-12-06 03:16",
+   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "u": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
      "t": "sec"
     }
    ],
-   "heat": 327.8
+   "heat": 307.5
   },
   {
    "cat": "sector",
@@ -69,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 327.5
+   "heat": 306.3
   },
   {
    "cat": "sector",
@@ -83,63 +69,77 @@
      "t": "sec"
     }
    ],
-   "heat": 327.4
+   "heat": 306.2
   },
   {
    "cat": "sector",
-   "time": "2026-12-05 11:17",
-   "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
-   "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony…",
+   "time": "2026-12-05 08:09",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
      "t": "sec"
     }
    ],
-   "heat": 326.1
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 08:18",
-   "title": "Report: China Used AI to Hack Agencies,Nvidia Delays 10-Q Filing",
-   "summary": "Source: Bloomberg, 6:09",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-05/report-china-used-ai-to-hack-agencies-nvidia-delays-10-q-filing",
-     "t": "sec"
-    }
-   ],
-   "heat": 325.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 07:20",
-   "title": "Report: China Used AI to Hack US Agencies, Nvidia Delays 10-Q",
-   "summary": "Source: Bloomberg, 5:38",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/report-china-used-ai-to-hack-us-agencies-nvidia-delays-10-q-mx9lwt8d",
-     "t": "sec"
-    }
-   ],
-   "heat": 325.4
+   "heat": 304.3
   },
   {
    "cat": "sector",
    "time": "2026-12-05 06:49",
-   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+     "u": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
      "t": "sec"
     }
    ],
-   "heat": 325.3
+   "heat": 304.1
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 21:15",
+   "title": "Trump’s Defense Vision Meets a Divided Congress",
+   "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in t…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 294.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-02 14:26",
+   "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+   "summary": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BCN3VKVnBfUl9ZQVNuNDVZeWtzcEtibVVfbV9fbkx4LXhrb0k4MG1CMHU1UjBXRFBmbHdlNHpBcTN2TTJfQkZ3aV8tcFdJYXlEdlliYXdvd0poUEZSZFhmSDZKeHI2eEdNZGZNbnFHOXZhdG9rRXVycTZ2SEN2UXdSTzJIVkl5VUlRMGljZjZpVk9YX0tSYVZNSWl0YlZ1SXJ2b1V6bmZnNzNDWV9tcTRn?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 288.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-01 06:30",
+   "title": "S&P 500 gains 0.65% to 7,344.73 as Nasdaq jumps 1.45% on chip rally - CEO Economy",
+   "summary": "S&P 500 gains 0.65% to 7,344.73 as Nasdaq jumps 1.45% on chip rally &nbsp;&nbsp; CEO Economy",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1U3Y3ZkZabDV3MVdLem0tRF9INFhNYkZsaVZsNEFmOXp5cFYxT1F4eTQtYy1HSW41R0EtLXJESllHN295WllCOEk4bHNNTUdpN1dlZTVPSm9DbExQZVIyWWo1dHhwTkYzeFNn?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 288.0
   }
  ]
 }
