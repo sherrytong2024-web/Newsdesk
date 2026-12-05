@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 06:16",
+ "updated": "2026-12-05 13:28",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "sec"
     }
    ],
-   "heat": 63.8
+   "heat": 46.6
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.9
+   "heat": 45.7
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "agg"
     }
    ],
-   "heat": 57.3
+   "heat": 44.1
   },
   {
    "cat": "macro",
@@ -55,91 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 57.3
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-04 07:49",
-   "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-   "summary": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-     "t": "sec"
-    }
-   ],
-   "heat": 56.3
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-05 05:28",
-   "title": "Stock Movers: Ulta Beauty, Nvidia, Strategy (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-ulta-beauty-nvidia-strategy-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 47.9
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-05 04:07",
-   "title": "Week Ahead: Strategy, Adobe, and Costco (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/week-ahead-strategy-adobe-and-costco-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 47.6
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-04 05:33",
-   "title": "Best 1-Year CD rates of December 2026: Up to 4.85% APY",
-   "summary": "Grow your savings in just 12 months with these top CDs.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/select/best-1-year-cds/",
-     "t": "sec"
-    }
-   ],
-   "heat": 43.9
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-04 13:32",
-   "title": "US Dollar Breaks Higher as Services Activity Accelerates Ahead of NFP",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/us-dollar-breaks-higher-as-services-activity-accelerates-ahead-of-nfp-200692890",
-     "t": "agg"
-    }
-   ],
-   "heat": 43.2
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-01 17:50",
-   "title": "China to Let Banks, Borrowers Negotiate Loan Penalty Rates",
-   "summary": "China to Let Banks, Borrowers Negotiate Loan Penalty Rates &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWtsY3pQUll0eVJHdk1pMFpXNmVUa25zbTczcWNKTTBtak9YNjhZVkVvb0NmZUZ4YUhtVXJjY1NpZ2RxOHhLc1FzbE9OQnlZR2lZY28xcnVOd280ajFsWXd6ZXlDckhONHJrSGprVlh2SS16NFo1bU8wYVpOY0thN01MU0tlYkQyclBuYWp6SDVwQkJIcHhtU2Fkd3dWMndFOE9SeGowdmZsZUZJZmVEak1B?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 40.0
+   "heat": 44.1
   },
   {
    "cat": "macro",
@@ -153,21 +69,35 @@
      "t": "sec"
     }
    ],
-   "heat": 39.9
+   "heat": 34.7
   },
   {
    "cat": "macro",
-   "time": "2026-12-05 04:03",
-   "title": "Bloomberg Daybreak Weekend: Fed Decision Preview (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-04 05:33",
+   "title": "Best 1-Year CD rates of December 2026: Up to 4.85% APY",
+   "summary": "Grow your savings in just 12 months with these top CDs.",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/bloomberg-daybreak-weekend-fed-decision-preview-podcast",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/select/best-1-year-cds/",
      "t": "sec"
     }
    ],
-   "heat": 39.6
+   "heat": 30.7
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 13:32",
+   "title": "US Dollar Breaks Higher as Services Activity Accelerates Ahead of NFP",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/us-dollar-breaks-higher-as-services-activity-accelerates-ahead-of-nfp-200692890",
+     "t": "agg"
+    }
+   ],
+   "heat": 30.0
   },
   {
    "cat": "macro",
@@ -181,21 +111,77 @@
      "t": "agg"
     }
    ],
-   "heat": 33.3
+   "heat": 28.1
   },
   {
    "cat": "macro",
-   "time": "2026-12-05 05:42",
-   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-   "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+   "time": "2026-12-01 17:50",
+   "title": "China to Let Banks, Borrowers Negotiate Loan Penalty Rates",
+   "summary": "China to Let Banks, Borrowers Negotiate Loan Penalty Rates &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWtsY3pQUll0eVJHdk1pMFpXNmVUa25zbTczcWNKTTBtak9YNjhZVkVvb0NmZUZ4YUhtVXJjY1NpZ2RxOHhLc1FzbE9OQnlZR2lZY28xcnVOd280ajFsWXd6ZXlDckhONHJrSGprVlh2SS16NFo1bU8wYVpOY0thN01MU0tlYkQyclBuYWp6SDVwQkJIcHhtU2Fkd3dWMndFOE9SeGowdmZsZUZJZmVEak1B?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 19.9
+   "heat": 28.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-11-30 16:00",
+   "title": "Why US markets, Dow Jones are down today: Nasdaq, S&P 500 trade lower as AI stocks steady; focus on Fed ra - The Economi",
+   "summary": "Why US markets, Dow Jones are down today: Nasdaq, S&P 500 trade lower as AI stocks steady; focus on Fed ra &nbsp;&nbsp; The Economic Times",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOc1U4SVp4by1vaU9YWGo2QjdVanNCanRiaElmYkI1Z09ITFIzQWR2REdOVFJBX3MyOTJUR0FtMUQ5XzVLeE1OZnBveEpRT0ZvdllHRTJqVlZYaXpUdnVFN0R0OFhvd0JPNnpGYm13RVU2eUhfUk90b24zWkdDd0x2ZUNmQnZaYjVUbmZzTEZ6LTV1cmU5aGJ5bDMxcVJiX19zNW1lRm9MS2pzbmcxSy1kTDR0SlRZMnpNWm56QlZXSnZ6blNCSEFBX2xNVjBxVEJ4bGtBWHdwWGl1Tk0xMERUOERPM19ybjd2R1JxM3lfS09UUlpXWVBGdVlGTnlzS0I3LXAtN0dfNmo4cjlKc2doU0Q3azFCTVMx0gGeAkFVX3lxTE9RRFZ4RjZhSTJxbEVrNVNSRWFOSW9EZ3E1SWRKUldMY0ptdU9XbHhsMUo4QkZWX0M3TGhnZTMyeGYzTVdweTZxOEVTbE8tZ3VibTZiM3VEUFhYMTh5WldDSGFmYWx5Wk5lQkYxby1YRGJXUWQzdjFWTEJJOHVyVm1lUnpqMEdEZ0NIMnBtSEVGTExGbk1Ic00tQm4tTXNpOENrUUZzNGk2blY1QXZwdHVhRFVQSU9lSWNuclVpZVhRd0t3WDcxc2dZdS0zS2U3bjJUcXg1SVhUVFJHVnVFbVFDN0tTdFl1MFZLMGhoMWtSTVp3clExdG82bGRxNmFjd3JXRloyM3M5S1ptMmFHQVBUU3ZOanRFUWluZmtpX2c?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 28.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 06:58",
+   "title": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场",
+   "summary": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIcGR3NW5Wa2lyTDNDeFpXaUF1RnliQS1hbXpoLTFDTmpYTzNHbWZrSWFYQk1IMUMwTnZfdEFHS0t1dDBQdDZyUQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 18.9
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 18:01",
+   "title": "18:01:28 财联社12月4日电，经合组织预计美联储还将加息两次，随后将于2028年降息。",
+   "summary": "18:01:28 财联社12月4日电，经合组织预计美联储还将加息两次，随后将于2028年降息。 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSYzlyWGFCUzFhYU55OHhqX0l1SGRmbEFNSnhBcHducl91SGRiS1d6UmozTUxma1ViUWZRTV91WU1MTGExY20wVQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 16.8
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 14:06",
+   "title": "SMBC日兴证券策略师Rinto Maruyama表示，投资者应警惕日本央行和美联储12月议息会议之间再次进行汇率干预的风险。",
+   "summary": "SMBC日兴证券策略师Rinto Maruyama表示，投资者应警惕日本央行和美联储12月议息会议之间再次进行汇率干预的风险。 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yVXd1b0FXd1BQZEVHeHJXZ2VrNlZXM3hXREYybUVKZjNiX2NSeEtBYnFkaTI5djlLd2FaWmR2RUt3UnBfdDRLMA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 16.1
   },
   {
    "cat": "macro",
@@ -209,7 +195,35 @@
      "t": "sec"
     }
    ],
-   "heat": 19.8
+   "heat": 14.6
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-05 03:28",
+   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+   "summary": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 14.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 09:49",
+   "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often pers…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 335.4
   },
   {
    "cat": "sector",
@@ -223,91 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 307.1
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 00:10",
-   "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
-   "summary": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiet…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
-     "t": "sec"
-    }
-   ],
-   "heat": 307.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 06:14",
-   "title": "Nvidia says quarterly earnings filing will be delayed",
-   "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 304.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 06:04",
-   "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
-   "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&amp;A on Tuesday, Dec…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
-     "t": "sec"
-    }
-   ],
-   "heat": 304.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 04:56",
-   "title": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says",
-   "summary": "Nvidia Corp. CEO Jensen Huang held a high-level security clearance that ended in November, a senior lawmaker said Friday, a status that would have required disclosing his close rel…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
-     "t": "sec"
-    }
-   ],
-   "heat": 303.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-04 20:26",
-   "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-   "summary": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-     "t": "sec"
-    }
-   ],
-   "heat": 302.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-04 21:57",
-   "title": "NVIDIA delays quarterly filing amid Huang probe and control failures",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157",
-     "t": "agg"
-    }
-   ],
-   "heat": 300.6
+   "heat": 333.9
   },
   {
    "cat": "sector",
@@ -321,91 +251,175 @@
      "t": "sec"
     }
    ],
+   "heat": 328.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 11:17",
+   "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+   "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+     "t": "sec"
+    }
+   ],
+   "heat": 327.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 11:02",
+   "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+   "summary": "Highlights of the transcript from Nvidia CEO Jensen Huang's closed-door House testimony",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 327.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 08:18",
+   "title": "Report: China Used AI to Hack Agencies,Nvidia Delays 10-Q Filing",
+   "summary": "Source: Bloomberg, 6:09",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-05/report-china-used-ai-to-hack-agencies-nvidia-delays-10-q-filing",
+     "t": "sec"
+    }
+   ],
+   "heat": 327.1
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 07:20",
+   "title": "Report: China Used AI to Hack US Agencies, Nvidia Delays 10-Q",
+   "summary": "Source: Bloomberg, 5:38",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-04/report-china-used-ai-to-hack-us-agencies-nvidia-delays-10-q-mx9lwt8d",
+     "t": "sec"
+    }
+   ],
+   "heat": 327.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 06:49",
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 326.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 06:41",
+   "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+     "t": "sec"
+    }
+   ],
+   "heat": 326.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 06:04",
+   "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+   "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&amp;A on Tuesday, Dec…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+     "t": "sec"
+    }
+   ],
+   "heat": 326.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 05:54",
+   "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+   "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive O…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+     "t": "sec"
+    }
+   ],
+   "heat": 326.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-05 04:56",
+   "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 326.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-04 20:26",
+   "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+   "summary": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+     "t": "sec"
+    }
+   ],
+   "heat": 325.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-02 14:26",
+   "title": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips",
+   "summary": "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BCN3VKVnBfUl9ZQVNuNDVZeWtzcEtibVVfbV9fbkx4LXhrb0k4MG1CMHU1UjBXRFBmbHdlNHpBcTN2TTJfQkZ3aV8tcFdJYXlEdlliYXdvd0poUEZSZFhmSDZKeHI2eEdNZGZNbnFHOXZhdG9rRXVycTZ2SEN2UXdSTzJIVkl5VUlRMGljZjZpVk9YX0tSYVZNSWl0YlZ1SXJ2b1V6bmZnNzNDWV9tcTRn?oc=5",
+     "t": "sec"
+    }
+   ],
    "heat": 300.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-02 16:00",
-   "title": "Market Movers blog: Nvidia plummets more than 3% as Jensen Huang fails to impress US Congress - Investment Week",
-   "summary": "Market Movers blog: Nvidia plummets more than 3% as Jensen Huang fails to impress US Congress &nbsp;&nbsp; Investment Week",
+   "time": "2026-12-01 06:30",
+   "title": "S&P 500 gains 0.65% to 7,344.73 as Nasdaq jumps 1.45% on chip rally - CEO Economy",
+   "summary": "S&P 500 gains 0.65% to 7,344.73 as Nasdaq jumps 1.45% on chip rally &nbsp;&nbsp; CEO Economy",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1U3Y3ZkZabDV3MVdLem0tRF9INFhNYkZsaVZsNEFmOXp5cFYxT1F4eTQtYy1HSW41R0EtLXJESllHN295WllCOEk4bHNNTUdpN1dlZTVPSm9DbExQZVIyWWo1dHhwTkYzeFNn?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 296.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 05:44",
-   "title": "AI Sex Dolls and the Future of Human Intimacy",
-   "summary": "Description: AI-powered sex dolls are a growing, multi-billion dollar business. But what does it mean to love something built from algorithms and silicone? And what is the cost of …",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 291.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 05:39",
-   "title": "Gary Vaynerchuck on His Latest Investment",
-   "summary": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg’s Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy.…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 291.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 05:28",
-   "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
-   "summary": "President Keiko Fujimori is ramping up cash handouts to Peruvian families hit by El Niño and soaring energy costs.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
-     "t": "sec"
-    }
-   ],
-   "heat": 291.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 05:28",
-   "title": "Danantara Indonesia and Stonepeak Sign MoU to Expand Infrastructure Investment in Indonesia",
-   "summary": "Danantara Indonesia and Stonepeak Sign MoU to Expand Infrastructure Investment in Indonesia &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORk9tTFFPQWRZWlpVTmhwZWFKYzN5Z1RLcWx6NnBSTjNrRG1JZjJZVVdnaDR1TmZjV2xwRXV2SGRhNXpWQ2syNTFoTWlZQXdxZTRfWW9DMFVwV2xhQUJqa3JtcnJNNDM5WVl3c0ppWFVIX0pMRHR6cmp1X1BteUZBaUhHX204SlZvTWtzejh4eEp1X2Nkd2JVVUl1b2cyd0xLR0FLTVU5aTFQeHY1YVhsUVJLQ0djaUJhZXd3Q1l4T2J1eWRHb3VTY1lwdk9uX1pZNFdiUGJhbW1iQ3pCODNz?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 291.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 05:28",
-   "title": "Bitcoin faces a race against time to prepare for quantum threat",
-   "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 291.9
+   "heat": 300.0
   },
   {
    "cat": "stock",
@@ -419,49 +433,49 @@
      "t": "sec"
     }
    ],
-   "heat": 87.3
+   "heat": 94.1
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 05:29",
-   "title": "You Want to Be a Buyer in This Market, Tengler Says",
-   "summary": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.9
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 05:15",
-   "title": "Stocks Close Lower, Report: China Used AI to Hack US Agencies",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-05 06:55",
+   "title": "Stock Movers: Nvidia, Anthropic, Salesforce (Podcast)",
+   "summary": "Source: Bloomberg, 4:47",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/stocks-close-lower-report-china-used-ai-to-hack-us-agencies",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-nvidia-anthropic-salesforce-podcast",
      "t": "sec"
     }
    ],
-   "heat": 71.8
+   "heat": 78.9
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 04:22",
-   "title": "Stock Movers: Nvidia, Anthropic, Ulta Beauty (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-05 06:30",
+   "title": "S&P 500 drops 1.47% as Nasdaq falls 2.37% and chip stocks tumble - CEO Economy",
+   "summary": "S&P 500 drops 1.47% as Nasdaq falls 2.37% and chip stocks tumble &nbsp;&nbsp; CEO Economy",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-nvidia-anthropic-ulta-beauty-podcast",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qTmlqaXRKaTltRTREbUs5Wlhtd0lrcGNFY1FXZ0NmYkhNR2plZGFHTVpqMjI3Xy04c1B2N0NUUU1IUG4zeFhyc2ducmZSTFRraFRjZG9ueE1lLU10Z1BNaThYTTdOVkxoSm9R?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 71.7
+   "heat": 78.8
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-05 05:25",
+   "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+   "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 78.7
   },
   {
    "cat": "stock",
@@ -475,35 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 02:04",
-   "title": "Downside Surprise for Jobs, Stocks Slide on Tech Worries, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/downside-surprise-for-jobs-stocks-slide-on-tech-worries-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.3
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 01:01",
-   "title": "Ed Yardeni Says S&P 500, Nasdaq Correction Bottomed On November 20, Sees Earnings Growing As Economy Expands - Stocktwit",
-   "summary": "Ed Yardeni Says S&P 500, Nasdaq Correction Bottomed On November 20, Sees Earnings Growing As Economy Expands &nbsp;&nbsp; Stocktwits",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMUpWbWR0ZnJZZnRURjB3eGh2QkNSTU16a1dQaDJRNTlPdnNPSVpzQWRsd2ZNZ0FWQVJLREU3VjBsYmxiR0lTN3ZNVEdKaUxaemRoamhwR19tZWVzcU5WaDdRWDJWTkcxNFZrbG1IdGdhVHZuczlTNVFUM1FkNjV2eGthcTZOWWRfLUwyNXFnN1BjeUtLXzZiWGlNLTdDel9Ma1lZVTdRSVFCMnVLM20yN1pLanJ3cVFRNVZxWVpwMmp2SThZbTN1RzcwY0N0dS1hYjF1MFBkVjR2XzZ2OEFaWkI0M0FnbGtUQnpTY0JSUU1ZUVZSYWxYYnVRMzRGdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.1
+   "heat": 78.4
   },
   {
    "cat": "stock",
@@ -517,35 +503,91 @@
      "t": "sec"
     }
    ],
-   "heat": 70.6
+   "heat": 77.4
   },
   {
    "cat": "stock",
-   "time": "2026-12-04 22:01",
-   "title": "Editas Medicine CEO sells $11,220 in company stock",
+   "time": "2026-12-05 05:16",
+   "title": "Docler Holding buys $1.6 million of Playboy stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/editas-medicine-ceo-sells-11220-in-company-stock-93CH-5068164",
+     "u": "https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
      "t": "agg"
     }
    ],
-   "heat": 68.6
+   "heat": 76.6
   },
   {
    "cat": "stock",
-   "time": "2026-12-04 22:00",
-   "title": "Molina Healthcare director Ronna Romney sells $48,000 in stock",
+   "time": "2026-12-05 05:16",
+   "title": "Chime co-founder Ryan King sells $12.5M in stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/molina-healthcare-director-ronna-romney-sells-48000-in-stock-93CH-5068163",
+     "u": "https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
      "t": "agg"
     }
    ],
-   "heat": 68.6
+   "heat": 76.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-05 05:01",
+   "title": "Fair Isaac executive sells nearly $6M in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/fair-isaac-executive-sells-nearly-6m-in-company-stock-93CH-5068593",
+     "t": "agg"
+    }
+   ],
+   "heat": 76.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-05 05:00",
+   "title": "Axon Enterprise director Jeri Williams sells $75,672 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/axon-enterprise-director-jeri-williams-sells-75672-in-stock-93CH-5068591",
+     "t": "agg"
+    }
+   ],
+   "heat": 76.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-05 04:46",
+   "title": "Beta Technologies CEO Kyle Clark sells $836,000 in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-836000-in-common-stock-93CH-5068579",
+     "t": "agg"
+    }
+   ],
+   "heat": 76.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-05 04:45",
+   "title": "Major shareholder buys $59,516 in Empire Petroleum stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/major-shareholder-buys-59516-in-empire-petroleum-stock-93CH-5068577",
+     "t": "agg"
+    }
+   ],
+   "heat": 76.5
   },
   {
    "cat": "stock",
@@ -559,7 +601,7 @@
      "t": "agg"
     }
    ],
-   "heat": 68.4
+   "heat": 75.2
   },
   {
    "cat": "stock",
@@ -573,7 +615,7 @@
      "t": "sec"
     }
    ],
-   "heat": 68.0
+   "heat": 74.8
   },
   {
    "cat": "stock",
@@ -587,35 +629,7 @@
      "t": "sec"
     }
    ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-03 21:37",
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira - Benzinga",
-   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira &nbsp;&nbsp; Benzinga",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 66.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-02 21:32",
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan - Benzinga",
-   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan &nbsp;&nbsp; Benzinga",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 64.0
+   "heat": 74.8
   },
   {
    "cat": "global",
@@ -629,7 +643,7 @@
      "t": "agg"
     }
    ],
-   "heat": 23.5
+   "heat": 22.3
   },
   {
    "cat": "global",
@@ -643,7 +657,7 @@
      "t": "agg"
     }
    ],
-   "heat": 23.4
+   "heat": 22.2
   },
   {
    "cat": "global",
@@ -657,7 +671,7 @@
      "t": "agg"
     }
    ],
-   "heat": 23.4
+   "heat": 22.2
   },
   {
    "cat": "global",
@@ -689,20 +703,6 @@
   },
   {
    "cat": "global",
-   "time": "2026-12-05 02:09",
-   "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
-   "summary": "A cyber incident that has shut down crucial operations at the Texas environmental watchdog threatens to delay permits essential to billions of dollars in data center projects.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
-     "t": "sec"
-    }
-   ],
-   "heat": 19.3
-  },
-  {
-   "cat": "global",
    "time": "2026-12-05 05:36",
    "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
    "summary": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
@@ -713,21 +713,7 @@
      "t": "sec"
     }
    ],
-   "heat": 15.9
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-04 17:24",
-   "title": "FX Daily: King Dollar Holds High Ground as Payrolls Collide With Another AI Storm",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/fx-daily-king-dollar-holds-high-ground-as-payrolls-collide-with-another-ai-storm-200692911",
-     "t": "agg"
-    }
-   ],
-   "heat": 15.9
+   "heat": 14.7
   },
   {
    "cat": "global",
@@ -741,7 +727,21 @@
      "t": "agg"
     }
    ],
-   "heat": 12.1
+   "heat": 10.9
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-04 17:24",
+   "title": "FX Daily: King Dollar Holds High Ground as Payrolls Collide With Another AI Storm",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/fx-daily-king-dollar-holds-high-ground-as-payrolls-collide-with-another-ai-storm-200692911",
+     "t": "agg"
+    }
+   ],
+   "heat": 10.7
   },
   {
    "cat": "global",
@@ -755,7 +755,7 @@
      "t": "sec"
     }
    ],
-   "heat": 12.0
+   "heat": 8.0
   },
   {
    "cat": "global",
@@ -769,7 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 8.4
+   "heat": 7.2
   },
   {
    "cat": "global",
@@ -787,6 +787,62 @@
   },
   {
    "cat": "crypto",
+   "time": "2026-12-05 10:11",
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+   "srcs": [
+    {
+     "n": "CoinDesk(加密货币)",
+     "u": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+     "t": "sec"
+    }
+   ],
+   "heat": 119.5
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 09:33",
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+   "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+   "srcs": [
+    {
+     "n": "CoinDesk(加密货币)",
+     "u": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 119.3
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 07:59",
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+   "srcs": [
+    {
+     "n": "CoinDesk(加密货币)",
+     "u": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+     "t": "sec"
+    }
+   ],
+   "heat": 119.1
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 06:28",
+   "title": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "srcs": [
+    {
+     "n": "Cointelegraph(加密货币)",
+     "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "t": "sec"
+    }
+   ],
+   "heat": 118.8
+  },
+  {
+   "cat": "crypto",
    "time": "2026-12-05 05:58",
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers",
    "summary": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successi…",
@@ -797,91 +853,21 @@
      "t": "sec"
     }
    ],
-   "heat": 119.9
+   "heat": 118.7
   },
   {
    "cat": "crypto",
-   "time": "2026-12-05 03:49",
-   "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
-   "summary": "Bitcoin extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader crypt…",
+   "time": "2026-12-05 02:03",
+   "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+   "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new ge…",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video",
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
      "t": "sec"
     }
    ],
-   "heat": 119.6
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 02:22",
-   "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
-   "summary": "&#9654; Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind o…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-     "t": "sec"
-    }
-   ],
-   "heat": 119.3
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 01:18",
-   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-   "summary": "Bitcoin Magazine Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended it…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
-     "t": "sec"
-    }
-   ],
-   "heat": 119.2
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-04 21:27",
-   "title": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "srcs": [
-    {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "t": "sec"
-    }
-   ],
-   "heat": 118.5
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-04 19:20",
-   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-   "srcs": [
-    {
-     "n": "CoinDesk(加密货币)",
-     "u": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-     "t": "sec"
-    }
-   ],
-   "heat": 118.2
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-04 22:00",
-   "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-     "t": "agg"
-    }
-   ],
-   "heat": 116.6
+   "heat": 118.1
   },
   {
    "cat": "crypto",
@@ -895,21 +881,105 @@
      "t": "sec"
     }
    ],
-   "heat": 115.7
+   "heat": 106.5
   },
   {
    "cat": "crypto",
-   "time": "2026-12-05 00:05",
-   "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
-   "summary": "Bitcoin Magazine Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed Espresso Systems unveiled PQSB, a hash-based method it says lets holders protect bitcoin…",
+   "time": "2026-12-05 10:30",
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+   "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second bu…",
    "srcs": [
     {
      "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+     "u": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
      "t": "sec"
     }
    ],
-   "heat": 115.0
+   "heat": 103.5
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 10:00",
+   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
+   "summary": "Bitcoin Magazine Adam Back Says Bitcoin&#8217;s Quantum Response Is &#8216;Under Control&#8217; After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind b…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.4
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 09:50",
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+   "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million …",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.4
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 09:29",
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+   "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling to…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.3
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 07:51",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+   "srcs": [
+    {
+     "n": "CoinDesk(加密货币)",
+     "u": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.1
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 06:46",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+   "srcs": [
+    {
+     "n": "Cointelegraph(加密货币)",
+     "u": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "t": "sec"
+    }
+   ],
+   "heat": 102.9
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 06:00",
+   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+   "summary": "&#9654; Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This pos…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+     "t": "sec"
+    }
+   ],
+   "heat": 102.8
   },
   {
    "cat": "crypto",
@@ -923,91 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.9
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 04:50",
-   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
-   "summary": "&#9654; Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Bra…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
-     "t": "sec"
-    }
-   ],
-   "heat": 103.8
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 04:27",
-   "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
-   "summary": "&#9654; Bitcoin Magazine Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception …",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-     "t": "sec"
-    }
-   ],
-   "heat": 103.7
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 04:25",
-   "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-   "summary": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 103.7
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 04:15",
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-   "srcs": [
-    {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "t": "sec"
-    }
-   ],
-   "heat": 103.7
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 04:13",
-   "title": "Court Allows Ft Hood Shooter Execution, Bitcoin Drops Below $50K",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-04/court-allows-ft-hood-shooter-execution-bitcoin-drops-below-50k",
-     "t": "sec"
-    }
-   ],
-   "heat": 103.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-03 12:41",
-   "title": "特斯拉自研芯片受阻？已砍掉车载AI4.5芯片项目 或影响FSD迭代进度",
-   "summary": "特斯拉自研芯片受阻？已砍掉车载AI4.5芯片项目 或影响FSD迭代进度 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rekxoTjM5TV9lTVNjZ0xWU0tQRlNRODVpNDd1MlNnbmVMN05JV3o1ZWJGcDlWMW96c1FtSGlkNUxDaURfRE5MWg?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 285.1
+   "heat": 102.7
   }
  ]
 }
