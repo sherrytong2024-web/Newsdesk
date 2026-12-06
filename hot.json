@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-06 22:57",
+ "updated": "2026-12-07 06:14",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-06 22:19",
-   "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crimes",
-   "summary": "The Department of Justice has no evidence that Nvidia Corp. or its chief executive, Jensen Huang, committed any crimes, Attorney General Todd Blanche said on ABC’s This Week.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
-     "t": "sec"
-    }
-   ],
-   "heat": 299.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-06 03:16",
-   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-   "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+   "time": "2026-12-07 04:23",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+     "u": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
      "t": "sec"
     }
    ],
-   "heat": 296.7
+   "heat": 315.7
   },
   {
    "cat": "sector",
@@ -41,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 295.8
+   "heat": 310.6
   },
   {
    "cat": "sector",
@@ -55,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 295.5
+   "heat": 310.3
   },
   {
    "cat": "sector",
@@ -69,77 +55,91 @@
      "t": "sec"
     }
    ],
-   "heat": 292.0
+   "heat": 308.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-06 22:42",
-   "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits that can make school more stressf",
-   "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+   "time": "2026-12-07 05:04",
+   "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
+   "summary": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 291.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-07 05:34",
+   "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+   "summary": "The US National Security Agency is weighing a set of broad restrictions on artificial intelligence-powered cryptography research by AI companies, Reuters reported, citing people fa…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 287.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-07 05:33",
+   "title": "OpenAI, Anthropic Vow to Speed Safety Measures",
+   "summary": "Get caught up.",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-06/openai-anthropic-vow-to-speed-safety-measures",
+     "t": "sec"
+    }
+   ],
+   "heat": 287.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-07 05:12",
+   "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+   "summary": "Chief Pentagon spokesman Sean Parnell said in a social media post that the Pentagon would no longer use the term \"friendly fire.\"",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+     "u": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
      "t": "sec"
     }
    ],
-   "heat": 280.0
+   "heat": 287.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-06 22:30",
-   "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-   "summary": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
+   "time": "2026-12-07 04:32",
+   "title": "NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says",
+   "summary": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, citing two people familiar with the matter.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 287.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-07 03:26",
+   "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+   "summary": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
      "t": "sec"
     }
    ],
-   "heat": 279.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-06 22:29",
-   "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-   "summary": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 279.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-06 21:15",
-   "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
-   "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 279.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-06 20:24",
-   "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
-   "summary": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
-     "t": "sec"
-    }
-   ],
-   "heat": 279.6
+   "heat": 287.5
   }
  ]
 }
