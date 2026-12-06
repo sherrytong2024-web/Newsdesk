@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 06:09",
+ "updated": "2026-12-06 13:05",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 53.3
+   "heat": 44.1
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 43.6
+   "heat": 38.5
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 43.2
+   "heat": 38.1
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 43.0
+   "heat": 37.9
   },
   {
    "cat": "macro",
@@ -69,21 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 42.8
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-05 21:03",
-   "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-   "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what t…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 42.5
+   "heat": 37.7
   },
   {
    "cat": "macro",
@@ -97,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 39.9
+   "heat": 34.7
   },
   {
    "cat": "macro",
@@ -111,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 36.0
+   "heat": 32.0
   },
   {
    "cat": "macro",
@@ -125,7 +111,7 @@
      "t": "agg"
     }
    ],
-   "heat": 35.2
+   "heat": 30.1
   },
   {
    "cat": "macro",
@@ -139,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.2
+   "heat": 22.1
   },
   {
    "cat": "macro",
@@ -153,35 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.1
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-05 21:00",
-   "title": "Macro Matters: BNY’s Granet on Treasuries, Repo and Fed Policy",
-   "summary": "With Treasury funding markets showing signs of strain and the Federal Reserve still focused on inflation, investors are weighing how market structure and monetary policy could shap…",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-05/macro-matters-bny-s-granet-on-treasuries-repo-and-fed-policy",
-     "t": "sec"
-    }
-   ],
-   "heat": 26.5
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-04 02:01",
-   "title": "Gold Is 35% Off Its Peak: Why the Fed’s December Hike Could Mark the Bottom",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-is-35-off-its-peak-why-the-feds-december-hike-could-mark-the-bottom-200692864",
-     "t": "agg"
-    }
-   ],
-   "heat": 18.0
+   "heat": 22.0
   },
   {
    "cat": "macro",
@@ -195,7 +153,21 @@
      "t": "sec"
     }
    ],
-   "heat": 12.1
+   "heat": 16.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 02:01",
+   "title": "Gold Is 35% Off Its Peak: Why the Fed’s December Hike Could Mark the Bottom",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/gold-is-35-off-its-peak-why-the-feds-december-hike-could-mark-the-bottom-200692864",
+     "t": "agg"
+    }
+   ],
+   "heat": 14.0
   },
   {
    "cat": "macro",
@@ -209,7 +181,35 @@
      "t": "sec"
     }
    ],
-   "heat": 10.0
+   "heat": 12.8
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-04 14:06",
+   "title": "SMBC日兴证券策略师Rinto Maruyama表示，投资者应警惕日本央行和美联储12月议息会议之间再次进行汇率干预的风险。",
+   "summary": "SMBC日兴证券策略师Rinto Maruyama表示，投资者应警惕日本央行和美联储12月议息会议之间再次进行汇率干预的风险。 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yVXd1b0FXd1BQZEVHeHJXZ2VrNlZXM3hXREYybUVKZjNiX2NSeEtBYnFkaTI5djlLd2FaWmR2RUt3UnBfdDRLMA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 12.2
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-06 01:07",
+   "title": "Pentagon seeks $45bn to replenish munitions as Hegseth pushes $1.5T budget",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/pentagon-seeks-45bn-to-replenish-munitions-as-hegseth-pushes-15t-budget-5069368",
+     "t": "agg"
+    }
+   ],
+   "heat": 8.0
   },
   {
    "cat": "sector",
@@ -223,7 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 313.5
+   "heat": 292.4
   },
   {
    "cat": "sector",
@@ -237,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 308.0
+   "heat": 288.0
   },
   {
    "cat": "sector",
@@ -251,7 +251,7 @@
      "t": "sec"
     }
    ],
-   "heat": 307.5
+   "heat": 286.4
   },
   {
    "cat": "sector",
@@ -265,21 +265,7 @@
      "t": "sec"
     }
    ],
-   "heat": 306.3
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 19:39",
-   "title": "Nvidia CEO to Testify Again Next Week, F-16 Pilot Rescued, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 306.2
+   "heat": 285.2
   },
   {
    "cat": "sector",
@@ -293,7 +279,7 @@
      "t": "sec"
     }
    ],
-   "heat": 304.3
+   "heat": 283.2
   },
   {
    "cat": "sector",
@@ -307,21 +293,7 @@
      "t": "sec"
     }
    ],
-   "heat": 304.1
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-05 21:15",
-   "title": "Trump’s Defense Vision Meets a Divided Congress",
-   "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in t…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 294.5
+   "heat": 283.0
   },
   {
    "cat": "sector",
@@ -335,7 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 288.0
+   "heat": 276.0
   },
   {
    "cat": "sector",
@@ -349,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 288.0
+   "heat": 276.0
   },
   {
    "cat": "sector",
@@ -363,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 288.0
+   "heat": 276.0
   },
   {
    "cat": "sector",
@@ -377,7 +349,63 @@
      "t": "sec"
     }
    ],
-   "heat": 288.0
+   "heat": 276.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-06 11:04",
+   "title": "US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending",
+   "summary": "US Defense Secretary Pete Hegseth on Saturday urged Japan to increase defense spending and said Tokyo should be responsible for a greater share of the burden to protect the region,…",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/us-defense-chief-hegseth-urges-japan-to-ramp-up-defense-spending",
+     "t": "sec"
+    }
+   ],
+   "heat": 275.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-06 08:13",
+   "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+   "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 275.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-06 08:00",
+   "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+   "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+     "t": "sec"
+    }
+   ],
+   "heat": 275.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-06 07:20",
+   "title": "Australian State Reviews Controversial $23 Billion Rail Project",
+   "summary": "Australia’s Victoria has launched a review of a contentious A$34.5 billion ($22.7 billion) Melbourne rail project that was a cornerstone of the Labor administration ousted in last …",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-05/australian-state-reviews-controversial-23-billion-rail-project",
+     "t": "sec"
+    }
+   ],
+   "heat": 275.0
   },
   {
    "cat": "sector",
@@ -391,35 +419,35 @@
      "t": "sec"
     }
    ],
-   "heat": 287.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-06 01:23",
-   "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
-   "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 287.2
+   "heat": 274.5
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 21:31",
-   "title": "Huntington Bancshares executive sells $290,777 in stock",
-   "summary": "",
+   "time": "2026-12-06 09:00",
+   "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+   "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
    "srcs": [
     {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/huntington-bancshares-executive-sells-290777-in-stock-93CH-5069244",
-     "t": "agg"
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+     "t": "sec"
     }
    ],
-   "heat": 100.6
+   "heat": 83.3
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-06 08:30",
+   "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correcti",
+   "summary": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad. &nbsp;&nbsp; The Motley Fool",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaC1NTGFMd1RyYkhGbVlKTmZHeUJEaFA3QnhyZGstT0xjZjlCTTRJUTBNS2VYZDVHTkxyamdPQTQwbFgyNXhLSS1XclJZUE5xcG1iTUM3SXA4XzJuYmhIYmFlZXVGaTFac0RQSW5qOW5adEZubzQ5blV1MHRrRGsxRm1RYmVnS3pYNU5Bekk5YnFzLUJOVjExMWJBUzRCUkNSTk5sYWZ0bldndkdRQkJqaVlNcXFxYkswSGp4Z3hzU05wUGVRRl9XMkttN0k5dll4WkhsSmdub1JfaFRTU3B2VjhZY1JIMzllRzBYUHVmZVEyTGJ6T01qVl9oY09Rd2x0RjdyNG1MV2hIejRmcGJ0OTdQTjBqR2M?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 83.2
   },
   {
    "cat": "stock",
@@ -433,7 +461,7 @@
      "t": "sec"
     }
    ],
-   "heat": 87.3
+   "heat": 82.1
   },
   {
    "cat": "stock",
@@ -447,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 86.8
+   "heat": 81.6
   },
   {
    "cat": "stock",
@@ -461,91 +489,49 @@
      "t": "sec"
     }
    ],
-   "heat": 86.6
+   "heat": 81.5
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 21:45",
-   "title": "Teladoc Health officer Fernando Rodrigues sells $117,810 in stock",
+   "time": "2026-12-06 04:48",
+   "title": "Amneal Pharmaceuticals director sells $2.08M in stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
+     "u": "https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-director-sells-208m-in-stock-93CH-5069434",
      "t": "agg"
     }
    ],
-   "heat": 84.6
+   "heat": 80.6
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 21:45",
-   "title": "Airo Group Holdings CFO sells $30,931 in common stock",
+   "time": "2026-12-06 02:30",
+   "title": "Ciena CEO Gary Smith sells $859,935 in company stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/airo-group-holdings-cfo-sells-30931-in-common-stock-93CH-5069255",
+     "u": "https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
      "t": "agg"
     }
    ],
-   "heat": 84.6
+   "heat": 80.2
   },
   {
    "cat": "stock",
-   "time": "2026-12-05 21:31",
-   "title": "Paycom sales officer reports $247,800 stock sale",
+   "time": "2026-12-06 01:01",
+   "title": "Exodus Movement CFO sells $19,345 in common stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/paycom-sales-officer-reports-247800-stock-sale-93CH-5069245",
+     "u": "https://www.investing.com/news/insider-trading-news/exodus-movement-cfo-sells-19345-in-common-stock-93CH-5069364",
      "t": "agg"
     }
    ],
-   "heat": 84.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 21:30",
-   "title": "Sprout Social executive chair Justyn Howard sells $120,414 in stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/sprout-social-executive-chair-justyn-howard-sells-120414-in-stock-93CH-5069243",
-     "t": "agg"
-    }
-   ],
-   "heat": 84.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 21:15",
-   "title": "Pegasystems director Dianne Ledingham sells $29,321 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/pegasystems-director-dianne-ledingham-sells-29321-in-company-stock-93CH-5069232",
-     "t": "agg"
-    }
-   ],
-   "heat": 84.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-05 21:01",
-   "title": "Sprout Social CTO Aaron Rankin sells $7,641 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/sprout-social-cto-aaron-rankin-sells-7641-in-company-stock-93CH-5069220",
-     "t": "agg"
-    }
-   ],
-   "heat": 84.5
+   "heat": 80.0
   },
   {
    "cat": "stock",
@@ -559,7 +545,7 @@
      "t": "sec"
     }
    ],
-   "heat": 84.1
+   "heat": 78.9
   },
   {
    "cat": "stock",
@@ -573,7 +559,7 @@
      "t": "sec"
     }
    ],
-   "heat": 83.9
+   "heat": 78.7
   },
   {
    "cat": "stock",
@@ -587,21 +573,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-04 20:34",
-   "title": "Stocks Slump and US Dollar Jumps-Employment Report Ahead",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/stocks-slump-and-us-dollar-jumpsemployment-report-ahead-200692922",
-     "t": "agg"
-    }
-   ],
-   "heat": 80.4
+   "heat": 77.4
   },
   {
    "cat": "stock",
@@ -615,7 +587,63 @@
      "t": "sec"
     }
    ],
-   "heat": 80.1
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-03 21:37",
+   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira - Benzinga",
+   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira &nbsp;&nbsp; Benzinga",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-03 17:03",
+   "title": "FTSE Russell to Add Banks, Power Stocks to China A50 Index",
+   "summary": "FTSE Russell to Add Banks, Power Stocks to China A50 Index &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN2lYM0lhTGkwY1JlNTlxaFVQZURnUDdvYkpLYUJYdHFhSXJpdm1MY1pZUVVJSkxONVRweVV0WWpEOTFVaHZCZ3Q3Ymg1Uy1FWS1DbFJ4c3BhSnJ6LVBtV1YydWg2cldRUEgtODF2UGNyU1AyQ1k0UXhxblNSSTY1UGhJSEtmQ3ZEaXJoTXFPTUNNYkRrdjRxUDY4Z1NzaDVNWXRENmt6REZiQy13R1hBRTdB?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-02 21:32",
+   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan - Benzinga",
+   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan &nbsp;&nbsp; Benzinga",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-06 03:41",
+   "title": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
+     "t": "agg"
+    }
+   ],
+   "heat": 12.4
   },
   {
    "cat": "global",
@@ -629,7 +657,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.6
+   "heat": 10.4
   },
   {
    "cat": "global",
@@ -643,7 +671,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.4
+   "heat": 10.2
   },
   {
    "cat": "global",
@@ -657,35 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.4
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-06 00:00",
-   "title": "In US Bets on Poundstretcher and Poundland, Only One Worked Out",
-   "summary": "Yankee firms saw potential in Poundstretcher and Poundland, but only one deal is working out",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/newsletters/2026-12-05/in-us-bets-on-poundstretcher-and-poundland-only-one-worked-out",
-     "t": "sec"
-    }
-   ],
-   "heat": 11.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-04 20:55",
-   "title": "USD/JPY: Currency Intervention vs Market Fundamentals — Can Japan Halt the Yen?",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/usdjpy-currency-intervention-vs-market-fundamentals--can-japan-halt-the-yen-200692925",
-     "t": "agg"
-    }
-   ],
-   "heat": 4.5
+   "heat": 10.2
   },
   {
    "cat": "global",
@@ -699,7 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 4.1
+   "heat": 6.9
   },
   {
    "cat": "global",
@@ -717,6 +717,20 @@
   },
   {
    "cat": "global",
+   "time": "2026-12-04 20:55",
+   "title": "USD/JPY: Currency Intervention vs Market Fundamentals — Can Japan Halt the Yen?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/usdjpy-currency-intervention-vs-market-fundamentals--can-japan-halt-the-yen-200692925",
+     "t": "agg"
+    }
+   ],
+   "heat": 3.3
+  },
+  {
+   "cat": "global",
    "time": "2026-12-04 17:24",
    "title": "FX Daily: King Dollar Holds High Ground as Payrolls Collide With Another AI Storm",
    "summary": "",
@@ -727,7 +741,7 @@
      "t": "agg"
     }
    ],
-   "heat": 3.9
+   "heat": 2.7
   },
   {
    "cat": "crypto",
@@ -741,7 +755,7 @@
      "t": "sec"
     }
    ],
-   "heat": 118.7
+   "heat": 121.6
   },
   {
    "cat": "crypto",
@@ -755,21 +769,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.6
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-06 00:00",
-   "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-   "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-     "t": "sec"
-    }
-   ],
-   "heat": 115.0
+   "heat": 118.5
   },
   {
    "cat": "crypto",
@@ -783,7 +783,7 @@
      "t": "sec"
     }
    ],
-   "heat": 114.6
+   "heat": 117.5
   },
   {
    "cat": "crypto",
@@ -797,7 +797,7 @@
      "t": "sec"
     }
    ],
-   "heat": 114.4
+   "heat": 117.2
   },
   {
    "cat": "crypto",
@@ -811,7 +811,7 @@
      "t": "sec"
     }
    ],
-   "heat": 112.7
+   "heat": 115.5
   },
   {
    "cat": "crypto",
@@ -825,7 +825,7 @@
      "t": "sec"
     }
    ],
-   "heat": 112.6
+   "heat": 115.4
   },
   {
    "cat": "crypto",
@@ -839,35 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 112.3
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 09:50",
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-   "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million …",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-     "t": "sec"
-    }
-   ],
-   "heat": 100.6
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 07:51",
-   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-   "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-   "srcs": [
-    {
-     "n": "CoinDesk(加密货币)",
-     "u": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-     "t": "sec"
-    }
-   ],
-   "heat": 100.3
+   "heat": 115.1
   },
   {
    "cat": "crypto",
@@ -881,7 +853,63 @@
      "t": "sec"
     }
    ],
-   "heat": 99.7
+   "heat": 106.5
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 09:50",
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+   "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million …",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.5
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-05 07:51",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+   "srcs": [
+    {
+     "n": "CoinDesk(加密货币)",
+     "u": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+     "t": "sec"
+    }
+   ],
+   "heat": 103.1
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-06 08:28",
+   "title": "Nidal Hasan Executed in TX, Bitcoin Continues to Fall, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-06/nidal-hasan-executed-in-tx-bitcoin-continues-to-fall-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 99.2
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-06 06:26",
+   "title": "Nidal Hasan Executed by Firing Squad, Bitcoin Continues Drop",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-05/nidal-hasan-executed-by-firing-squad-bitcoin-continues-drop",
+     "t": "sec"
+    }
+   ],
+   "heat": 98.9
   },
   {
    "cat": "crypto",
@@ -895,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 95.3
+   "heat": 98.1
   },
   {
    "cat": "crypto",
@@ -909,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 94.6
+   "heat": 97.4
   },
   {
    "cat": "crypto",
@@ -923,35 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 93.6
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-05 10:30",
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second bu…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-     "t": "sec"
-    }
-   ],
-   "heat": 92.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-11-30 23:56",
-   "title": "Anthropic推迟下一代模型预训练至少六周 CEO呼吁立法为前沿AI发展限速",
-   "summary": "Anthropic推迟下一代模型预训练至少六周 CEO呼吁立法为前沿AI发展限速 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmNjVqdXdLdGJTamtnb2JZNHpzN2o1ajY0SlRRdnBjZVM2MlIwTHJSLUtqYVMzTGZzR0w2MF83Y0swZDZFU0ZnNg?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 280.0
+   "heat": 96.4
   }
  ]
 }
