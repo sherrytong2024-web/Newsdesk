@@ -1,79 +1,65 @@
 {
- "updated": "2026-12-08 01:59",
+ "updated": "2026-12-08 14:01",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-08 01:58",
-   "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-   "summary": "Traders are watching for fresh signals for the path of interest rates in 2027.",
+   "time": "2026-12-08 12:21",
+   "title": "Nvidia Counsel Testimony Out, AI Stocks Find Footing, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-08/nvidia-counsel-testimony-out-ai-stocks-find-footing-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 295.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 09:44",
+   "title": "Nvidia’s Teter Left Congress With Doubts, AI Trade Woes, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-08/nvidia-s-teter-left-congress-with-doubts-ai-trade-woes-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 295.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 06:06",
+   "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+   "summary": "Nasdaq futures rose as concerns over the artificial intelligence trade eased following two days of selling sparked by turmoil at Nvidia Corp. The chipmaker’s shares rallied in over…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+     "t": "sec"
+    }
+   ],
+   "heat": 294.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 03:34",
+   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+     "u": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
      "t": "sec"
     }
    ],
-   "heat": 276.0
+   "heat": 294.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-08 01:01",
-   "title": "Stocks Slide as Pressure on Nvidia Keeps Mounting",
-   "summary": "US stocks started the week on a downbeat note as fears of further turmoil around Nvidia Corp. heaped fresh pressure on the artificial intelligence trade. Paisley Nardini, Head: Inv…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-07/stocks-slide-as-pressure-on-nvidia-keeps-mounting-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-08 00:53",
-   "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-   "summary": "A Nvidia Corp. investor filed a lawsuit claiming that the company’s directors breached their duties by reinstating founder Jensen Huang as chief executive officer despite revelatio…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-08 00:30",
-   "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-   "summary": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various artificial intelligence agents, potentially making…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-07 17:36",
-   "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503",
-     "t": "agg"
-    }
-   ],
-   "heat": 268.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-08 01:45",
+   "time": "2026-12-08 05:44",
    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
    "srcs": [
@@ -83,35 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 268.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-08 01:42",
-   "title": "SpaceX and Tesla Call Off Talks For Blockbuster Merger",
-   "summary": "Tesla and SpaceX ceased merger discussions after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporation combination. (Sour…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-and-tesla-call-off-talks-for-blockbuster-merger-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 268.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-07 19:55",
-   "title": "SpaceX and Tesla Call Off Talks Toward a Blockbuster Merger",
-   "summary": "Tesla Inc. and SpaceX ceased merger discussions after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporate combination.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
-     "t": "sec"
-    }
-   ],
-   "heat": 267.0
+   "heat": 274.6
   },
   {
    "cat": "sector",
@@ -125,21 +83,63 @@
      "t": "sec"
     }
    ],
-   "heat": 260.0
+   "heat": 268.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-08 01:50",
-   "title": "Lilly’s Next Obesity Shot Outperformed Blockbuster Zepbound",
-   "summary": "Eli Lilly & Co.’s experimental obesity drug helped patients lose more weight than its blockbuster shot Zepbound in a head-to-head study, raising the bar for what the next generatio…",
+   "time": "2026-12-08 13:00",
+   "title": "How Jensen Huang's Testimony Stacks Up Against Tim Teter's",
+   "summary": "Jensen Huang expressed remorse over his conduct, while Tim Teter showed disappointment in his boss’s judgement.",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-07/lilly-s-next-obesity-shot-outperformed-zepbound-video",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/",
      "t": "sec"
     }
    ],
-   "heat": 252.0
+   "heat": 263.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 12:48",
+   "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+   "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 12:44",
+   "title": "Hong Kong Adds Liquidity Tool to Aid Yuan’s Offshore Appeal",
+   "summary": "Hong Kong will roll out a short-term offshore yuan liquidity tool later this month, in a move aimed at easing volatility in borrowing costs and expanding the Chinese currency’s glo…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-08/hong-kong-adds-new-liquidity-tool-to-aid-yuan-s-offshore-appeal",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-08 12:34",
+   "title": "Cholamandalam Is Said to Plan $540 Million Share Sale Next Week",
+   "summary": "Cholamandalam Investment and Finance Co. is preparing to raise as much as 50 billion rupees ($540 million) through a share sale to institutional investors as early as next week, ac…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-08/cholamandalam-is-said-to-plan-540-million-share-sale-next-week",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.8
   }
  ]
 }
