@@ -1,85 +1,99 @@
 {
- "updated": "2026-12-09 16:50",
+ "updated": "2026-12-10 07:48",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-08 23:16",
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 325.1
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-09 06:30",
-   "title": "AI Rush to Fuel Double-Digit Asia Bond Sales Gain, Banks Say",
-   "summary": "Soaring demand for AI computing capacity will spur more global bond sales by Asia-Pacific issuers next year, even as borrowers navigate tighter US chip rules and volatile markets, …",
+   "time": "2026-12-10 05:44",
+   "title": "Nvidia Warns of ‘Material’ Fines Tied to Taiwan Chip Deliveries",
+   "summary": "Nvidia Corp. warned that the company is facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government e…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-08/ai-demand-to-drive-double-digit-asia-bond-sale-growth-banks-say",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
      "t": "sec"
     }
    ],
-   "heat": 306.3
+   "heat": 287.7
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 16:47",
-   "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-   "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+   "time": "2026-12-10 05:18",
+   "title": "Broadcom Touts Gains Against Nvidia Chips in Upbeat AI Outlook",
+   "summary": "Broadcom Inc. predicted a surge in revenue from artificial intelligence computing, fueled by customer wins and market-share gains against the kinds of chips that Nvidia Corp. sells…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+     "t": "sec"
+    }
+   ],
+   "heat": 287.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-10 05:01",
+   "title": "AI chip export controls added to defense bill with days before possible shutdown",
+   "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+     "u": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
      "t": "sec"
     }
    ],
-   "heat": 260.0
+   "heat": 287.5
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 16:47",
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "time": "2026-12-10 05:00",
+   "title": "Asia Centric: US Lead Over China AI to Widen on Export Curbs",
+   "summary": "Tighter US export controls sparked by the fallout from the Nvidia and Megaspeed scandal threaten to throttle China’s artificial intelligence momentum and reverse recent gains. Afte…",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-09/asia-centric-us-lead-over-china-ai-to-widen-on-export-curbs",
+     "t": "sec"
+    }
+   ],
+   "heat": 283.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-10 07:12",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+     "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
      "t": "sec"
     }
    ],
-   "heat": 260.0
+   "heat": 263.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 16:38",
-   "title": "Aware Super CEO Urges 'Selective' Data Center Investment",
-   "summary": "Deanne Stewart, CEO of Aware Super, discusses selectivity around cloud and AI investments. She says \"we're not looking to do a trade in these data centers for a couple of years, it…",
+   "time": "2026-12-10 07:01",
+   "title": "Chip Pioneer Tsu-Jae King Liu on Current AI Landscape",
+   "summary": "Tsu-Jae King Liu discusses whether AI spending can deliver adequate returns as leading-edge chip costs rise. Liu says companies are increasingly partnering to co-optimize software …",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-09/aware-super-ceo-urges-selective-data-center-investment-video",
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-09/chip-pioneer-tsu-jae-king-liu-on-current-ai-landscape-video",
      "t": "sec"
     }
    ],
-   "heat": 260.0
+   "heat": 263.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 16:25",
-   "title": "Ahmed bin Mohammed opens 46th edition of GITEX GLOBAL 2026",
-   "summary": "Ahmed bin Mohammed opens 46th edition of GITEX GLOBAL 2026 &nbsp;&nbsp; Caixin Global",
+   "time": "2026-12-10 07:24",
+   "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
    "srcs": [
     {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEw0NTRTcGFqVThTT19Hc0VNLXFyWHo4eUZsREZ1eVl4Vl92Sm42dm50TnYycDI1WU95Ti13b043d3kzN1AxOElkdzdOSHM1c3pHb0hkSWczb0gzbVRiN1BRaFY2OXFLUlJMZkpaQlFMRlhFd0Yya3l6bkxnZHRJT2FNeGVzTVhacTlfZUpkR1FpeHZ6QkNCNTRZWk84RUU4dS1xc1pxMlREOWUwNmQtVTd4NA?oc=5",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
      "t": "sec"
     }
    ],
@@ -87,13 +101,13 @@
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 16:08",
-   "title": "China Adds to Gold Reserves Despite Price Slide",
-   "summary": "China Adds to Gold Reserves Despite Price Slide &nbsp;&nbsp; Caixin Global",
+   "time": "2026-12-10 07:05",
+   "title": "Stephanomics: Can an AI Bust Trigger a Credit Crunch? (Podcast)",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnpYODVvNHNmc3dVU29YNU9EWUlTeHNWSVcyb0JXNW9HVy1BOVpFZTBIcDNGSVd3bzNJcFE3dGxVNzhsQ2ctX1FBd2VGd1E3UGRnUTItUEw5UVRrMHVwYWxrcXJ3NGtUN0lueDFPRmM0c2dNSGNuakF5WDRNb3BiZnV1WFVmMTh3NTkwbjhtSE5YYjlHcmE4M2NWbEZtRVh1ZHZfeQ?oc=5",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-09/stephanomics-can-an-ai-bust-trigger-a-credit-crunch-podcast",
      "t": "sec"
     }
    ],
@@ -101,45 +115,31 @@
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 15:56",
-   "title": "HSBC's Liu Says Diversification, Broad AI Exposure Key",
-   "summary": "Ida Liu, chief executive officer of HSBC Private Bank, says \"volatility is the new normal\" and that there are three key priorities investors should focus on: diversification, great…",
+   "time": "2026-12-10 07:04",
+   "title": "Bloomberg Businessweek Daily: Energy Investment (Podcast)",
+   "summary": "Source: Bloomberg, 5:56",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-09/hsbc-s-liu-says-diversification-broad-ai-exposure-key-video",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-09/bloomberg-businessweek-daily-energy-investment-podcast",
      "t": "sec"
     }
    ],
-   "heat": 259.8
+   "heat": 259.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-09 15:38",
-   "title": "Volatility Is The New Normal, HSBC's Ida Liu Says",
-   "summary": "Ida Liu, CEO of HSBC Private Bank on driving wealth creation amid AI jitters. Liu says 'we continue to be bullish on energy and healthcare' and says diversification across geograph…",
+   "time": "2026-12-10 07:00",
+   "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+   "summary": "China’s worst bout of credit stress in years has investors bracing for more spillover effects as doubts grow about the ability and willingness of local governments to rescue ailing…",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-09/volatility-is-the-new-normal-hsbc-s-ida-liu-says-video",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears",
      "t": "sec"
     }
    ],
-   "heat": 259.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-09 15:35",
-   "title": "Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
-   "summary": "Executive Vice-President of the European Commission for Social Rights and Skills, Quality Jobs and Preparedness Roxana Mînzatu says the energy shock stemming from the Strait of Hor…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 259.8
+   "heat": 259.9
   }
  ]
 }
