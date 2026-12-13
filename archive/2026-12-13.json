@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 01:34",
+ "updated": "2026-12-13 15:13",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 62.0
+   "heat": 78.0
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.1
+   "heat": 68.8
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "agg"
     }
    ],
-   "heat": 50.6
+   "heat": 68.3
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 68.0
   },
   {
    "cat": "macro",
@@ -69,7 +69,77 @@
      "t": "agg"
     }
    ],
-   "heat": 44.2
+   "heat": 54.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-13 00:00",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 53.5
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-13 08:17",
+   "title": "Trump & Xi Will Dine After G20, Trump Rails About Rates, More",
+   "summary": "Source: Bloomberg, 6:25",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-13/trump-xi-will-dine-after-g20-trump-rails-about-rates-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 50.8
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-13 07:01",
+   "title": "Trump & Xi to Dine After G20, Trump Rails About Rates, More",
+   "summary": "Source: Bloomberg, 6:12",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-12/trump-xi-to-dine-after-g20-trump-rails-about-rates-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 50.6
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-13 04:45",
+   "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+   "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had …",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+     "t": "sec"
+    }
+   ],
+   "heat": 50.3
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-13 02:00",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concer",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 45.8
   },
   {
    "cat": "macro",
@@ -83,63 +153,7 @@
      "t": "sec"
     }
    ],
-   "heat": 43.7
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-11 22:43",
-   "title": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff - CEO Economy",
-   "summary": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff &nbsp;&nbsp; CEO Economy",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUI2RE9vZHlTV2U1dE10Z0NTZV9FNFZQR3hrS1FlX1E0dWVnUmhvUVI2RVNxdFBHM1VNRjlEanNTWW1KbTRrVWdBLTh1aVBSdG1mUF9GSWtzVnFaRjV4TXZiMGl3MGw0WTJ5MDduUEtWYlR3MXVQck1SWmVwWmpoVkJpdU92MXF4dzBRNHlHQWNqVWtvSEhiMEh0RkxueHloNUFZ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 39.5
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-12 02:01",
-   "title": "Gold’s Resilience Against a Hawkish Fed Suggests Selling Pressure Is Exhausted",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/golds-resilience-against-a-hawkish-fed-suggests-selling-pressure-is-exhausted-200693423",
-     "t": "agg"
-    }
-   ],
-   "heat": 38.1
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-09 16:00",
-   "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
-   "summary": "Market Movers blog: US futures down ahead of likely Fed hike &nbsp;&nbsp; Investment Week",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 36.0
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-07 08:01",
-   "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
-   "summary": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? &nbsp;&nbsp; Coinpaper",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 36.0
+   "heat": 45.4
   },
   {
    "cat": "macro",
@@ -153,21 +167,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.7
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-12 21:01",
-   "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 31.2
+   "heat": 45.4
   },
   {
    "cat": "macro",
@@ -181,35 +181,63 @@
      "t": "agg"
     }
    ],
-   "heat": 26.0
+   "heat": 42.0
   },
   {
    "cat": "macro",
-   "time": "2026-12-11 11:13",
-   "title": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "summary": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off &nbsp;&nbsp; Kotak Neo",
+   "time": "2026-12-11 22:43",
+   "title": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff - CEO Economy",
+   "summary": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff &nbsp;&nbsp; CEO Economy",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUI2RE9vZHlTV2U1dE10Z0NTZV9FNFZQR3hrS1FlX1E0dWVnUmhvUVI2RVNxdFBHM1VNRjlEanNTWW1KbTRrVWdBLTh1aVBSdG1mUF9GSWtzVnFaRjV4TXZiMGl3MGw0WTJ5MDduUEtWYlR3MXVQck1SWmVwWmpoVkJpdU92MXF4dzBRNHlHQWNqVWtvSEhiMEh0RkxueHloNUFZ?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 25.6
+   "heat": 41.2
   },
   {
    "cat": "macro",
-   "time": "2026-12-11 05:32",
-   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
-   "summary": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high &nbsp;&nbsp; BNN Bloomberg",
+   "time": "2026-12-09 16:00",
+   "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+   "summary": "Market Movers blog: US futures down ahead of likely Fed hike &nbsp;&nbsp; Investment Week",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMmJNRzJLZjh1LS1TU1N3WXJJeXlkUDBNcEFoeDZNWmVIVGVuX2ZVSGdxaF9QaW9CVHhDZ1JUVTVZd1RrZDN2Z1gxMEdQU0doQlNtbHc4T2tpcnUwRmN1Y3Q4U1hzRTB5WTVMUnZXX1F1Tk5BWGFGUE1OWEFsbElQQjE5MG53aGotZzZodkxhYS1nX0VMVUVpT1ZUOUdjNy1SV1BlbGZRS1EwQWFMVTNyU1ZZTXlWbGVROHdSdkV6el9kME5SLVpIcHdDQQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 24.7
+   "heat": 40.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-13 08:00",
+   "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+   "summary": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular ris…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+     "t": "sec"
+    }
+   ],
+   "heat": 238.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-11 01:31",
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in W…",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 236.0
   },
   {
    "cat": "sector",
@@ -223,175 +251,147 @@
      "t": "sec"
     }
    ],
-   "heat": 259.2
+   "heat": 232.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-11 02:45",
-   "title": "Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
-   "summary": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeepe…",
+   "time": "2026-12-13 14:38",
+   "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
+   "summary": "Saudi billionaire Prince Alwaleed Bin Talal’s investment company is looking to buy a stake in one of the country’s largest banks from the Public Investment Fund for 14.3 billion ri…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-13 13:46",
+   "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+   "summary": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on De…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-13 13:00",
+   "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US",
+   "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leaders…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
      "t": "sec"
     }
    ],
-   "heat": 252.2
+   "heat": 231.6
   },
   {
    "cat": "sector",
-   "time": "2026-12-10 09:02",
-   "title": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋",
-   "summary": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 &nbsp;&nbsp; 财联社",
+   "time": "2026-12-13 11:48",
+   "title": "WiseTech’s White Says Plan in Place But He’s Not Retiring Soon",
+   "summary": "WiseTech Global Ltd.’s billionaire founder Richard White said that while there is a succession plan in place, he has no intention of retiring any time soon.",
    "srcs": [
     {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xNFQxSGZIb0JpRHVKU19US2RLZUZqVzExdlFlS1NNM3psNzllZmNRYWxmdXhSY2hrT1RiSlhEbUY5S0s3UXgtZg?oc=5",
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon",
      "t": "sec"
     }
    ],
-   "heat": 248.0
+   "heat": 231.4
   },
   {
    "cat": "sector",
-   "time": "2026-12-12 23:34",
-   "title": "Shutdown Averted, Ukraine-Russia Ceasefire, Xi-Trump G20 Meeting",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-12/shutdown-averted-ukraine-russia-ceasefire-xi-trump-g20-meeting",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-12 22:48",
-   "title": "AI Boom Spurs ‘Revenge of the Physical World’",
-   "summary": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and t…",
+   "time": "2026-12-13 10:54",
+   "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
+   "summary": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the g…",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-12/ai-boom-spurs-revenge-of-the-physical-world-video",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
      "t": "sec"
     }
    ],
-   "heat": 247.5
+   "heat": 231.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-12 22:30",
-   "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-   "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-12 22:28",
-   "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
-   "summary": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial…",
+   "time": "2026-12-13 09:30",
+   "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+   "summary": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
      "t": "sec"
     }
    ],
-   "heat": 247.5
+   "heat": 231.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-12 22:09",
-   "title": "Senate Prevents Shutdown, Ukraine Skeptical of Ceasefire, More",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-13 08:07",
+   "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+   "summary": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberas…",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-12/senate-prevents-shutdown-ukraine-skeptical-of-ceasefire-more",
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
      "t": "sec"
     }
    ],
-   "heat": 247.4
+   "heat": 230.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-12 22:07",
-   "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-12 22:00",
-   "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-   "summary": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-12 21:30",
-   "title": "The Companies Poised to Stand Out in 2027",
-   "summary": "Tim Craighead, global chief content officer for Bloomberg Intelligence, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the 50 companies to watch in 2027 an…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-12/the-companies-poised-to-stand-out-in-2027-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.3
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-12 21:00",
-   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-   "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+   "time": "2026-12-13 07:34",
+   "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+   "summary": "Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+     "u": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
      "t": "sec"
     }
    ],
-   "heat": 247.2
+   "heat": 230.7
   },
   {
    "cat": "sector",
-   "time": "2026-12-12 21:00",
-   "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-   "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+   "time": "2026-12-13 04:42",
+   "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+     "u": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
      "t": "sec"
     }
    ],
-   "heat": 247.2
+   "heat": 230.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-13 03:53",
+   "title": "LADWP Offers Interim Bill Pay After ‘Malicious’ Activity Spotted",
+   "summary": "The Los Angeles Department of Water and Power said Friday it was offering a temporary way for customers to pay bills online, after attempted “malicious” activity was observed on it…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-12/ladwp-offers-interim-bill-pay-after-malicious-activity-spotted",
+     "t": "sec"
+    }
+   ],
+   "heat": 230.1
   },
   {
    "cat": "stock",
@@ -405,12 +405,26 @@
      "t": "sec"
     }
    ],
-   "heat": 92.0
+   "heat": 108.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 10:00",
+   "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+   "summary": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+     "t": "sec"
+    }
+   ],
+   "heat": 87.1
   },
   {
    "cat": "stock",
    "time": "2026-12-12 22:30",
-   "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
+   "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
    "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for …",
    "srcs": [
     {
@@ -419,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 75.5
+   "heat": 85.2
   },
   {
    "cat": "stock",
@@ -433,7 +447,63 @@
      "t": "sec"
     }
    ],
-   "heat": 75.3
+   "heat": 85.1
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 06:45",
+   "title": "Ctt Pharmaceutical director buys $180 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 06:00",
+   "title": "Community West Bancshares director buys $46,070 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 05:31",
+   "title": "Artivion executive Lance A. Berry sells $373,995 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/artivion-executive-lance-a-berry-sells-373995-in-stock-93CH-5083826",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.4
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 05:30",
+   "title": "Comfort Systems USA CEO sells $5.66M in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/comfort-systems-usa-ceo-sells-566m-in-common-stock-93CH-5083825",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.4
   },
   {
    "cat": "stock",
@@ -447,21 +517,49 @@
      "t": "sec"
     }
    ],
-   "heat": 74.7
+   "heat": 84.4
   },
   {
    "cat": "stock",
-   "time": "2026-12-12 07:06",
-   "title": "AI Stocks Rebound as Oil Prices Retreat",
-   "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are William Blair Inv…",
+   "time": "2026-12-13 05:15",
+   "title": "Essential Utilities executive sells $11,774 in common stock",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/essential-utilities-executive-sells-11774-in-common-stock-93CH-5083820",
+     "t": "agg"
     }
    ],
-   "heat": 72.9
+   "heat": 84.3
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 05:01",
+   "title": "Crexendo officer Jon Brinton buys $23,450 in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.3
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-13 04:46",
+   "title": "Hasbro CFO Gina Goetter sells $325,535 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
+     "t": "agg"
+    }
+   ],
+   "heat": 84.3
   },
   {
    "cat": "stock",
@@ -475,21 +573,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-12 17:15",
-   "title": "Uranium Energy CFO buys $52,000 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/uranium-energy-cfo-buys-52000-in-company-stock-93CH-5083616",
-     "t": "agg"
-    }
-   ],
-   "heat": 72.6
+   "heat": 82.5
   },
   {
    "cat": "stock",
@@ -503,7 +587,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.6
+   "heat": 82.4
   },
   {
    "cat": "stock",
@@ -517,91 +601,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-12 16:01",
-   "title": "Amtech Systems CEO buys $49,455 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/amtech-systems-ceo-buys-49455-in-company-stock-93CH-5083600",
-     "t": "agg"
-    }
-   ],
-   "heat": 72.4
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-12 15:31",
-   "title": "QCR Holdings director buys $181k in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
-     "t": "agg"
-    }
-   ],
-   "heat": 72.3
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-12 00:12",
-   "title": "Stock Market Today: Could the S&P 500 Fall Below 7,000 Before Christmas? - Coinpaper",
-   "summary": "Stock Market Today: Could the S&P 500 Fall Below 7,000 Before Christmas? &nbsp;&nbsp; Coinpaper",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS05Sbk9BS0tBZXFTWFpjQm93WktrbGxKWWNQSkRseThQLUx0SG5oTFZKdW1PMDlLNTEyT1JIZUhqTnJOX0JQU2dqdUF3OHlYQXZQRFhCWWtSMkJkNWpram5kcUlJd0NNOFlkbjBlSk11b0hjN3JTTW1hZThqTDNqS0xlMGZLTFNzNTNQR1FaSm5rRWF4VWNja2RqN241Vl9ENnBlcg?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-11 21:44",
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Trade Mixed as Trump’s Council Hails ‘Fantastic’ Nov - Benzinga",
-   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Trade Mixed as Trump’s Council Hails ‘Fantastic’ Nov &nbsp;&nbsp; Benzinga",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHMxa09neGs3LXdMcGhONEE0amhRd3VFNnVfWGpBOGE3a3lHQkhIcXhpdkFVZUNiM09sNE9qR2JNVWZsS3JSYVVvNmZBeGpTajNrY2EtcnJCdV80UHZiVGY1dC05SkJteTNfajZHNXdJWnZFcUwzN1RKZmZsY21CM1Jya3ZQSzB5VEdNVmwydEJHdVVza3NjeFZLS3JmQXNFWDlybUZGWUMtVEV0MkJ1clh4a0dfdXQybjhrblV4R1pyT09TOEJZOHZrUzBlN2xtUWdRR3NSbnVSOW1UeHBES3pnNElWRkk2SWlDZXlRLWRXMERZeGhIc3hQeWR1YnJCaENNM09reGhqRk01MXkwR01QOGNzdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.4
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-11 21:31",
-   "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg.com",
-   "summary": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll &nbsp;&nbsp; Bloomberg.com",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 71.3
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-10 05:00",
-   "title": "Can S&P 500 Investors Escape AI Stock Risks? Vanguard Research Shows How. - The Motley Fool",
-   "summary": "Can S&P 500 Investors Escape AI Stock Risks? Vanguard Research Shows How. &nbsp;&nbsp; The Motley Fool",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGVPZm10MmdXX1hvUEJ4STlZYl9KaENQV0txOTlHQmc3NklTQWdXTmVUenBWQWItNHBPV3NmamNjVmk1NnllTzRvbHNSLUJkSlhNTU1KaW1iSGx2M2Uwc2ZSc1E5RjlSYzVfZUVlbVJ4MFJuM1Jrbm1KNDZFSzFYUVNjNGI5Rk80MW1QVVRfT1hRUlJZQ0JxTmhEaTljSFR5T0ZhY0lYcTNtUEs1cWFOaExRRWNCVW5jNGc?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
+   "heat": 82.2
   },
   {
    "cat": "global",
@@ -615,7 +615,7 @@
      "t": "agg"
     }
    ],
-   "heat": 33.1
+   "heat": 30.8
   },
   {
    "cat": "global",
@@ -629,49 +629,7 @@
      "t": "agg"
     }
    ],
-   "heat": 28.7
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-12 00:15",
-   "title": "Gold’s Near-Term Outlook Hinges on the Senate’s Efforts to Avert a Shutdown",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/golds-nearterm-outlook-hinges-on-the-senates-efforts-to-avert-a-shutdown-200693413",
-     "t": "agg"
-    }
-   ],
-   "heat": 25.8
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-11 19:12",
-   "title": "Gold Vs. Silver: Is the Historic Correlation About to Break?",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-vs-silver-is-the-historic-correlation-about-to-break-200693390",
-     "t": "agg"
-    }
-   ],
-   "heat": 24.9
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-11 15:18",
-   "title": "Gold Bounces Off Demand: Real Recovery or Pause Ahead?",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-bounces-off-demand-real-recovery-or-pause-ahead-200693373",
-     "t": "agg"
-    }
-   ],
-   "heat": 24.3
+   "heat": 26.4
   },
   {
    "cat": "global",
@@ -703,6 +661,48 @@
   },
   {
    "cat": "global",
+   "time": "2026-12-12 00:15",
+   "title": "Gold’s Near-Term Outlook Hinges on the Senate’s Efforts to Avert a Shutdown",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/golds-nearterm-outlook-hinges-on-the-senates-efforts-to-avert-a-shutdown-200693413",
+     "t": "agg"
+    }
+   ],
+   "heat": 23.5
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-11 19:12",
+   "title": "Gold Vs. Silver: Is the Historic Correlation About to Break?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/gold-vs-silver-is-the-historic-correlation-about-to-break-200693390",
+     "t": "agg"
+    }
+   ],
+   "heat": 22.7
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-11 15:18",
+   "title": "Gold Bounces Off Demand: Real Recovery or Pause Ahead?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/gold-bounces-off-demand-real-recovery-or-pause-ahead-200693373",
+     "t": "agg"
+    }
+   ],
+   "heat": 22.0
+  },
+  {
+   "cat": "global",
    "time": "2026-12-12 02:33",
    "title": "The Energy Report: Holiday Oil Spill",
    "summary": "",
@@ -713,7 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 22.2
+   "heat": 19.9
   },
   {
    "cat": "global",
@@ -727,7 +727,7 @@
      "t": "agg"
     }
    ],
-   "heat": 21.2
+   "heat": 19.0
   },
   {
    "cat": "global",
@@ -741,7 +741,7 @@
      "t": "agg"
     }
    ],
-   "heat": 20.5
+   "heat": 18.2
   },
   {
    "cat": "global",
@@ -755,7 +755,7 @@
      "t": "agg"
     }
    ],
-   "heat": 20.2
+   "heat": 18.0
   },
   {
    "cat": "global",
@@ -769,7 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 16.6
+   "heat": 14.4
   },
   {
    "cat": "global",
@@ -783,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 16.4
+   "heat": 14.2
   },
   {
    "cat": "global",
@@ -801,17 +801,17 @@
   },
   {
    "cat": "global",
-   "time": "2026-12-11 12:37",
-   "title": "英伟达压哨补交10-Q表，并宣布黄仁勋基本年薪降至1美元",
-   "summary": "英伟达压哨补交10-Q表，并宣布黄仁勋基本年薪降至1美元 &nbsp;&nbsp; 财联社",
+   "time": "2026-12-13 10:26",
+   "title": "08:49:53【网络攻击致欧洲多家廉航乘客信息泄露】",
+   "summary": "08:49:53【网络攻击致欧洲多家廉航乘客信息泄露】 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
      "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxcV9odWJyNE1aRkVJM2FQdGRWdzJNYnFDS182R1l6RG93NzdmbG5IX0J2ZW8zTXZMZzY4VDdmbzhaRmVwY3R3cg?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5adVh5NmRUTEpHUmhGendJa0xmTjRnTnctMnJuLUlSSXdIcnQySVRrZXZYOS1TQ2w3c05LdnF2cFpyMF9LSmxUYw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 9.8
+   "heat": 11.2
   },
   {
    "cat": "crypto",
@@ -825,7 +825,21 @@
      "t": "sec"
     }
    ],
-   "heat": 75.3
+   "heat": 73.0
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-13 05:59",
+   "title": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+     "t": "agg"
+    }
+   ],
+   "heat": 72.5
   },
   {
    "cat": "crypto",
@@ -839,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.2
+   "heat": 69.9
   },
   {
    "cat": "crypto",
@@ -853,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 63.6
+   "heat": 61.3
   },
   {
    "cat": "crypto",
@@ -867,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 62.6
+   "heat": 60.3
   },
   {
    "cat": "crypto",
@@ -881,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.6
+   "heat": 58.3
   },
   {
    "cat": "crypto",
@@ -895,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.4
+   "heat": 58.1
   },
   {
    "cat": "crypto",
@@ -909,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.0
+   "heat": 57.7
   },
   {
    "cat": "crypto",
@@ -923,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.0
+   "heat": 57.7
   },
   {
    "cat": "crypto",
@@ -937,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.9
+   "heat": 57.7
   },
   {
    "cat": "crypto",
@@ -951,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.9
+   "heat": 57.6
   },
   {
    "cat": "crypto",
@@ -965,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.8
+   "heat": 57.5
   },
   {
    "cat": "crypto",
@@ -979,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.7
+   "heat": 57.4
   },
   {
    "cat": "crypto",
@@ -993,21 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.6
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-11 19:52",
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-   "srcs": [
-    {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "t": "sec"
-    }
-   ],
-   "heat": 59.0
+   "heat": 57.3
   },
   {
    "cat": "crypto",
@@ -1021,21 +1021,21 @@
      "t": "sec"
     }
    ],
-   "heat": 26.2
+   "heat": 27.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-11 12:34",
-   "title": "12:34:37【人民日报评论：国产算力 撑起中国AI下一程】",
-   "summary": "12:34:37【人民日报评论：国产算力 撑起中国AI下一程】 &nbsp;&nbsp; 财联社",
+   "time": "2026-12-10 09:02",
+   "title": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋",
+   "summary": "XPU浪潮来袭！博通财报会实录：AI算力需求强劲 头部大模型厂自研芯片大势所趋 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
      "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KS25mMFdINmdDVUZCenhnaDg3RVY2ZXNiLVA3N0x1T01wb184akdpMjNSNjZfaXJac0VJOHUtZ1o4enNFaktjRw?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xNFQxSGZIb0JpRHVKU19US2RLZUZqVzExdlFlS1NNM3psNzllZmNRYWxmdXhSY2hrT1RiSlhEbUY5S0s3UXgtZg?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 241.8
+   "heat": 228.0
   },
   {
    "cat": "sector",
@@ -1049,7 +1049,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.1
+   "heat": 224.8
   }
  ]
 }
