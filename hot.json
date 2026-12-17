@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18 01:28",
+ "updated": "2026-12-18 05:39",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-18 01:08",
+   "time": "2026-12-18 02:54",
    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-   "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
    "srcs": [
     {
      "n": "CNBC",
@@ -13,123 +13,95 @@
      "t": "sec"
     }
    ],
+   "heat": 275.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 03:48",
+   "title": "Bloomberg Businessweek Daily: Nvidia’s 2027 Wild Card (Podcast)",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-17/bloomberg-businessweek-daily-nvidia-s-2027-wild-card-podcast",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 03:39",
+   "title": "Nvidia Proposes Revenue-Sharing Terms to Cloud Providers",
+   "summary": "Nvidia is proposing a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers. Ed Ludlow reports. (Sour…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-proposes-revenue-sharing-terms-to-cloud-providers-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 02:40",
+   "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+   "summary": "Nvidia Corp. has begun proposing pricing terms and other details of a new business model under which it will retain ownership of data center servers outside the US and share revenu…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+     "t": "sec"
+    }
+   ],
+   "heat": 263.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 05:08",
+   "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+   "summary": "Micron Technology Inc., the largest US maker of memory chips, delivered a sales forecast that failed to impress investors, underscoring the high expectations surrounding a company …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+     "t": "sec"
+    }
+   ],
+   "heat": 259.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 05:16",
+   "title": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
+   "summary": "The AI borrowing spree is set to reach new heights in 2027, though the frenzy may ease thereafter, according to Morgan Stanley.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley",
+     "t": "sec"
+    }
+   ],
    "heat": 243.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-17 22:46",
-   "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-   "summary": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
+   "time": "2026-12-18 05:14",
+   "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+   "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+     "u": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
      "t": "sec"
     }
    ],
-   "heat": 239.5
+   "heat": 243.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-17 22:28",
-   "title": "Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate",
-   "summary": "Commerce Secretary Howard Lutnick said he expects former Megaspeed International Pte executive Alice Huang, who played a central role in the Nvidia Corp. scandal, to be indicted “v…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
-     "t": "sec"
-    }
-   ],
-   "heat": 239.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-17 22:23",
-   "title": "Lutnick Defends Record on Chip Curbs in Fiery Start to Hearing",
-   "summary": "Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from P…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
-     "t": "sec"
-    }
-   ],
-   "heat": 239.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 01:13",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 224.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 01:08",
-   "title": "End of the Road for Vision Pro? + Apple’s AI Features Delay | Power On with Mark Gurman",
-   "summary": "Bloomberg’s Mark Gurman and Chris Welch discuss the uncertain future of Apple’s Vision Pro following major inventory shortages, dwindling consumer interest and a broader internal s…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-17/power-on-podcast-is-the-vision-pro-dead-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 223.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 00:42",
-   "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-   "summary": "Peru closed a financing deal worth up to $2 billion with international banks to help ease a liquidity crunch at ailing state-owned oil company Petroperu.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-     "t": "sec"
-    }
-   ],
-   "heat": 223.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 00:33",
-   "title": "Analysis: China’s LGFVs Still Turn to Residents for High-Cost Funding",
-   "summary": "Analysis: China’s LGFVs Still Turn to Residents for High-Cost Funding &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2cxMUVqM19OV0lHX0FtUk9teDJheG4yVm00cHZoSG5HX1h6WjMwSGZPUDVpYXB1Z2RCMy1acy1mXzhZYkZwLW85RUZNZ0ptYzRDY0s5aHpKYlIwZmlMa3JYT3RQSHBRdUJEM2RySkY4U1pTUTVfdkxROGNtOGJRVWtQZURvRDE1NFVfMld1bnI5eWw2c2d5RzZWbTdLMTVfeFNRNDk2c1MzY2MtaXhrSDRaVW5zQ1FNaVZxVC1ZSQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 223.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 00:26",
-   "title": "How to protect your money and data from AI threats — and prepare for outages",
-   "summary": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 223.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 00:17",
+   "time": "2026-12-18 05:10",
    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
    "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
    "srcs": [
@@ -139,7 +111,35 @@
      "t": "sec"
     }
    ],
-   "heat": 223.8
+   "heat": 243.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 05:00",
+   "title": "Credit Edge: Morgan Stanley Sees AI Debt Peak in 2027 (Podcast)",
+   "summary": "Debt issuance to support AI investment is expected to hit another record next year, though the pace may slow after that, according to Morgan Stanley. “I do think that 2027 may be v…",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-17/credit-edge-morgan-stanley-sees-ai-debt-peak-in-2027-podcast",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 04:57",
+   "title": "Cyberattackers Have Released Personal Information, Alberta Says",
+   "summary": "A cyberattack targeting the Alberta government has resulted in residents’ data being released online in a mass leak, a provincial official said.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-17/cyberattackers-have-released-personal-information-alberta-says",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.9
   }
  ]
 }
