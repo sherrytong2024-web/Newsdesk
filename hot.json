@@ -1,53 +1,25 @@
 {
- "updated": "2026-12-18 19:49",
+ "updated": "2026-12-19 01:11",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-18 19:25",
-   "title": "Here's Why China Got Nvidia's Best AI Chips (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-18 21:33",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-18/here-s-why-china-got-nvidia-s-best-ai-chips-podcast",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
      "t": "sec"
     }
    ],
-   "heat": 255.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 18:42",
-   "title": "After Dropping Megaspeed, Bain-Owned Data Center Cuts Another Tenant",
-   "summary": "Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia as part of its efforts to comply with the Trump administration’s new chip curbs.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 13:22",
-   "title": "Singapore Banks Suffer $44 Billion Rout on AI Lending Fears",
-   "summary": "Singapore’s biggest banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southe…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.9
+   "heat": 247.4
   },
   {
    "cat": "sector",
    "time": "2026-12-18 05:08",
    "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
-   "summary": "Micron Technology Inc. slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast, a sign some investors were hoping for a bigge…",
+   "summary": "Micron Technology Inc. slipped after the largest US memory-chip maker delivered an underwhelming sales forecast, a sign some investors were hoping for a bigger payoff from artifici…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
@@ -55,17 +27,87 @@
      "t": "sec"
     }
    ],
-   "heat": 245.6
+   "heat": 244.7
   },
   {
    "cat": "sector",
-   "time": "2026-12-18 19:30",
-   "title": "Leaning Into Middle-Market Lending With Santander: FICC Special",
-   "summary": "Commercial banking remains red hot across developed and emerging markets, with lenders looking to expand their geographic footprint amid a more competitive operating environment. C…",
+   "time": "2026-12-19 00:01",
+   "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+   "summary": "Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls, in a combative defense against ac…",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-18/leaning-into-middle-market-lending-with-santander-ficc-special",
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-18/huang-safety-as-nvidia-ceo-holds-for-now-says-ives-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-18 21:49",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.4
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 01:02",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 240.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 01:00",
+   "title": "CFTC Prediction Market Plan Stirs Alarm in Derivatives Industry",
+   "summary": "A recent regulatory proposal aimed at strengthening protections for prediction market bettors has alarmed Wall Street firms that fear it could upend a system they’ve relied on for …",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
+     "t": "sec"
+    }
+   ],
+   "heat": 240.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 00:59",
+   "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+   "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 240.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 00:35",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
      "t": "sec"
     }
    ],
@@ -73,27 +115,13 @@
   },
   {
    "cat": "sector",
-   "time": "2026-12-18 19:28",
-   "title": "Slopaganda, Human, Agency: Top’ 2024 Words of the Year Reflect AI Fears",
-   "summary": "Lexicographers didn’t use the word “AI” in their words of the year. But they clearly felt it",
+   "time": "2026-12-19 00:11",
+   "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+   "summary": "The 88-9 vote ends years of partisan divide among lawmakers who had failed to negotiate a new farm bill since the prior one expired in 2023.",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/newsletters/2026-12-18/slopaganda-human-agency-top-2024-words-of-the-year-reflect-ai-fears",
-     "t": "sec"
-    }
-   ],
-   "heat": 239.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 18:45",
-   "title": "Oura Rival Whoop Plans New AI Features to Predict Health, Optimize Fitness",
-   "summary": "The fitness hardware maker is betting on even more artificial intelligence&nbsp;features as it pushes to be a bigger player in healthcare.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html",
      "t": "sec"
     }
    ],
@@ -101,45 +129,17 @@
   },
   {
    "cat": "sector",
-   "time": "2026-12-18 18:14",
-   "title": "Commentary: A Sex Worker’s Killing Exposes Gaps in China’s Safety Net",
-   "summary": "Commentary: A Sex Worker’s Killing Exposes Gaps in China’s Safety Net &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWtCUHZ1WlBMV3VtS0d4WlV3OGJ6ZjQ4d244RmpKc1VNNjVPYV9mYVNBYnBJWkVXblNBOXpTNVFCTnFJNVpTdXdZMmJuUTB2VFcyTUZNTHFmcnBOMUtReGVOTVNJMkFfR2hWRWZBUDNYbWZPc2hVUjVzeE1EMVZZVnZFWmpZQ3pWaml2bks2cVhlUDJZLXViTU01SHV4WHQ1b2R1WS14NkRhVHEtclkyaEpseF9nZlNKN0lCSFhR?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 239.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 17:56",
-   "title": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year",
-   "summary": "Zambia’s currency has erased a gain which made it the world’s best-performing currency as recently as August.",
+   "time": "2026-12-18 23:50",
+   "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+   "summary": "The US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for s…",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
      "t": "sec"
     }
    ],
-   "heat": 239.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 17:29",
-   "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
-   "summary": "Polish Prime Minister Donald Tusk said artificial intelligence is increasingly being used in escalating cyber attacks on the country.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland",
-     "t": "sec"
-    }
-   ],
-   "heat": 239.6
+   "heat": 239.8
   }
  ]
 }
