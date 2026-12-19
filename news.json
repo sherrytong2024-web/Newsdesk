@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-19 19:16",
+ "updated": "2026-12-20 00:19",
  "items": [
-  {
-   "cat": "macro",
-   "time": "2026-12-19 01:11",
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 57.0
-  },
   {
    "cat": "macro",
    "time": "2026-12-19 04:03",
@@ -27,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 55.5
+   "heat": 50.6
   },
   {
    "cat": "macro",
@@ -41,35 +27,35 @@
      "t": "agg"
     }
    ],
-   "heat": 49.6
+   "heat": 44.7
   },
   {
    "cat": "macro",
-   "time": "2026-12-19 03:58",
-   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "time": "2026-12-19 21:00",
+   "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace",
+   "summary": "Florida is leading a nationwide surge in small-business bankruptcy filings, as years of rising costs, high interest rates and labor shortages take a toll on mom-and-pop businesses.",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/florida-s-small-businesses-are-going-bankrupt-at-a-record-pace",
      "t": "sec"
     }
    ],
-   "heat": 41.4
+   "heat": 39.4
   },
   {
    "cat": "macro",
-   "time": "2026-12-19 03:58",
-   "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
-   "summary": "Duffy reiterated a router installed by government contractor L3Harris Technologies at an FAA facility is believed to have triggered the outage.",
+   "time": "2026-12-19 20:00",
+   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html",
+     "u": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
      "t": "sec"
     }
    ],
-   "heat": 41.4
+   "heat": 39.3
   },
   {
    "cat": "macro",
@@ -83,7 +69,7 @@
      "t": "agg"
     }
    ],
-   "heat": 39.1
+   "heat": 34.2
   },
   {
    "cat": "macro",
@@ -97,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 36.0
+   "heat": 32.0
   },
   {
    "cat": "macro",
@@ -111,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 36.0
+   "heat": 32.0
   },
   {
    "cat": "macro",
@@ -125,7 +111,21 @@
      "t": "sec"
     }
    ],
-   "heat": 36.0
+   "heat": 32.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-19 21:28",
+   "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+   "summary": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedH…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 27.5
   },
   {
    "cat": "macro",
@@ -139,21 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.1
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-19 07:28",
-   "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-   "summary": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designe…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 30.0
+   "heat": 25.3
   },
   {
    "cat": "macro",
@@ -167,7 +153,7 @@
      "t": "agg"
     }
    ],
-   "heat": 27.5
+   "heat": 22.7
   },
   {
    "cat": "macro",
@@ -181,7 +167,7 @@
      "t": "agg"
     }
    ],
-   "heat": 25.6
+   "heat": 20.7
   },
   {
    "cat": "macro",
@@ -195,7 +181,7 @@
      "t": "agg"
     }
    ],
-   "heat": 18.5
+   "heat": 17.6
   },
   {
    "cat": "macro",
@@ -209,13 +195,27 @@
      "t": "agg"
     }
    ],
-   "heat": 18.1
+   "heat": 17.3
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-18 16:22",
+   "title": "USD/JPY: Hawkish BoJ Hike Gives Yen a Chance",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/usdjpy-hawkish-boj-hike-gives-yen-a-chance-200693842",
+     "t": "agg"
+    }
+   ],
+   "heat": 16.7
   },
   {
    "cat": "sector",
    "time": "2026-12-19 16:44",
-   "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
-   "summary": "Taiwan’s Ministry of Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+   "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+   "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulat…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
@@ -223,7 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.6
+   "heat": 282.7
   },
   {
    "cat": "sector",
@@ -237,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 253.9
+   "heat": 281.1
   },
   {
    "cat": "sector",
@@ -251,39 +251,53 @@
      "t": "sec"
     }
    ],
-   "heat": 253.7
+   "heat": 280.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 10:59",
-   "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
-   "summary": "",
+   "time": "2026-12-15 17:49",
+   "title": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model",
+   "summary": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/economy-news/taiwan-to-investigate-usblacklisted-firms-over-alleged-ai-chip-smuggling-5096435",
-     "t": "agg"
-    }
-   ],
-   "heat": 252.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 17:53",
-   "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
-   "summary": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activit…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 243.8
+   "heat": 280.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 17:46",
+   "time": "2026-12-20 00:00",
+   "title": "Brokers Are Selling a Chance to Collect Google’s Monopoly Money",
+   "summary": "Seaport Global is one firm selling claims tied to the search giant’s loss of an antitrust case",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-19/brokers-are-selling-a-chance-to-collect-google-s-monopoly-money",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 23:04",
+   "title": "How Struggling Cities Become Investable Again",
+   "summary": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The Ge…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 22:59",
    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "srcs": [
@@ -293,119 +307,133 @@
      "t": "sec"
     }
    ],
-   "heat": 243.7
+   "heat": 267.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 16:26",
-   "title": "‘Dune’ China Premiere Scrapped Amid Reported Dalai Lama Row",
-   "summary": "The China premiere of Dune: Part Three has been canceled, after advance screenings were scrapped in several major cities.",
+   "time": "2026-12-19 22:17",
+   "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+   "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 22:00",
+   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+   "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 21:12",
+   "title": "Trump’s Asia Policy Raises Risks for US Allies",
+   "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his rema…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 21:03",
+   "title": "Can Trump Sustain His Embrace of Xi?",
+   "summary": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland an…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 267.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 21:00",
+   "title": "Tech Disruptors: Inside CES 2027 With CTA CEO Kinsey Fabrizio",
+   "summary": "CES 2027 could mark a shift from AI hype to real-world adoption across consumer devices, digital health, robotics and mobility. Consumer Technology Association CEO Kinsey Fabrizio …",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/-dune-china-premiere-scrapped-amid-reported-dalai-lama-row",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-19/tech-disruptors-inside-ces-2027-with-cta-ceo-kinsey-fabrizio",
      "t": "sec"
     }
    ],
-   "heat": 243.5
+   "heat": 267.4
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 15:32",
-   "title": "Anthropic expands Claude safeguards on AI research",
-   "summary": "Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.",
+   "time": "2026-12-19 21:00",
+   "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, the",
+   "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+     "u": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
      "t": "sec"
     }
    ],
-   "heat": 243.4
+   "heat": 267.4
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 14:17",
-   "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
-   "summary": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid conc…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-     "t": "sec"
-    }
-   ],
-   "heat": 243.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 13:02",
-   "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
-   "summary": "Aldi’s Australian business said a “security incident” has hit some of the supermarket chain’s applications and systems, as the country reels from a wave of cyberattacks.",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
-     "t": "sec"
-    }
-   ],
-   "heat": 243.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 12:28",
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "time": "2026-12-19 20:20",
+   "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+   "summary": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "u": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
      "t": "sec"
     }
    ],
-   "heat": 242.9
+   "heat": 267.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 10:11",
-   "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-   "summary": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expans…",
+   "time": "2026-12-19 19:17",
+   "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
+   "summary": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 242.5
+   "heat": 267.2
   },
   {
-   "cat": "sector",
-   "time": "2026-12-19 10:00",
-   "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
-   "summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial inte…",
+   "cat": "stock",
+   "time": "2026-12-19 21:37",
+   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+   "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
      "t": "sec"
     }
    ],
-   "heat": 242.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 09:00",
-   "title": "Weekend Long Read: A Former Tech Worker Dons Clown Makeup, After Finally Dropping the Act",
-   "summary": "Weekend Long Read: A Former Tech Worker Dons Clown Makeup, After Finally Dropping the Act &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSVBIOHQyOEJwcmJ4YmJSeDZZR00tdDk4NmZ1NnNkWTVWOHBVWTd3aC1rbHpLWFA2eFBtdlh4Ri1kTUJDaEFGOEJ2ZUp2TkplQXdVRGlZMVhFRmlwLXRWclRpZ296SGFIejZsSlotakRLakpVVktIV2NBakxtSXBWaHo2TFNJT3B6anQtYVpwUF92SE81LUducE5rX1A0YXFBUTk5WUpESEt3RmV6TURJOV9BTmZCU2g4RW9md3QtSTdWbTNreGFIZEp2Um85VDc4R2JHbERKMHVyZw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 242.3
+   "heat": 83.5
   },
   {
    "cat": "stock",
@@ -419,7 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.5
+   "heat": 82.6
   },
   {
    "cat": "stock",
@@ -433,147 +461,63 @@
      "t": "sec"
     }
    ],
-   "heat": 102.0
+   "heat": 81.1
   },
   {
    "cat": "stock",
-   "time": "2026-12-19 06:49",
-   "title": "Stock Movers: Jabil, Nike, Alkermes (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-18/stock-movers-jabil-nike-alkermes-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 101.9
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 05:04",
-   "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-   "summary": "The one guarantee for investors in the final trading weeks of 2026 is that things could get very dicey.",
+   "time": "2026-12-19 05:39",
+   "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+   "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html",
+     "u": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
      "t": "sec"
     }
    ],
-   "heat": 101.6
+   "heat": 80.9
   },
   {
    "cat": "stock",
-   "time": "2026-12-19 02:07",
-   "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 101.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-18 23:43",
-   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching - Coinpaper",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching &nbsp;&nbsp; Coinpaper",
+   "time": "2026-12-19 05:31",
+   "title": "The stock market is not the economy. Or is it? - Marketplace.org",
+   "summary": "The stock market is not the economy. Or is it? &nbsp;&nbsp; Marketplace.org",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 100.7
+   "heat": 80.9
   },
   {
    "cat": "stock",
-   "time": "2026-12-19 11:10",
-   "title": "Bumble stock delivers 68% return after InvestingPro Fair Value call",
+   "time": "2026-12-19 13:16",
+   "title": "Destination XL director Elaine Rubin sells $220 in stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/investment-ideas/bumble-stock-delivers-68-return-after-investingpro-fair-value-call-93CH-5096444",
+     "u": "https://www.investing.com/news/insider-trading-news/destination-xl-director-elaine-rubin-sells-220-in-stock-93CH-5096487",
      "t": "agg"
     }
    ],
-   "heat": 100.6
+   "heat": 80.2
   },
   {
    "cat": "stock",
-   "time": "2026-12-19 11:02",
-   "title": "Robinhood stock fell 54% — InvestingPro’s Fair Value saw it coming",
+   "time": "2026-12-19 13:16",
+   "title": "Crescent Biopharma COO sells $106,053 in company stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/investment-ideas/robinhood-stock-fell-54--investingpros-fair-value-saw-it-coming-93CH-5096438",
+     "u": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-coo-sells-106053-in-company-stock-93CH-5096486",
      "t": "agg"
     }
    ],
-   "heat": 100.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 10:45",
-   "title": "Kewaunee Scientific CEO sells $69,084 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/kewaunee-scientific-ceo-sells-69084-in-company-stock-93CH-5096433",
-     "t": "agg"
-    }
-   ],
-   "heat": 100.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 10:31",
-   "title": "GeneDx Holdings CFO sells $186,214 in common stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/genedx-holdings-cfo-sells-186214-in-common-stock-93CH-5096426",
-     "t": "agg"
-    }
-   ],
-   "heat": 100.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 10:31",
-   "title": "Prospect Capital director buys $26,750 in common stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/prospect-capital-director-buys-26750-in-common-stock-93CH-5096427",
-     "t": "agg"
-    }
-   ],
-   "heat": 100.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 10:15",
-   "title": "Korro Bio executive Oliver Dolan sells $17,585 in common stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
-     "t": "agg"
-    }
-   ],
-   "heat": 100.5
+   "heat": 80.2
   },
   {
    "cat": "stock",
@@ -587,7 +531,7 @@
      "t": "sec"
     }
    ],
-   "heat": 100.0
+   "heat": 80.0
   },
   {
    "cat": "stock",
@@ -601,7 +545,7 @@
      "t": "sec"
     }
    ],
-   "heat": 100.0
+   "heat": 80.0
   },
   {
    "cat": "stock",
@@ -615,21 +559,91 @@
      "t": "sec"
     }
    ],
-   "heat": 100.0
+   "heat": 80.0
   },
   {
-   "cat": "global",
-   "time": "2026-12-19 02:25",
-   "title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
-   "summary": "JPMorgan Asset Management outlines five possible 2027 market surprises, including oil below $60, double-digit agency MBS returns and euro-dollar parity.",
+   "cat": "stock",
+   "time": "2026-12-18 23:43",
+   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching - Coinpaper",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching &nbsp;&nbsp; Coinpaper",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 33.2
+   "heat": 79.9
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-17 23:27",
+   "title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper",
+   "summary": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes &nbsp;&nbsp; Coinpaper",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-17 06:13",
+   "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+   "summary": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap &nbsp;&nbsp; Bloomberg",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-16 21:55",
+   "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+   "summary": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi &nbsp;&nbsp; Benzinga",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-16 19:18",
+   "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
+   "summary": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth &nbsp;&nbsp; Bloomberg",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEdhZHJZbXdkWnBHQVhxYmtxdk1vLWdVWm1NMzhQdkNsZmFiMHN3ZUlxTmtkVWJvbDE2LVJYbzJ4QzZKbUVuTzFic19IT1dQNE0tb28zVWk4YUZYMTJxTHFxZ29CbTdTY2ZxbHp3X0tKT05LOFFncHpZeHptbDJJMGwwZ2Q1aDM2NWEtNy1vUl9adnVJMV85U1RQVUxZYndPRGNPQkdyZGJMaTROdUYzWEk0RHdZZDFmd1E?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 76.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-19 22:56",
+   "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Str…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+     "t": "sec"
+    }
+   ],
+   "heat": 23.8
   },
   {
    "cat": "global",
@@ -643,49 +657,21 @@
      "t": "agg"
     }
    ],
-   "heat": 27.3
+   "heat": 22.4
   },
   {
    "cat": "global",
-   "time": "2026-12-18 19:33",
-   "title": "How US Dollar Strength Impacts Emerging Markets and Global Investments",
+   "time": "2026-12-19 16:02",
+   "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
    "summary": "",
    "srcs": [
     {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/how-us-dollar-strength-impacts-emerging-markets-and-global-investments-200693863",
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
      "t": "agg"
     }
    ],
-   "heat": 18.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-18 19:03",
-   "title": "US Dollar’s Weekly RSI Topped 77 - Here’s What Followed",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/us-dollars-weekly-rsi-topped-77--heres-what-followed-200693858",
-     "t": "agg"
-    }
-   ],
-   "heat": 18.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-18 20:45",
-   "title": "Earn 4% with this CD and take your money out whenever you want",
-   "summary": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/select/marcus-no-penalty-cd/",
-     "t": "sec"
-    }
-   ],
-   "heat": 16.2
+   "heat": 20.6
   },
   {
    "cat": "global",
@@ -699,21 +685,35 @@
      "t": "agg"
     }
    ],
-   "heat": 14.9
+   "heat": 18.1
   },
   {
    "cat": "global",
-   "time": "2026-12-18 17:52",
-   "title": "Why Is Gold Falling and Who’s Selling While Central Banks Buy?",
-   "summary": "",
+   "time": "2026-12-19 21:50",
+   "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+   "summary": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the Hou…",
    "srcs": [
     {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/why-is-gold-falling-and-whos-selling-while-central-banks-buy-200693854",
-     "t": "agg"
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+     "t": "sec"
     }
    ],
-   "heat": 13.8
+   "heat": 15.6
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-18 20:45",
+   "title": "Earn 4% with this CD and take your money out whenever you want",
+   "summary": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/select/marcus-no-penalty-cd/",
+     "t": "sec"
+    }
+   ],
+   "heat": 15.4
   },
   {
    "cat": "global",
@@ -727,7 +727,49 @@
      "t": "agg"
     }
    ],
-   "heat": 11.7
+   "heat": 14.9
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-18 19:33",
+   "title": "How US Dollar Strength Impacts Emerging Markets and Global Investments",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/how-us-dollar-strength-impacts-emerging-markets-and-global-investments-200693863",
+     "t": "agg"
+    }
+   ],
+   "heat": 13.2
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-18 19:03",
+   "title": "US Dollar’s Weekly RSI Topped 77 - Here’s What Followed",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/us-dollars-weekly-rsi-topped-77--heres-what-followed-200693858",
+     "t": "agg"
+    }
+   ],
+   "heat": 13.1
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-18 17:52",
+   "title": "Why Is Gold Falling and Who’s Selling While Central Banks Buy?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/why-is-gold-falling-and-whos-selling-while-central-banks-buy-200693854",
+     "t": "agg"
+    }
+   ],
+   "heat": 12.9
   },
   {
    "cat": "global",
@@ -741,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 9.0
+   "heat": 8.1
   },
   {
    "cat": "global",
@@ -755,7 +797,7 @@
      "t": "sec"
     }
    ],
-   "heat": 8.6
+   "heat": 7.7
   },
   {
    "cat": "global",
@@ -769,17 +811,17 @@
      "t": "agg"
     }
    ],
-   "heat": 7.0
+   "heat": 6.2
   },
   {
    "cat": "global",
-   "time": "2026-12-17 06:48",
-   "title": "欧洲天然气价格跌破70欧元！美国LNG出口创纪录 暖冬预期缓解供应压力",
-   "summary": "欧洲天然气价格跌破70欧元！美国LNG出口创纪录 暖冬预期缓解供应压力 &nbsp;&nbsp; 财联社",
+   "time": "2026-12-17 14:45",
+   "title": "14:45:04 财联社12月17日电，杰富瑞将联合健康集团的目标价从436美元下调至424美元。",
+   "summary": "14:45:04 财联社12月17日电，杰富瑞将联合健康集团的目标价从436美元下调至424美元。 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
      "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WczhueG5OTkpHbDJmQjNaV0V1S1hDODRwXzFGbnM5MW5fNTRZcks1MGo1WHBMMVYxLUVJRFVyeVhwSThpaWxKWg?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XSEx6RndjUzE1WEFyVjl6dVZiNTFDUXc5aVNCM0N0TGtRSHZ3eHhHcHRWVlY2b20wbGdlTXhnMmMyMll2cnF3dA?oc=5",
      "t": "sec"
     }
    ],
@@ -801,6 +843,20 @@
   },
   {
    "cat": "crypto",
+   "time": "2026-12-19 23:00",
+   "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+   "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Inves…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+     "t": "sec"
+    }
+   ],
+   "heat": 67.8
+  },
+  {
+   "cat": "crypto",
    "time": "2026-12-19 05:58",
    "title": "Here’s what happened in crypto today",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -811,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 65.8
+   "heat": 64.9
   },
   {
    "cat": "crypto",
@@ -825,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 64.9
+   "heat": 64.1
   },
   {
    "cat": "crypto",
@@ -839,7 +895,21 @@
      "t": "sec"
     }
    ],
-   "heat": 64.9
+   "heat": 64.0
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-20 00:00",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "summary": "&#9654; Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin wi…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+     "t": "sec"
+    }
+   ],
+   "heat": 59.9
   },
   {
    "cat": "crypto",
@@ -853,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.6
+   "heat": 56.8
   },
   {
    "cat": "crypto",
@@ -867,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.6
+   "heat": 56.8
   },
   {
    "cat": "crypto",
@@ -881,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.3
+   "heat": 56.5
   },
   {
    "cat": "crypto",
@@ -895,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.1
+   "heat": 56.2
   },
   {
    "cat": "crypto",
@@ -909,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.7
+   "heat": 55.9
   },
   {
    "cat": "crypto",
@@ -923,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.6
+   "heat": 55.7
   },
   {
    "cat": "crypto",
@@ -937,21 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.5
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-18 21:54",
-   "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "summary": "Bitcoin Magazine JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target JPMorgan analysts said bitcoin positioning gauges reached record bearish…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-     "t": "sec"
-    }
-   ],
-   "heat": 52.4
+   "heat": 55.6
   },
   {
    "cat": "crypto",
@@ -965,7 +1021,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.8
+   "heat": 54.9
   },
   {
    "cat": "crypto",
@@ -979,21 +1035,7 @@
      "t": "sec"
     }
    ],
-   "heat": 29.8
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-19 03:00",
-   "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-   "summary": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could streng…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-     "t": "sec"
-    }
-   ],
-   "heat": 29.3
+   "heat": 29.0
   },
   {
    "cat": "crypto",
@@ -1007,21 +1049,7 @@
      "t": "sec"
     }
    ],
-   "heat": 28.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-18 20:54",
-   "title": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议",
-   "summary": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jWXdYN01sWHcyaW9qNi0zVzFmN1JfR0pBWW1HQUVYZmJuaXdCS055NUtGZm5lSm8zM3o2ZkttU2RMa3FWV3lEYg?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 240.3
+   "heat": 27.7
   }
  ]
 }
