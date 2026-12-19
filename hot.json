@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 04:45",
+ "updated": "2026-12-20 07:40",
  "items": [
   {
    "cat": "sector",
@@ -13,7 +13,7 @@
      "t": "sec"
     }
    ],
-   "heat": 262.0
+   "heat": 241.5
   },
   {
    "cat": "sector",
@@ -27,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 260.3
+   "heat": 239.8
   },
   {
    "cat": "sector",
@@ -41,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 260.1
+   "heat": 239.6
   },
   {
    "cat": "sector",
@@ -55,7 +55,35 @@
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 07:05",
+   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 05:56",
+   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+   "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.7
   },
   {
    "cat": "sector",
@@ -69,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.2
+   "heat": 230.7
   },
   {
    "cat": "sector",
@@ -83,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.1
+   "heat": 230.6
   },
   {
    "cat": "sector",
@@ -97,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.0
+   "heat": 230.6
   },
   {
    "cat": "sector",
@@ -111,35 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 22:00",
-   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-   "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 21:12",
-   "title": "Trump’s Asia Policy Raises Risks for US Allies",
-   "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his rema…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.7
+   "heat": 230.4
   }
  ]
 }

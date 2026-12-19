@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 04:45",
+ "updated": "2026-12-20 07:40",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 65.9
+   "heat": 69.4
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "agg"
     }
    ],
-   "heat": 60.0
+   "heat": 63.5
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.9
+   "heat": 59.4
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.6
+   "heat": 59.1
   },
   {
    "cat": "macro",
@@ -69,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.4
+   "heat": 58.9
   },
   {
    "cat": "macro",
@@ -83,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.9
+   "heat": 58.4
   },
   {
    "cat": "macro",
@@ -97,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.7
+   "heat": 58.2
   },
   {
    "cat": "macro",
@@ -111,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.5
+   "heat": 58.1
   },
   {
    "cat": "macro",
@@ -125,7 +125,21 @@
      "t": "agg"
     }
    ],
-   "heat": 49.5
+   "heat": 53.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-17 16:00",
+   "title": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the econom",
+   "summary": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the economy &nbsp;&nbsp; Fortune",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0lLR3MzbFRxcS1BMmd6TjIyVDdQU2lCbXBDWVRPX3pwQkhNRXpNTWpZZHA2U25pdGstenZYWWRzbVdmZ05lb1djQ3hXcWJMMW51M2RiaXh1NjI3SGRHQjJmb3RXZm1DUzBGSXBpMFotQkxEUWpvZUpkOTR5NE1iSXZ5NG42TWVqeE9RNVB4Ujg0U1h3cGlpMW9BUQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -139,7 +153,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -153,7 +167,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -167,7 +181,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -181,7 +195,7 @@
      "t": "sec"
     }
    ],
-   "heat": 26.8
+   "heat": 26.3
   },
   {
    "cat": "macro",
@@ -195,21 +209,7 @@
      "t": "sec"
     }
    ],
-   "heat": 24.6
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-18 04:29",
-   "title": "Silver’s Fed-Driven Selloff Exposes US Dollar’s Grip Despite Softer Real Yields",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/silvers-feddriven-selloff-exposes-us-dollars-grip-despite-softer-real-yields-200693803",
-     "t": "agg"
-    }
-   ],
-   "heat": 22.0
+   "heat": 24.1
   },
   {
    "cat": "sector",
@@ -223,7 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 262.0
+   "heat": 241.5
   },
   {
    "cat": "sector",
@@ -237,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 260.3
+   "heat": 239.8
   },
   {
    "cat": "sector",
@@ -251,7 +251,7 @@
      "t": "sec"
     }
    ],
-   "heat": 260.1
+   "heat": 239.6
   },
   {
    "cat": "sector",
@@ -265,7 +265,35 @@
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 07:05",
+   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 05:56",
+   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+   "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.7
   },
   {
    "cat": "sector",
@@ -279,7 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.2
+   "heat": 230.7
   },
   {
    "cat": "sector",
@@ -293,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.1
+   "heat": 230.6
   },
   {
    "cat": "sector",
@@ -307,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.0
+   "heat": 230.6
   },
   {
    "cat": "sector",
@@ -321,7 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.9
+   "heat": 230.4
   },
   {
    "cat": "sector",
@@ -335,7 +363,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.9
+   "heat": 230.4
   },
   {
    "cat": "sector",
@@ -349,7 +377,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.7
+   "heat": 230.3
   },
   {
    "cat": "sector",
@@ -363,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.7
+   "heat": 230.2
   },
   {
    "cat": "sector",
@@ -377,35 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 246.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 20:20",
-   "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-   "summary": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 19:17",
-   "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
-   "summary": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.4
+   "heat": 230.2
   },
   {
    "cat": "stock",
@@ -419,7 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 75.6
+   "heat": 99.1
   },
   {
    "cat": "stock",
@@ -433,49 +433,119 @@
      "t": "sec"
     }
    ],
-   "heat": 74.8
+   "heat": 98.3
   },
   {
    "cat": "stock",
-   "time": "2026-12-19 05:39",
-   "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
-   "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 72.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 05:31",
-   "title": "The stock market is not the economy. Or is it? - Marketplace.org",
-   "summary": "The stock market is not the economy. Or is it? &nbsp;&nbsp; Marketplace.org",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 72.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 16:30",
-   "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+   "time": "2026-12-19 23:31",
+   "title": "TFS Financial CFO sells $115,218 in company stock",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+     "u": "https://www.investing.com/news/insider-trading-news/tfs-financial-cfo-sells-115218-in-company-stock-93CH-5096646",
      "t": "agg"
     }
    ],
-   "heat": 72.0
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 23:31",
+   "title": "Beta Bionics officer sells $7,015 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-7015-in-company-stock-93CH-5096645",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 23:15",
+   "title": "Beta Bionics officer Mark Hopman sells $619,639 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-mark-hopman-sells-619639-in-stock-93CH-5096639",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 23:01",
+   "title": "Expro CEO buys $257,625 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/expro-ceo-buys-257625-in-stock-93CH-5096627",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 23:01",
+   "title": "Arcutis Biotherapeutics director sells $152,241 in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/arcutis-biotherapeutics-director-sells-152241-in-common-stock-93CH-5096628",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 23:00",
+   "title": "BJ’s Wholesale Club CEO sells $771,644 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/bjs-wholesale-club-ceo-sells-771644-in-company-stock-93CH-5096626",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 22:46",
+   "title": "Beta Bionics officer sells $12,028 in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-12028-in-common-stock-93CH-5096618",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 22:45",
+   "title": "Wyndham Hotels CEO Geoffrey Ballotti sells $1.44M in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/wyndham-hotels-ceo-geoffrey-ballotti-sells-144m-in-company-stock-93CH-5096617",
+     "t": "agg"
+    }
+   ],
+   "heat": 96.5
   },
   {
    "cat": "stock",
@@ -489,7 +559,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.0
+   "heat": 96.0
   },
   {
    "cat": "stock",
@@ -503,7 +573,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.0
+   "heat": 96.0
   },
   {
    "cat": "stock",
@@ -517,115 +587,45 @@
      "t": "sec"
     }
    ],
-   "heat": 72.0
+   "heat": 96.0
   },
   {
    "cat": "stock",
-   "time": "2026-12-18 23:43",
-   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching - Coinpaper",
-   "summary": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching &nbsp;&nbsp; Coinpaper",
+   "time": "2026-12-19 05:39",
+   "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
+   "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
    "srcs": [
     {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
      "t": "sec"
     }
    ],
-   "heat": 71.2
+   "heat": 95.7
   },
   {
    "cat": "stock",
-   "time": "2026-12-17 23:27",
-   "title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper",
-   "summary": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes &nbsp;&nbsp; Coinpaper",
+   "time": "2026-12-19 05:31",
+   "title": "The stock market is not the economy. Or is it? - Marketplace.org",
+   "summary": "The stock market is not the economy. Or is it? &nbsp;&nbsp; Marketplace.org",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-17 18:20",
-   "title": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like ",
-   "summary": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like That Again? &nbsp;&nbsp; Eastern Progress",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdkVmSDdoZGVhVHhlMS1WRldZd3dQcjM1ek0wZUdMenZtd3QyQU1NcVBlN0JsVi1KMHlESFUwTzlGS3RvcFVhM1o3VVlGTnpPdl8tYVR2Mm5LdFhtUGU5SFpZU0ZhdlVjVG9EQ2JCTW5xX2xPWkd5LXVLTG5VazZINncxRGV2SnR4Vl9QbC1YUEpSeXZUZUJ5a3pZUmlOZGRfWDRmRHNSMlg5cWtUb0plaDRCNG5lQjN4WGdsZS1lOENQYnNYVUNlMnRPQk9KMmlDRWg1MGp2bVp3bWh4VnlHb2hkUGFDRWxwYW5HcXRiXzJxMVk?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-17 06:13",
-   "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
-   "summary": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-16 21:55",
-   "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
-   "summary": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi &nbsp;&nbsp; Benzinga",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-16 19:18",
-   "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
-   "summary": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth &nbsp;&nbsp; Bloomberg",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEdhZHJZbXdkWnBHQVhxYmtxdk1vLWdVWm1NMzhQdkNsZmFiMHN3ZUlxTmtkVWJvbDE2LVJYbzJ4QzZKbUVuTzFic19IT1dQNE0tb28zVWk4YUZYMTJxTHFxZ29CbTdTY2ZxbHp3X0tKT05LOFFncHpZeHptbDJJMGwwZ2Q1aDM2NWEtNy1vUl9adnVJMV85U1RQVUxZYndPRGNPQkdyZGJMaTROdUYzWEk0RHdZZDFmd1E?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-16 06:06",
-   "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg.com",
-   "summary": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 68.0
+   "heat": 95.6
   },
   {
    "cat": "global",
-   "time": "2026-12-20 04:04",
+   "time": "2026-12-20 07:01",
    "title": "Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal,More",
-   "summary": "Source: Bloomberg, 4:53",
+   "summary": "Source: Bloomberg, 5:41",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more-mxv0txuc",
      "t": "sec"
     }
    ],
@@ -633,17 +633,17 @@
   },
   {
    "cat": "global",
-   "time": "2026-12-20 01:44",
-   "title": "Iraq Tempts Exxon, Chevron With Oil Riches, Trump Warns S. Korea",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-20 05:32",
+   "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
+   "summary": "Source: Bloomberg, 5:41",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea-mxuxo0v1",
      "t": "sec"
     }
    ],
-   "heat": 31.5
+   "heat": 31.6
   },
   {
    "cat": "global",
@@ -657,7 +657,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.3
+   "heat": 30.8
   },
   {
    "cat": "global",
@@ -671,7 +671,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.0
+   "heat": 30.5
   },
   {
    "cat": "global",
@@ -685,7 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 25.7
+   "heat": 25.2
   },
   {
    "cat": "global",
@@ -699,7 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 25.3
+   "heat": 24.8
   },
   {
    "cat": "global",
@@ -713,7 +713,7 @@
      "t": "sec"
     }
    ],
-   "heat": 23.6
+   "heat": 23.1
   },
   {
    "cat": "global",
@@ -727,7 +727,7 @@
      "t": "agg"
     }
    ],
-   "heat": 22.1
+   "heat": 22.0
   },
   {
    "cat": "global",
@@ -741,7 +741,7 @@
      "t": "sec"
     }
    ],
-   "heat": 18.7
+   "heat": 18.2
   },
   {
    "cat": "global",
@@ -755,7 +755,7 @@
      "t": "agg"
     }
    ],
-   "heat": 16.2
+   "heat": 15.7
   },
   {
    "cat": "global",
@@ -769,7 +769,7 @@
      "t": "sec"
     }
    ],
-   "heat": 14.8
+   "heat": 14.4
   },
   {
    "cat": "global",
@@ -783,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 12.5
+   "heat": 12.0
   },
   {
    "cat": "global",
@@ -797,7 +797,7 @@
      "t": "agg"
     }
    ],
-   "heat": 12.4
+   "heat": 11.9
   },
   {
    "cat": "global",
@@ -811,7 +811,7 @@
      "t": "agg"
     }
    ],
-   "heat": 7.4
+   "heat": 6.9
   },
   {
    "cat": "global",
@@ -825,7 +825,7 @@
      "t": "sec"
     }
    ],
-   "heat": 7.0
+   "heat": 6.5
   },
   {
    "cat": "crypto",
@@ -839,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.0
+   "heat": 70.6
   },
   {
    "cat": "crypto",
@@ -853,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 68.2
+   "heat": 67.7
   },
   {
    "cat": "crypto",
@@ -867,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.4
+   "heat": 66.9
   },
   {
    "cat": "crypto",
@@ -881,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.3
+   "heat": 66.8
   },
   {
    "cat": "crypto",
@@ -895,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 63.6
+   "heat": 63.1
   },
   {
    "cat": "crypto",
@@ -909,12 +909,12 @@
      "t": "sec"
     }
    ],
-   "heat": 63.2
+   "heat": 62.7
   },
   {
    "cat": "crypto",
-   "time": "2026-12-19 19:13",
-   "title": "Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
+   "time": "2026-12-19 22:57",
+   "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
    "summary": "",
    "srcs": [
     {
@@ -923,7 +923,7 @@
      "t": "agg"
     }
    ],
-   "heat": 60.4
+   "heat": 60.5
   },
   {
    "cat": "crypto",
@@ -937,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.1
+   "heat": 59.6
   },
   {
    "cat": "crypto",
@@ -951,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.0
+   "heat": 59.6
   },
   {
    "cat": "crypto",
@@ -965,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.8
+   "heat": 59.3
   },
   {
    "cat": "crypto",
@@ -979,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.5
+   "heat": 59.0
   },
   {
    "cat": "crypto",
@@ -993,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.2
+   "heat": 58.7
   },
   {
    "cat": "crypto",
@@ -1007,7 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.0
+   "heat": 58.5
   },
   {
    "cat": "crypto",
@@ -1021,7 +1021,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.2
+   "heat": 57.7
   },
   {
    "cat": "crypto",
@@ -1035,21 +1035,21 @@
      "t": "sec"
     }
    ],
-   "heat": 28.2
+   "heat": 27.7
   },
   {
    "cat": "sector",
-   "time": "2026-12-18 20:54",
-   "title": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议",
-   "summary": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议 &nbsp;&nbsp; 财联社",
+   "time": "2026-12-19 16:38",
+   "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
+   "summary": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
      "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jWXdYN01sWHcyaW9qNi0zVzFmN1JfR0pBWW1HQUVYZmJuaXdCS055NUtGZm5lSm8zM3o2ZkttU2RMa3FWV3lEYg?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 242.7
+   "heat": 229.5
   }
  ]
 }
