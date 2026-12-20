@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 11:00",
+ "updated": "2026-12-20 19:26",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 68.8
+   "heat": 75.4
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "agg"
     }
    ],
-   "heat": 59.0
+   "heat": 62.0
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.8
+   "heat": 57.4
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.5
+   "heat": 57.1
   },
   {
    "cat": "macro",
@@ -69,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.4
+   "heat": 57.0
   },
   {
    "cat": "macro",
@@ -83,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.8
+   "heat": 56.4
   },
   {
    "cat": "macro",
@@ -97,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 53.7
+   "heat": 56.3
   },
   {
    "cat": "macro",
@@ -111,21 +111,21 @@
      "t": "sec"
     }
    ],
-   "heat": 53.5
+   "heat": 56.1
   },
   {
    "cat": "macro",
-   "time": "2026-12-19 01:46",
-   "title": "Gold Extends Weekly Losses as Rate Hike Fears Put $3,618 in Focus",
-   "summary": "",
+   "time": "2026-12-17 16:00",
+   "title": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the econom",
+   "summary": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the economy &nbsp;&nbsp; Fortune",
    "srcs": [
     {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-extends-weekly-losses-as-rate-hike-fears-put-3618-in-focus-200693887",
-     "t": "agg"
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0lLR3MzbFRxcS1BMmd6TjIyVDdQU2lCbXBDWVRPX3pwQkhNRXpNTWpZZHA2U25pdGstenZYWWRzbVdmZ05lb1djQ3hXcWJMMW51M2RiaXh1NjI3SGRHQjJmb3RXZm1DUzBGSXBpMFotQkxEUWpvZUpkOTR5NE1iSXZ5NG42TWVqeE9RNVB4Ujg0U1h3cGlpMW9BUQ?oc=5",
+     "t": "sec"
     }
    ],
-   "heat": 48.5
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -139,7 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -153,7 +153,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
   },
   {
    "cat": "macro",
@@ -167,7 +167,21 @@
      "t": "sec"
     }
    ],
-   "heat": 48.0
+   "heat": 52.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-19 01:46",
+   "title": "Gold Extends Weekly Losses as Rate Hike Fears Put $3,618 in Focus",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/gold-extends-weekly-losses-as-rate-hike-fears-put-3618-in-focus-200693887",
+     "t": "agg"
+    }
+   ],
+   "heat": 51.1
   },
   {
    "cat": "macro",
@@ -181,7 +195,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.8
+   "heat": 34.4
   },
   {
    "cat": "macro",
@@ -195,21 +209,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.5
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-19 08:10",
-   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 27.5
+   "heat": 34.1
   },
   {
    "cat": "sector",
@@ -223,21 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 237.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 06:43",
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 235.3
+   "heat": 231.5
   },
   {
    "cat": "sector",
@@ -251,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.1
+   "heat": 229.7
   },
   {
    "cat": "sector",
@@ -265,7 +251,35 @@
      "t": "sec"
     }
    ],
-   "heat": 232.0
+   "heat": 228.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 16:00",
+   "title": "Weight-Loss Drugs Are Shrinking Britain’s Christmas Feast",
+   "summary": "There will always be turkey, stuffing and pigs in blankets on Ashley Williams’ Christmas table. Perhaps a few roast potatoes, festive nibbles and a pudding to finish. But where the…",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-20/weight-loss-drugs-are-shrinking-britain-s-christmas-feast",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.4
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 15:59",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.4
   },
   {
    "cat": "sector",
@@ -279,7 +293,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.5
+   "heat": 226.1
   },
   {
    "cat": "sector",
@@ -293,7 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.4
+   "heat": 226.0
   },
   {
    "cat": "sector",
@@ -307,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.3
+   "heat": 225.9
   },
   {
    "cat": "sector",
@@ -321,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.2
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -335,21 +349,35 @@
      "t": "sec"
     }
    ],
-   "heat": 226.2
+   "heat": 224.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-19 23:04",
-   "title": "How Struggling Cities Become Investable Again",
-   "summary": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The Ge…",
+   "time": "2026-12-20 11:02",
+   "title": "InvestingPro’s Fair Value called Celcuity’s 46% decline 11 months early",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-celcuitys-46-decline-11-months-early-93CH-5096983",
+     "t": "agg"
     }
    ],
-   "heat": 226.0
+   "heat": 224.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 11:01",
+   "title": "Chinese AI hacking tool fuels surge in attacks on global banks",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+     "t": "agg"
+    }
+   ],
+   "heat": 224.6
   },
   {
    "cat": "sector",
@@ -363,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 226.0
+   "heat": 224.6
   },
   {
    "cat": "sector",
@@ -377,49 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 225.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 22:00",
-   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-   "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-     "t": "sec"
-    }
-   ],
-   "heat": 225.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 21:12",
-   "title": "Trump’s Asia Policy Raises Risks for US Allies",
-   "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his rema…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 225.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 21:00",
-   "title": "Tech Disruptors: Inside CES 2027 With CTA CEO Kinsey Fabrizio",
-   "summary": "CES 2027 could mark a shift from AI hype to real-world adoption across consumer devices, digital health, robotics and mobility. Consumer Technology Association CEO Kinsey Fabrizio …",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-19/tech-disruptors-inside-ces-2027-with-cta-ceo-kinsey-fabrizio",
-     "t": "sec"
-    }
-   ],
-   "heat": 225.7
+   "heat": 224.5
   },
   {
    "cat": "stock",
@@ -433,21 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 96.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-17 04:18",
-   "title": "US stocks jump, powered by tech shares - Long Island Business News",
-   "summary": "US stocks jump, powered by tech shares &nbsp;&nbsp; Long Island Business News",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOE11cHlPRkRZcE5YemdLT1JiSG55RjJBVEltYTBsOV9fSGx6bjVjb0loQTliY1FVYUVFQVR2SXVaTHRDNy1oMTJOTWhyTlZYeGdDNnpUVU0ybFBFTHZ5cEJsY3ZneE1aeHhGclRpS0k3cUdYQ0lveE4xcGJtT3lOX24wbWNNcmY5WW0zclRNUQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 96.0
+   "heat": 76.0
   },
   {
    "cat": "stock",
@@ -461,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 96.0
+   "heat": 76.0
   },
   {
    "cat": "stock",
@@ -475,7 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 95.5
+   "heat": 74.1
   },
   {
    "cat": "stock",
@@ -489,7 +461,49 @@
      "t": "sec"
     }
    ],
-   "heat": 94.6
+   "heat": 73.1
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 11:05",
+   "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096984",
+     "t": "agg"
+    }
+   ],
+   "heat": 72.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 10:30",
+   "title": "QuickLogic director Gary H. Tauss sells $14,120 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/quicklogic-director-gary-h-tauss-sells-14120-in-company-stock-93CH-5096967",
+     "t": "agg"
+    }
+   ],
+   "heat": 72.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 09:45",
+   "title": "Amtech Systems CFO buys $32k in common stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/amtech-systems-cfo-buys-32k-in-common-stock-93CH-5096949",
+     "t": "agg"
+    }
+   ],
+   "heat": 72.4
   },
   {
    "cat": "stock",
@@ -503,91 +517,7 @@
      "t": "sec"
     }
    ],
-   "heat": 93.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 02:45",
-   "title": "ServiceTitan CFO David Sherry sells $81,368 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 02:01",
-   "title": "Amd chair and CEO Lisa Su sells $16.4 million in stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 01:45",
-   "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 01:45",
-   "title": "Ceribell CTO Raymond Woo sells $94,264 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 01:00",
-   "title": "DraftKings director Jocelyn Moore sells $89,270 in stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.3
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 00:56",
-   "title": "Japan moves to revive options market as single-stock trading nearly doubles",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
-     "t": "agg"
-    }
-   ],
-   "heat": 92.3
+   "heat": 72.4
   },
   {
    "cat": "stock",
@@ -601,7 +531,7 @@
      "t": "sec"
     }
    ],
-   "heat": 91.1
+   "heat": 69.7
   },
   {
    "cat": "stock",
@@ -615,7 +545,7 @@
      "t": "sec"
     }
    ],
-   "heat": 91.1
+   "heat": 69.7
   },
   {
    "cat": "stock",
@@ -629,7 +559,63 @@
      "t": "sec"
     }
    ],
-   "heat": 90.1
+   "heat": 68.7
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-17 23:27",
+   "title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper",
+   "summary": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes &nbsp;&nbsp; Coinpaper",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 68.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-17 18:20",
+   "title": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like ",
+   "summary": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like That Again? &nbsp;&nbsp; Eastern Progress",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdkVmSDdoZGVhVHhlMS1WRldZd3dQcjM1ek0wZUdMenZtd3QyQU1NcVBlN0JsVi1KMHlESFUwTzlGS3RvcFVhM1o3VVlGTnpPdl8tYVR2Mm5LdFhtUGU5SFpZU0ZhdlVjVG9EQ2JCTW5xX2xPWkd5LXVLTG5VazZINncxRGV2SnR4Vl9QbC1YUEpSeXZUZUJ5a3pZUmlOZGRfWDRmRHNSMlg5cWtUb0plaDRCNG5lQjN4WGdsZS1lOENQYnNYVUNlMnRPQk9KMmlDRWg1MGp2bVp3bWh4VnlHb2hkUGFDRWxwYW5HcXRiXzJxMVk?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 68.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-16 21:55",
+   "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+   "summary": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi &nbsp;&nbsp; Benzinga",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 68.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-16 19:18",
+   "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth - Bloomberg.com",
+   "summary": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth &nbsp;&nbsp; Bloomberg.com",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEdhZHJZbXdkWnBHQVhxYmtxdk1vLWdVWm1NMzhQdkNsZmFiMHN3ZUlxTmtkVWJvbDE2LVJYbzJ4QzZKbUVuTzFic19IT1dQNE0tb28zVWk4YUZYMTJxTHFxZ29CbTdTY2ZxbHp3X0tKT05LOFFncHpZeHptbDJJMGwwZ2Q1aDM2NWEtNy1vUl9adnVJMV85U1RQVUxZYndPRGNPQkdyZGJMaTROdUYzWEk0RHdZZDFmd1E?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 68.0
   },
   {
    "cat": "global",
@@ -643,7 +629,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.5
+   "heat": 30.1
   },
   {
    "cat": "global",
@@ -657,7 +643,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.3
+   "heat": 29.9
   },
   {
    "cat": "global",
@@ -671,7 +657,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.3
+   "heat": 28.9
   },
   {
    "cat": "global",
@@ -685,7 +671,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.0
+   "heat": 28.6
   },
   {
    "cat": "global",
@@ -699,7 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 24.7
+   "heat": 23.2
   },
   {
    "cat": "global",
@@ -713,21 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 24.3
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-20 02:33",
-   "title": "Gensler Sees Office Demand Returning in 2027",
-   "summary": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed …",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 22.6
+   "heat": 22.9
   },
   {
    "cat": "global",
@@ -745,6 +717,20 @@
   },
   {
    "cat": "global",
+   "time": "2026-12-20 02:33",
+   "title": "Gensler Sees Office Demand Returning in 2027",
+   "summary": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed …",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 21.2
+  },
+  {
+   "cat": "global",
    "time": "2026-12-18 20:45",
    "title": "Earn 4% with this CD and take your money out whenever you want",
    "summary": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
@@ -755,7 +741,7 @@
      "t": "sec"
     }
    ],
-   "heat": 17.6
+   "heat": 16.2
   },
   {
    "cat": "global",
@@ -769,7 +755,7 @@
      "t": "agg"
     }
    ],
-   "heat": 15.1
+   "heat": 14.0
   },
   {
    "cat": "global",
@@ -783,7 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.4
+   "heat": 10.0
   },
   {
    "cat": "global",
@@ -797,35 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.3
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-19 06:10",
-   "title": "06:08:36【离岸人民币兑美元较周四纽约尾盘涨5点】",
-   "summary": "06:08:36【离岸人民币兑美元较周四纽约尾盘涨5点】 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wM2NyRXpiUGFjOFNUS0dRdkJtaHVPTjNwaGh1MFVrXzNhS081WUFPZ1daM2VhaUZKbDBIV2VZVlN2ZE95Q0E1cA?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 11.2
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-17 05:32",
-   "title": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】",
-   "summary": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUMEFuRDI4VE1LRkNyWVU0UUxkeVR1X3ZHdjFQbGNzNkczcTJZbEk2d08zS2JCdDBXeTRtbC1lbnZ0RjZjeWFMZQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 8.0
+   "heat": 10.0
   },
   {
    "cat": "global",
@@ -839,7 +797,35 @@
      "t": "sec"
     }
    ],
-   "heat": 5.9
+   "heat": 4.5
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-17 05:32",
+   "title": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】",
+   "summary": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUMEFuRDI4VE1LRkNyWVU0UUxkeVR1X3ZHdjFQbGNzNkczcTJZbEk2d08zS2JCdDBXeTRtbC1lbnZ0RjZjeWFMZQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 4.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-19 01:17",
+   "title": "USD/JPY Faces Intervention Risk as the Yen Approaches the 165 Red Line",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(外汇)",
+     "u": "https://www.investing.com/analysis/usdjpy-faces-intervention-risk-as-the-yen-approaches-the-165-red-line-200693885",
+     "t": "agg"
+    }
+   ],
+   "heat": 3.0
   },
   {
    "cat": "crypto",
@@ -853,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.0
+   "heat": 68.6
   },
   {
    "cat": "crypto",
@@ -867,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 63.2
+   "heat": 65.8
   },
   {
    "cat": "crypto",
@@ -881,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 62.3
+   "heat": 64.9
   },
   {
    "cat": "crypto",
@@ -895,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 62.2
+   "heat": 64.8
   },
   {
    "cat": "crypto",
@@ -909,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.6
+   "heat": 57.2
   },
   {
    "cat": "crypto",
@@ -923,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.2
+   "heat": 56.8
   },
   {
    "cat": "crypto",
@@ -937,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.0
+   "heat": 53.6
   },
   {
    "cat": "crypto",
@@ -951,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.0
+   "heat": 53.6
   },
   {
    "cat": "crypto",
@@ -965,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.7
+   "heat": 53.3
   },
   {
    "cat": "crypto",
@@ -979,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.4
+   "heat": 53.0
   },
   {
    "cat": "crypto",
@@ -993,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.1
+   "heat": 52.7
   },
   {
    "cat": "crypto",
@@ -1007,21 +993,35 @@
      "t": "sec"
     }
    ],
-   "heat": 54.0
+   "heat": 52.6
   },
   {
    "cat": "crypto",
-   "time": "2026-12-18 17:54",
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+   "time": "2026-12-16 05:29",
+   "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+   "summary": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap &nbsp;&nbsp; Bloomberg.com",
    "srcs": [
     {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 53.1
+   "heat": 52.0
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-20 15:43",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+   "srcs": [
+    {
+     "n": "Cointelegraph(加密货币)",
+     "u": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "t": "sec"
+    }
+   ],
+   "heat": 35.4
   },
   {
    "cat": "crypto",
@@ -1035,21 +1035,21 @@
      "t": "sec"
     }
    ],
-   "heat": 27.2
+   "heat": 29.8
   },
   {
-   "cat": "crypto",
-   "time": "2026-12-18 22:35",
-   "title": "Bitget secures Dubai license for spot and margin crypto trading",
-   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+   "cat": "sector",
+   "time": "2026-12-19 16:38",
+   "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
+   "summary": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 25.9
+   "heat": 223.5
   }
  ]
 }
