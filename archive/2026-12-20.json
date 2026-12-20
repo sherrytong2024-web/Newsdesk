@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 07:40",
+ "updated": "2026-12-20 11:00",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 69.4
+   "heat": 68.8
   },
   {
    "cat": "macro",
@@ -27,7 +27,7 @@
      "t": "agg"
     }
    ],
-   "heat": 63.5
+   "heat": 59.0
   },
   {
    "cat": "macro",
@@ -41,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.4
+   "heat": 54.8
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.1
+   "heat": 54.5
   },
   {
    "cat": "macro",
@@ -69,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.9
+   "heat": 54.4
   },
   {
    "cat": "macro",
@@ -83,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.4
+   "heat": 53.8
   },
   {
    "cat": "macro",
@@ -97,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.2
+   "heat": 53.7
   },
   {
    "cat": "macro",
@@ -111,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.1
+   "heat": 53.5
   },
   {
    "cat": "macro",
@@ -125,21 +125,7 @@
      "t": "agg"
     }
    ],
-   "heat": 53.0
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-17 16:00",
-   "title": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the econom",
-   "summary": "‘Growing pains, pain growing’: top strategists fear 'late-cycle backdrop' of profits that look too strong for the economy &nbsp;&nbsp; Fortune",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0lLR3MzbFRxcS1BMmd6TjIyVDdQU2lCbXBDWVRPX3pwQkhNRXpNTWpZZHA2U25pdGstenZYWWRzbVdmZ05lb1djQ3hXcWJMMW51M2RiaXh1NjI3SGRHQjJmb3RXZm1DUzBGSXBpMFotQkxEUWpvZUpkOTR5NE1iSXZ5NG42TWVqeE9RNVB4Ujg0U1h3cGlpMW9BUQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 52.0
+   "heat": 48.5
   },
   {
    "cat": "macro",
@@ -153,13 +139,13 @@
      "t": "sec"
     }
    ],
-   "heat": 52.0
+   "heat": 48.0
   },
   {
    "cat": "macro",
    "time": "2026-12-14 18:00",
-   "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
-   "summary": "The Wall Street Strategists Who Called a Chaotic Year in Stocks &nbsp;&nbsp; Bloomberg",
+   "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks - Bloomberg.com",
+   "summary": "The Wall Street Strategists Who Called a Chaotic Year in Stocks &nbsp;&nbsp; Bloomberg.com",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
@@ -167,7 +153,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.0
+   "heat": 48.0
   },
   {
    "cat": "macro",
@@ -181,21 +167,35 @@
      "t": "sec"
     }
    ],
-   "heat": 52.0
+   "heat": 48.0
   },
   {
    "cat": "macro",
-   "time": "2026-12-19 21:28",
-   "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-   "summary": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedH…",
+   "time": "2026-12-20 09:36",
+   "title": "Iraq Lures Big Oil, Fed to Look Beyond Moderation, More",
+   "summary": "Source: Bloomberg, 5:08",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-20/iraq-lures-big-oil-fed-to-look-beyond-moderation-more",
      "t": "sec"
     }
    ],
-   "heat": 26.3
+   "heat": 31.8
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-20 08:07",
+   "title": "Weekend Law: Mangione, Fed Officer Charged & Dua Lipa (Podcast)",
+   "summary": "Source: Bloomberg, 37:51",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-20/weekend-law-mangione-fed-officer-charged-dua-lipa-podcast",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.5
   },
   {
    "cat": "macro",
@@ -209,7 +209,7 @@
      "t": "sec"
     }
    ],
-   "heat": 24.1
+   "heat": 27.5
   },
   {
    "cat": "sector",
@@ -223,7 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 241.5
+   "heat": 237.0
   },
   {
    "cat": "sector",
@@ -237,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 239.8
+   "heat": 235.3
   },
   {
    "cat": "sector",
@@ -251,7 +251,7 @@
      "t": "sec"
     }
    ],
-   "heat": 239.6
+   "heat": 235.1
   },
   {
    "cat": "sector",
@@ -265,7 +265,35 @@
      "t": "sec"
     }
    ],
-   "heat": 236.0
+   "heat": 232.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 07:47",
+   "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+   "summary": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-20 07:39",
+   "title": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff - Coinpaper",
+   "summary": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff &nbsp;&nbsp; Coinpaper",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXU5OTc4Y21CaW5Wd0xmQVJUTzRpdG1rMExXQUtaVVlYLXlRNjN2cHhpZXFfeHhkNG55OWQwSVJpLUU0T09oUUpBeEpESDVjVW1sSDVHMUhWZXctQVQzVmtDdTJlNlh5emNpRUdwRS1fanR3UGNzWWJ2TUFfQ25WMzZWVEhMOUJxSVdEeWJVejQyWllRX2FoSnMyR1NKMFZDckJaWFFpUE1sM2c?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.4
   },
   {
    "cat": "sector",
@@ -279,7 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 231.9
+   "heat": 227.3
   },
   {
    "cat": "sector",
@@ -293,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 231.7
+   "heat": 227.2
   },
   {
    "cat": "sector",
@@ -307,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.7
+   "heat": 226.2
   },
   {
    "cat": "sector",
@@ -321,7 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.6
+   "heat": 226.0
   },
   {
    "cat": "sector",
@@ -335,7 +363,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.6
+   "heat": 226.0
   },
   {
    "cat": "sector",
@@ -349,7 +377,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.4
+   "heat": 225.9
   },
   {
    "cat": "sector",
@@ -363,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.4
+   "heat": 225.8
   },
   {
    "cat": "sector",
@@ -377,7 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.3
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -391,161 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 230.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-19 21:00",
-   "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, the",
-   "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 230.2
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-20 02:19",
-   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 99.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 21:37",
-   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-   "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 98.3
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:31",
-   "title": "TFS Financial CFO sells $115,218 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/tfs-financial-cfo-sells-115218-in-company-stock-93CH-5096646",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:31",
-   "title": "Beta Bionics officer sells $7,015 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-7015-in-company-stock-93CH-5096645",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:15",
-   "title": "Beta Bionics officer Mark Hopman sells $619,639 in stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-mark-hopman-sells-619639-in-stock-93CH-5096639",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:01",
-   "title": "Expro CEO buys $257,625 in stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/expro-ceo-buys-257625-in-stock-93CH-5096627",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:01",
-   "title": "Arcutis Biotherapeutics director sells $152,241 in common stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/arcutis-biotherapeutics-director-sells-152241-in-common-stock-93CH-5096628",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 23:00",
-   "title": "BJ’s Wholesale Club CEO sells $771,644 in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/bjs-wholesale-club-ceo-sells-771644-in-company-stock-93CH-5096626",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 22:46",
-   "title": "Beta Bionics officer sells $12,028 in common stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-12028-in-common-stock-93CH-5096618",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.5
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-19 22:45",
-   "title": "Wyndham Hotels CEO Geoffrey Ballotti sells $1.44M in company stock",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/insider-trading-news/wyndham-hotels-ceo-geoffrey-ballotti-sells-144m-in-company-stock-93CH-5096617",
-     "t": "agg"
-    }
-   ],
-   "heat": 96.5
+   "heat": 225.7
   },
   {
    "cat": "stock",
@@ -591,6 +465,132 @@
   },
   {
    "cat": "stock",
+   "time": "2026-12-20 08:00",
+   "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+   "summary": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+     "t": "sec"
+    }
+   ],
+   "heat": 95.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 02:19",
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 94.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-19 21:37",
+   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+   "summary": "Bank of America named several stocks that are positioned well for 2027 and beyond.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 93.8
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 02:45",
+   "title": "ServiceTitan CFO David Sherry sells $81,368 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 02:01",
+   "title": "Amd chair and CEO Lisa Su sells $16.4 million in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 01:45",
+   "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 01:45",
+   "title": "Ceribell CTO Raymond Woo sells $94,264 in company stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.5
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 01:00",
+   "title": "DraftKings director Jocelyn Moore sells $89,270 in stock",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.3
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 00:56",
+   "title": "Japan moves to revive options market as single-stock trading nearly doubles",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
+     "t": "agg"
+    }
+   ],
+   "heat": 92.3
+  },
+  {
+   "cat": "stock",
    "time": "2026-12-19 05:39",
    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
    "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
@@ -601,7 +601,7 @@
      "t": "sec"
     }
    ],
-   "heat": 95.7
+   "heat": 91.1
   },
   {
    "cat": "stock",
@@ -615,7 +615,35 @@
      "t": "sec"
     }
    ],
-   "heat": 95.6
+   "heat": 91.1
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-18 23:43",
+   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching - Coinpaper",
+   "summary": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching &nbsp;&nbsp; Coinpaper",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDduWWpkN0FZdWFxeGtMbEpEaUVWRklQdFdYRGFaWE12WWIxVWFEZ3FKUTZXdzFUNlJFcEZlTFZDeFAzUlZyYWgzSGw3b1dpY1FWMGdqUUVicVF3akMwZV9GTEtXWjVza19oZ2haM1lqSWk5WXlfYlhXQkx3blZLQ2pXWXczNG9QQ1ZSRWdVXzg0Y19kdE52QmhUNXZJcnhLUjRHcXc3VWUwb19SbTNnSHB3?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 90.1
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-20 08:17",
+   "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
+   "summary": "Source: Bloomberg, 5:07",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-20/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.5
   },
   {
    "cat": "global",
@@ -629,21 +657,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.9
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-20 05:32",
-   "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
-   "summary": "Source: Bloomberg, 5:41",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea-mxuxo0v1",
-     "t": "sec"
-    }
-   ],
-   "heat": 31.6
+   "heat": 31.3
   },
   {
    "cat": "global",
@@ -657,7 +671,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.8
+   "heat": 30.3
   },
   {
    "cat": "global",
@@ -671,7 +685,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.5
+   "heat": 30.0
   },
   {
    "cat": "global",
@@ -685,7 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 25.2
+   "heat": 24.7
   },
   {
    "cat": "global",
@@ -699,7 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 24.8
+   "heat": 24.3
   },
   {
    "cat": "global",
@@ -713,7 +727,7 @@
      "t": "sec"
     }
    ],
-   "heat": 23.1
+   "heat": 22.6
   },
   {
    "cat": "global",
@@ -741,7 +755,7 @@
      "t": "sec"
     }
    ],
-   "heat": 18.2
+   "heat": 17.6
   },
   {
    "cat": "global",
@@ -755,21 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 15.7
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-19 21:50",
-   "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-   "summary": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the Hou…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 14.4
+   "heat": 15.1
   },
   {
    "cat": "global",
@@ -783,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 12.0
+   "heat": 11.4
   },
   {
    "cat": "global",
@@ -797,21 +797,35 @@
      "t": "agg"
     }
    ],
-   "heat": 11.9
+   "heat": 11.3
   },
   {
    "cat": "global",
-   "time": "2026-12-18 13:04",
-   "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
-   "summary": "",
+   "time": "2026-12-19 06:10",
+   "title": "06:08:36【离岸人民币兑美元较周四纽约尾盘涨5点】",
+   "summary": "06:08:36【离岸人民币兑美元较周四纽约尾盘涨5点】 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/european-gas-prices-rebound-as-storage-levels-dip-to-56-200693822",
-     "t": "agg"
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wM2NyRXpiUGFjOFNUS0dRdkJtaHVPTjNwaGh1MFVrXzNhS081WUFPZ1daM2VhaUZKbDBIV2VZVlN2ZE95Q0E1cA?oc=5",
+     "t": "sec"
     }
    ],
-   "heat": 6.9
+   "heat": 11.2
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-17 05:32",
+   "title": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】",
+   "summary": "03:10:52【德银：2027年美元“出现回调似乎是合理的”】 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUMEFuRDI4VE1LRkNyWVU0UUxkeVR1X3ZHdjFQbGNzNkczcTJZbEk2d08zS2JCdDBXeTRtbC1lbnZ0RjZjeWFMZQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 8.0
   },
   {
    "cat": "global",
@@ -825,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 6.5
+   "heat": 5.9
   },
   {
    "cat": "crypto",
@@ -839,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.6
+   "heat": 66.0
   },
   {
    "cat": "crypto",
@@ -853,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.7
+   "heat": 63.2
   },
   {
    "cat": "crypto",
@@ -867,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.9
+   "heat": 62.3
   },
   {
    "cat": "crypto",
@@ -881,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.8
+   "heat": 62.2
   },
   {
    "cat": "crypto",
@@ -895,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 63.1
+   "heat": 58.6
   },
   {
    "cat": "crypto",
@@ -909,21 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 62.7
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-19 22:57",
-   "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
-     "t": "agg"
-    }
-   ],
-   "heat": 60.5
+   "heat": 58.2
   },
   {
    "cat": "crypto",
@@ -937,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.6
+   "heat": 55.0
   },
   {
    "cat": "crypto",
@@ -951,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.6
+   "heat": 55.0
   },
   {
    "cat": "crypto",
@@ -965,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.3
+   "heat": 54.7
   },
   {
    "cat": "crypto",
@@ -979,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.0
+   "heat": 54.4
   },
   {
    "cat": "crypto",
@@ -993,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.7
+   "heat": 54.1
   },
   {
    "cat": "crypto",
@@ -1007,7 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.5
+   "heat": 54.0
   },
   {
    "cat": "crypto",
@@ -1021,7 +1021,7 @@
      "t": "sec"
     }
    ],
-   "heat": 57.7
+   "heat": 53.1
   },
   {
    "cat": "crypto",
@@ -1035,21 +1035,21 @@
      "t": "sec"
     }
    ],
-   "heat": 27.7
+   "heat": 27.2
   },
   {
-   "cat": "sector",
-   "time": "2026-12-19 16:38",
-   "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
-   "summary": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 &nbsp;&nbsp; 财联社",
+   "cat": "crypto",
+   "time": "2026-12-18 22:35",
+   "title": "Bitget secures Dubai license for spot and margin crypto trading",
+   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
    "srcs": [
     {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
+     "n": "Cointelegraph(加密货币)",
+     "u": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "t": "sec"
     }
    ],
-   "heat": 229.5
+   "heat": 25.9
   }
  ]
 }
