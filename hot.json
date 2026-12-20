@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21 00:35",
+ "updated": "2026-12-21 04:57",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-19 05:26",
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "time": "2026-12-21 04:06",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+     "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "t": "sec"
     }
    ],
-   "heat": 224.8
+   "heat": 259.9
   },
   {
    "cat": "sector",
@@ -27,7 +27,91 @@
      "t": "sec"
     }
    ],
-   "heat": 224.0
+   "heat": 252.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 03:17",
+   "title": "AI Chip Export Controls Pass Senate, Eisenkot-Trump Visit, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-20/ai-chip-export-controls-pass-senate-eisenkot-trump-visit-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 251.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-19 05:26",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 244.1
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 03:30",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 02:46",
+   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "summary": "Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 02:45",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 01:01",
+   "title": "Bookmarked: News Stories On Our Reading List",
+   "summary": "Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant re…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.3
   },
   {
    "cat": "sector",
@@ -41,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 219.9
+   "heat": 227.2
   },
   {
    "cat": "sector",
@@ -55,91 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 219.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 23:04",
-   "title": "What We Learned About AI in 2026",
-   "summary": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he’s gettin…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 22:10",
-   "title": "BTW: Headlines You May Have Missed",
-   "summary": "The opening of the Guggenheim Abu Dhabi, the growing popularity of old fashioned cocktails in airport lounges, Pop Mart’s New York City retail expansion amid questions about Labubu…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 21:26",
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 21:10",
-   "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
-   "summary": "Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher int…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 21:08",
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 21:00",
-   "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 219.4
+   "heat": 227.1
   }
  ]
 }
