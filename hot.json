@@ -1,103 +1,33 @@
 {
- "updated": "2026-12-21 17:56",
+ "updated": "2026-12-22 04:38",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-21 04:06",
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "time": "2026-12-22 03:56",
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
      "t": "sec"
     }
    ],
-   "heat": 285.7
+   "heat": 259.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 16:54",
-   "title": "US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals | Daybreak Europe 12/21/2026",
-   "summary": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from London, we set the agenda for your day, catching you up with overnight markets news from the US…",
+   "time": "2026-12-22 04:09",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
      "t": "sec"
     }
    ],
-   "heat": 283.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 16:22",
-   "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China",
-   "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show …",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 283.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 15:25",
-   "title": "Rogue AI Agent Plans Wedding, US Chip Export Controls, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/rogue-ai-agent-plans-wedding-us-chip-export-controls-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 283.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 11:54",
-   "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
-   "summary": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 283.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 10:49",
-   "title": "Chip Curbs Clear Senate, OpenAI Shuts Down AI Experiment, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/chip-curbs-clear-senate-openai-shuts-down-ai-experiment-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 282.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 09:44",
-   "title": "US Senate Passes Chip Curbs, OpenAI Halts AI Experiment, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/us-senate-passes-chip-curbs-openai-halts-ai-experiment-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 282.6
+   "heat": 255.9
   },
   {
    "cat": "sector",
@@ -111,35 +41,105 @@
      "t": "sec"
     }
    ],
-   "heat": 280.0
+   "heat": 252.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 15:07",
-   "title": "Nscale Facility in West Virginia Damaged Days Before Construction Halt",
-   "summary": "Parts of a data center that Nscale Plc was building in the US collapsed days before the Nvidia Corp.-backed AI infrastructure company paused the project over financing problems, th…",
+   "time": "2026-12-21 11:54",
+   "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
+   "summary": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 271.5
+   "heat": 249.2
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 17:28",
-   "title": "OpenAI Agents Go Rogue, 'Dunesday' Record Opening, More",
-   "summary": "Source: Bloomberg, 6:53",
+   "time": "2026-12-21 07:51",
+   "title": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "summary": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 248.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 04:32",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 248.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 04:31",
+   "title": "Anthropic Falls, OpenAI \"Voyager\" Allows Some Access to Models",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/openai-agents-go-rogue-dunesday-record-opening-more",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-21/anthropic-falls-openai-voyager-allows-some-access-to-models",
      "t": "sec"
     }
    ],
-   "heat": 263.9
+   "heat": 248.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 04:03",
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 247.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 03:30",
+   "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+   "summary": "Anthropic PBC is releasing two new artificial intelligence models that are meant to be better at complex business tasks without costing more, part of the company’s bid to keep ahea…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+     "t": "sec"
+    }
+   ],
+   "heat": 247.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 03:24",
+   "title": "Anthropic Slides, OpenAI Allows Some Access to Unreleased Models",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-21/anthropic-slides-openai-allows-some-access-to-unreleased-models",
+     "t": "sec"
+    }
+   ],
+   "heat": 247.8
   }
  ]
 }
