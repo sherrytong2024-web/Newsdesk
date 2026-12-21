@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 04:57",
+ "updated": "2026-12-21 08:11",
  "items": [
   {
    "cat": "sector",
@@ -13,21 +13,49 @@
      "t": "sec"
     }
    ],
-   "heat": 259.9
+   "heat": 283.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-15 17:49",
-   "title": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model",
-   "summary": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model &nbsp;&nbsp; Caixin Global",
+   "time": "2026-12-21 08:08",
+   "title": "Senate Passes Chip Curbs, Oil Extends Gains on Mideast Attacks",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-21/senate-passes-chip-curbs-oil-extends-gains-on-mideast-attacks",
      "t": "sec"
     }
    ],
-   "heat": 252.0
+   "heat": 280.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 06:04",
+   "title": "US Futures Advance as Chip Curbs Cloud AI Rally: Markets Wrap",
+   "summary": "US equity-index futures edged higher even as new legislation aimed at curbing China’s access to artificial intelligence technology threatened to temper a rally in Asian stocks head…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 05:30",
+   "title": "Chip Export Controls Aimed at China Pass US Senate",
+   "summary": "Get caught up.",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-20/chip-export-controls-aimed-at-china-pass-us-senate",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.6
   },
   {
    "cat": "sector",
@@ -41,7 +69,21 @@
      "t": "sec"
     }
    ],
-   "heat": 251.7
+   "heat": 279.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-15 17:49",
+   "title": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model",
+   "summary": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 276.0
   },
   {
    "cat": "sector",
@@ -55,91 +97,49 @@
      "t": "sec"
     }
    ],
-   "heat": 244.1
+   "heat": 272.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 03:30",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 227.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 02:46",
-   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "summary": "Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering …",
+   "time": "2026-12-21 07:12",
+   "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+   "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
      "t": "sec"
     }
    ],
-   "heat": 227.6
+   "heat": 251.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 02:45",
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+   "time": "2026-12-21 07:00",
+   "title": "The Best Streaming Service, Worst CEO and Biggest Young Star in Hollywood",
+   "summary": "More than 250 entertainment executives weigh in on the state of the industry",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-20/the-best-streaming-service-worst-ceo-and-biggest-young-star-in-hollywood",
+     "t": "sec"
+    }
+   ],
+   "heat": 251.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-21 06:39",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+     "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
      "t": "sec"
     }
    ],
-   "heat": 227.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 01:01",
-   "title": "Bookmarked: News Stories On Our Reading List",
-   "summary": "Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant re…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 227.3
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 00:05",
-   "title": "South East Water Mulls Funding Options Including New Investors",
-   "summary": "South East Water’s shareholders are exploring options including introducing new investors into the business, the company said on Sunday.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
-     "t": "sec"
-    }
-   ],
-   "heat": 227.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-20 23:30",
-   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-   "summary": "Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 227.1
+   "heat": 251.7
   }
  ]
 }
