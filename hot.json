@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22 04:38",
+ "updated": "2026-12-22 10:29",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-22 03:56",
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+   "time": "2026-12-22 06:08",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
    "srcs": [
     {
      "n": "CNBC",
@@ -13,35 +13,105 @@
      "t": "sec"
     }
    ],
-   "heat": 259.9
+   "heat": 323.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-22 04:09",
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+   "time": "2026-12-22 10:06",
+   "title": "Congress Clears AI Chip Curbs, SpaceX Aims for Double Catch",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-22/congress-clears-ai-chip-curbs-spacex-aims-for-double-catch",
      "t": "sec"
     }
    ],
-   "heat": 255.9
+   "heat": 319.9
   },
   {
    "cat": "sector",
-   "time": "2026-12-15 17:49",
-   "title": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model",
-   "summary": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model &nbsp;&nbsp; Caixin Global",
+   "time": "2026-12-22 09:13",
+   "title": "China Warns Against AI ‘Silicon Curtain’ as US Prepares More Curbs",
+   "summary": "US Congress has passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measur…",
    "srcs": [
     {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5",
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video",
      "t": "sec"
     }
    ],
-   "heat": 252.0
+   "heat": 319.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 09:03",
+   "title": "AI Chip Bill Clears Congress, SpaceX Catches Booster, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-clears-congress-spacex-catches-booster-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 319.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 08:10",
+   "title": "Congress Passes AI Chip Curbs, SpaceX Lands Starship Booster",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-ai-chip-curbs-spacex-lands-starship-booster",
+     "t": "sec"
+    }
+   ],
+   "heat": 319.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 07:05",
+   "title": "AI Chip Curbs Passed by Congress, SpaceX Launches Starship, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-21/ai-chip-curbs-passed-by-congress-spacex-launches-starship-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 319.4
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 05:42",
+   "title": "House Passes AI Chip Export Controls Bill",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-21/house-passes-ai-chip-export-controls-bill",
+     "t": "sec"
+    }
+   ],
+   "heat": 319.2
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 02:16",
+   "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
+     "t": "agg"
+    }
+   ],
+   "heat": 316.6
   },
   {
    "cat": "sector",
@@ -55,91 +125,21 @@
      "t": "sec"
     }
    ],
-   "heat": 249.2
+   "heat": 316.2
   },
   {
    "cat": "sector",
-   "time": "2026-12-21 07:51",
-   "title": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "summary": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain &nbsp;&nbsp; Caixin Global",
+   "time": "2026-12-15 17:49",
+   "title": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model",
+   "summary": "DeepSeek Uses Nvidia, Huawei Chips to Train Latest AI Model &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
      "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGlYSDh6VmNrMmtFa2cyRUw4QTVqQzNicGYtVXhFVlZGekFqOFFWNFVWRkluMTByTW9ERGUyeXdud1ByeVpfWVktWFU2NkFkX2hjUmxHYk55UmRxTjRacnhSMmhmR3pqcjFMamVVRGRvNTFXb29oZ1hHMnZUNzZDY2VqM1ZGNXM3b0RTdlhES1ZTOEgtTk45TEhFRVVQWjctWi1DaW5NcFZ5QzFtN0FBaWVBbw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 248.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-22 04:32",
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-22 04:31",
-   "title": "Anthropic Falls, OpenAI \"Voyager\" Allows Some Access to Models",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/anthropic-falls-openai-voyager-allows-some-access-to-models",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-22 04:03",
-   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-22 03:30",
-   "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
-   "summary": "Anthropic PBC is releasing two new artificial intelligence models that are meant to be better at complex business tasks without costing more, part of the company’s bid to keep ahea…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-22 03:24",
-   "title": "Anthropic Slides, OpenAI Allows Some Access to Unreleased Models",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-21/anthropic-slides-openai-allows-some-access-to-unreleased-models",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.8
+   "heat": 316.0
   }
  ]
 }
