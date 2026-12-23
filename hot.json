@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23 08:55",
+ "updated": "2026-12-23 17:24",
  "items": [
+  {
+   "cat": "sector",
+   "time": "2026-12-23 16:46",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 315.9
+  },
   {
    "cat": "sector",
    "time": "2026-12-23 07:24",
@@ -13,21 +27,63 @@
      "t": "sec"
     }
    ],
-   "heat": 275.7
+   "heat": 314.3
   },
   {
    "cat": "sector",
-   "time": "2026-12-23 06:00",
-   "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-   "summary": "On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came…",
+   "time": "2026-12-23 16:51",
+   "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "summary": "Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people famili…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
      "t": "sec"
     }
    ],
-   "heat": 275.5
+   "heat": 311.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 15:27",
+   "title": "Trump's AI Chips Dilemma, Clint Eastwood Remembered, More",
+   "summary": "Source: Bloomberg, 6:31",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-23/trump-s-ai-chips-dilemma-clint-eastwood-remembered-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 311.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 14:40",
+   "title": "Trump Faces AI Chips Bind, Clint Eastwood Dies At 96, More",
+   "summary": "Source: Bloomberg, 7:07",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-23/trump-faces-ai-chips-bind-clint-eastwood-dies-at-96-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 311.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 10:07",
+   "title": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
+   "summary": "President Trump, asked if he’ll sign legislation passed by Congress that aims to limit exports of advanced AI chips to China and others, says “we’ll see.” US lawmakers have passed …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 310.8
   },
   {
    "cat": "sector",
@@ -41,21 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 271.9
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 06:50",
-   "title": "SpaceX Recovers Starship, AI Chip Rules Jolts Stocks, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-22/spacex-recovers-starship-ai-chip-rules-jolts-stocks-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.7
+   "heat": 310.5
   },
   {
    "cat": "sector",
@@ -69,21 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 271.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 05:33",
-   "title": "Stocks Weighed Down by US Crackdown on China Access to AI Chips",
-   "summary": "Get caught up.",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/newsletters/2026-12-22/stocks-weighed-down-by-us-crackdown-on-china-access-to-ai-chips",
-     "t": "sec"
-    }
-   ],
-   "heat": 271.4
+   "heat": 310.2
   },
   {
    "cat": "sector",
@@ -97,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 264.5
+   "heat": 304.0
   },
   {
    "cat": "sector",
@@ -111,35 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 264.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 05:21",
-   "title": "Bloomberg Businessweek Daily: Nvidia's Succession Plan (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-businessweek-daily-nvidia-s-succession-plan-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 259.4
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 02:06",
-   "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-   "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 258.9
+   "heat": 304.0
   }
  ]
 }
