@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-24 02:28",
+ "updated": "2026-12-24 09:01",
  "items": [
+  {
+   "cat": "sector",
+   "time": "2026-12-24 06:57",
+   "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+   "summary": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+     "t": "sec"
+    }
+   ],
+   "heat": 219.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-24 06:12",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 219.5
+  },
   {
    "cat": "sector",
    "time": "2026-12-24 01:10",
@@ -13,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 275.8
+   "heat": 218.7
   },
   {
    "cat": "sector",
@@ -27,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 275.6
+   "heat": 218.5
   },
   {
    "cat": "sector",
@@ -41,49 +69,35 @@
      "t": "sec"
     }
    ],
-   "heat": 275.5
+   "heat": 218.4
   },
   {
    "cat": "sector",
-   "time": "2026-12-23 20:02",
-   "title": "AI Turned Video Games Into a Very Expensive Hobby",
-   "summary": "Scarce memory chips have scythed away affordable consumer electronics",
+   "time": "2026-12-23 11:49",
+   "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
+   "summary": "Copper fell as renewed uncertainty over US chip export restrictions dampened risk appetite across financial markets, while mixed economic data did little to alter expectations for …",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
      "t": "sec"
     }
    ],
-   "heat": 274.9
+   "heat": 216.5
   },
   {
    "cat": "sector",
-   "time": "2026-12-23 17:55",
-   "title": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-   "summary": "",
+   "time": "2026-12-24 05:37",
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "srcs": [
     {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
-     "t": "agg"
-    }
-   ],
-   "heat": 272.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 13:01",
-   "title": "S&P Global downgrades Nvidia rating over management oversight failures - The Economic Times",
-   "summary": "S&P Global downgrades Nvidia rating over management oversight failures &nbsp;&nbsp; The Economic Times",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOHBsMUg3dTl3LVdHTWNiZUVCUlhJRmR3eUx0ajB2WDZIdmNPazlFM3M0ZXROSmxVcV84WlVNTmdlNEhlRnBJQ2gxbkg3S2trSHM0T2lYdE1WX1c2Tnlad2pWNHpOMHhkcE52SU4waFBfSFlPODdiNGNiS3FtNnk4ekk0SUcwUlFTeGhSem9iMHFhS3NQMVV1S2xWRmtMLXl3Y0NOTER6djlMc2liOFBsS21fT1M2RWY5d0ZqNmNBR280aE9nS2oydHpERW9HcjUwdFVEek1EOW9DU2IwQkJHTnRvTGFhNmhLX1RsVGc1cm3SAfYBQVVfeXFMTnpwRTY0aTdrQndlZFF1ZTcxVGJRMVdqbnl0eU1XajkwbGkxa1FhRVJ0el8tNW5FV3gxd0xZRnNyMmZTTHo5cFdULUltcmxrTjVMbUpxdHlsZVNoS0FsNXZhODVzc2FMc3gyeUtSOVdpN2lEQUQwNjhmMnJOMC16a1NjV0JxOEJNSnViZFlaXzhCWHA0V1lxMEZyUUZpaHVwdDlqXzlRRTRYMXFqbk5oNlVJOXU0Y0VHZHJWV1JteVIwalExVDkzTzdjX3NpVWRmSEVfZEdiSmZ3ZDhtaHFUSFJFQTdWUjVlTzd2MFZVUTVuVHdwQzZR?oc=5",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
      "t": "sec"
     }
    ],
-   "heat": 269.8
+   "heat": 215.4
   },
   {
    "cat": "sector",
@@ -97,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 268.0
+   "heat": 212.0
   },
   {
    "cat": "sector",
@@ -111,35 +125,21 @@
      "t": "sec"
     }
    ],
-   "heat": 268.0
+   "heat": 212.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-24 02:14",
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "time": "2026-12-24 07:58",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "u": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
      "t": "sec"
     }
    ],
-   "heat": 260.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-24 01:37",
-   "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
-   "summary": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
-     "t": "sec"
-    }
-   ],
-   "heat": 259.9
+   "heat": 203.8
   }
  ]
 }
