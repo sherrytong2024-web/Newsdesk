@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25 02:07",
+ "updated": "2026-12-25 08:59",
  "items": [
+  {
+   "cat": "sector",
+   "time": "2026-12-25 04:07",
+   "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
+   "summary": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% &nbsp;&nbsp; Coinpaper",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 295.2
+  },
   {
    "cat": "sector",
    "time": "2026-12-24 20:02",
@@ -13,7 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.0
+   "heat": 293.8
   },
   {
    "cat": "sector",
@@ -27,7 +41,7 @@
      "t": "sec"
     }
    ],
-   "heat": 254.7
+   "heat": 293.6
   },
   {
    "cat": "sector",
@@ -41,7 +55,21 @@
      "t": "sec"
     }
    ],
-   "heat": 253.9
+   "heat": 292.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-25 00:42",
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+     "t": "agg"
+    }
+   ],
+   "heat": 292.6
   },
   {
    "cat": "sector",
@@ -55,7 +83,35 @@
      "t": "sec"
     }
    ],
-   "heat": 253.8
+   "heat": 292.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-24 11:02",
+   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+   "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns ov…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+     "t": "sec"
+    }
+   ],
+   "heat": 292.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-24 21:54",
+   "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+     "t": "agg"
+    }
+   ],
+   "heat": 292.2
   },
   {
    "cat": "sector",
@@ -69,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 252.7
+   "heat": 291.5
   },
   {
    "cat": "sector",
@@ -83,63 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 251.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 23:42",
-   "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
-   "summary": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 251.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 22:58",
-   "title": "In Depth: China’s AI Chip Push Faces a Looming Memory Bottleneck",
-   "summary": "In Depth: China’s AI Chip Push Faces a Looming Memory Bottleneck &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUhDMUh4NVpKSGl0d1FNVVFFSkNXTGJ1QVRDZ09DcktPRVA0M2hzbm96N1hMaUM0eGxyQV9aNWdZUDFFVVFIN0NUblhYRkdfSkt6dmNhcnVKSEJuMlBmeDJSUmhLdmJyb1J0dHo4V1FIQkN2VlB5WVJMSC1PRkIwYWNVUjRmYTA3U0FHR0tJWTJXSkVHVWcyQkQtQzFHRjZtZldkWTdLakwxaUtkZ1RMOUdmYjBxelBJ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 251.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 11:54",
-   "title": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute",
-   "summary": "U.S. Blacklists Entities Supplying China With AI Chips, Cloud Compute &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2VoYnJPVldxUEdmS3FyQWdZMXBHaTNLc1NqMjlyanlCLVVQOUtRTldTMmxMSXdHM2M3QlZBQ1YwYWFyZG1pbUlfU1dPeDdaTWxSaVB2WHVobktjNkpZbEl3bHNlemFZQnlVZ1RxRWpabGxidHdJSm1pVnpZOXhMWnNQeU1vYXdNVWdWMGhObXJjanh4MGpwX3JYOEpCWUFuWXhnS3hObjRqSk1kdTh2N2dtRGZuMlBNN05uNEdB?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-21 07:51",
-   "title": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
-   "summary": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3RVaDZHNlVLWm95QjB6RF9vOFRsb3pMZGktellBWFJ5dUxrd0lndnB1TEw3dnRPT0JYS092YWFHOFFlc05pWmdIN0NTdzFTUnYxYXpDNUhJZ2daUWN2ZUpsb0pyZVZ3ZUZvd29KcGdJanJrSjc5b3d3aWZyT3pBUkVsd0VCWFJmNzZBSDMzWlh4enJndzRSdGxpLTNoZjFEczZuYTNKTGxTNlFFMmJ2YkJBR2M2Q041Qk5ONlBCRGQxUQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 248.0
+   "heat": 290.7
   }
  ]
 }

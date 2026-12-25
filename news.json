@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25 02:07",
+ "updated": "2026-12-25 08:59",
  "items": [
   {
    "cat": "macro",
    "time": "2026-12-24 08:06",
-   "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
+   "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
    "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
    "srcs": [
     {
@@ -13,7 +13,7 @@
      "t": "sec"
     }
    ],
-   "heat": 45.0
+   "heat": 55.9
   },
   {
    "cat": "macro",
@@ -27,49 +27,7 @@
      "t": "sec"
     }
    ],
-   "heat": 34.3
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-24 22:38",
-   "title": "Stocks pare gains after final inflation print of the year",
-   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions inves…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-     "t": "sec"
-    }
-   ],
-   "heat": 31.4
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-24 16:23",
-   "title": "Market Movers blog: US markets begin fresh rally despite rise in inflation - Investment Week",
-   "summary": "Market Movers blog: US markets begin fresh rally despite rise in inflation &nbsp;&nbsp; Investment Week",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 30.4
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-24 08:33",
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-   "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution &nbsp;&nbsp; Reuters",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 29.1
+   "heat": 41.2
   },
   {
    "cat": "macro",
@@ -83,7 +41,91 @@
      "t": "sec"
     }
    ],
-   "heat": 27.2
+   "heat": 34.1
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-24 16:23",
+   "title": "Market Movers blog: US markets begin fresh rally despite rise in inflation - Investment Week",
+   "summary": "Market Movers blog: US markets begin fresh rally despite rise in inflation &nbsp;&nbsp; Investment Week",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 33.2
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-25 00:48",
+   "title": "Core inflation in Japan’s capital hits 1-1/2 year high, cements case for more BOJ hikes",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+     "t": "agg"
+    }
+   ],
+   "heat": 32.6
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-24 08:33",
+   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution &nbsp;&nbsp; Reuters",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.9
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-24 05:06",
+   "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution - The Economic Times",
+   "summary": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution &nbsp;&nbsp; The Economic Times",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc0RhX194aHpxQ3pnWDdVRFhTalZrWDFPZlVaR1c4MktsUU1mWWRWUkpDRDlnMDlZZl9VOVd4dEtGTFUtN3NEeHVXeVpNOU5QX2Fvd1ZsUjBya2ZjSkdHX3c3Yk5tTmsyQ0JyMGQ2ZW9nb2MzNGRSenVVbDIzRzJRMGQteS1Bc2dScEFmS0ExOGhONDh0bjBGT21oNFFZZF9keHo5d0tac1VGVXBHZUJLYnpWX2lLSnA4bHdpQmJKdUJfcnE3WHlnckZRN0h0WUp6LXFSaGgtanFiZUhNQ1NicjNxby1mODRWRHlBV0ZiOUFvRWNFLWdqdXg2MGZHQdIBgwJBVV95cUxONHhVU2xORWp6a3Z4V0ltRVFmVE4zQzl4Nmx4c2tveEhWLUp2WklYSkFkY21RZmh1Q3NURnVKZm8zVjdWWnRudFZKNTA0ek5lWlcwYTR5UmxuTHBHdzRwMWdDQWVEZnJSQ2FJZC1LcTd6eXF1Q0JULUtySnJ1ZjJSLUhoYlJrendmeDE4cjY0MmtxWnE3QWw5Yk12b1JZT3g3MXpvV2hwT3RKTGNTTTlkVk53LVQtMXMtRHZrQWdNd1BIRWo1c2psSlhyNnFyaWh3TWM3ckVBYTdsN3ZPUFZRVGxXZFZfaUo1aDh2Njd0b2xRem5MYmZFMFowLURWZEd0M2hv?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.4
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-25 07:31",
+   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+   "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+     "t": "sec"
+    }
+   ],
+   "heat": 27.8
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-25 06:48",
+   "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+   "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more cl…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+     "t": "sec"
+    }
+   ],
+   "heat": 27.6
   },
   {
    "cat": "macro",
@@ -97,7 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 23.7
+   "heat": 26.6
   },
   {
    "cat": "macro",
@@ -111,7 +153,7 @@
      "t": "agg"
     }
    ],
-   "heat": 22.0
+   "heat": 26.0
   },
   {
    "cat": "macro",
@@ -125,7 +167,7 @@
      "t": "sec"
     }
    ],
-   "heat": 18.9
+   "heat": 21.7
   },
   {
    "cat": "macro",
@@ -139,35 +181,21 @@
      "t": "agg"
     }
    ],
-   "heat": 14.0
+   "heat": 18.0
   },
   {
    "cat": "macro",
-   "time": "2026-12-23 18:05",
-   "title": "USD/JPY Eyes 162.36 as US Yield Advantage Keeps Yen Under Pressure",
+   "time": "2026-12-25 00:30",
+   "title": "Japan’s cabinet approves record budget, raising sustainability questions",
    "summary": "",
    "srcs": [
     {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/usdjpy-eyes-16236-as-us-yield-advantage-keeps-yen-under-pressure-200694151",
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
      "t": "agg"
     }
    ],
-   "heat": 4.7
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-22 21:55",
-   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "summary": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal &nbsp;&nbsp; Benzinga",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 4.0
+   "heat": 12.6
   },
   {
    "cat": "macro",
@@ -181,21 +209,21 @@
      "t": "sec"
     }
    ],
-   "heat": 4.0
+   "heat": 8.0
   },
   {
-   "cat": "macro",
-   "time": "2026-12-23 13:36",
-   "title": "GBP/USD Nears 1.2800 After 5–4 BoE Split: Key Drivers and Catalysts",
-   "summary": "",
+   "cat": "sector",
+   "time": "2026-12-25 04:07",
+   "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
+   "summary": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% &nbsp;&nbsp; Coinpaper",
    "srcs": [
     {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/gbpusd-nears-12800-after-54-boe-split-key-drivers-and-catalysts-200694135",
-     "t": "agg"
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+     "t": "sec"
     }
    ],
-   "heat": 3.9
+   "heat": 295.2
   },
   {
    "cat": "sector",
@@ -209,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.0
+   "heat": 293.8
   },
   {
    "cat": "sector",
@@ -223,7 +251,7 @@
      "t": "sec"
     }
    ],
-   "heat": 254.7
+   "heat": 293.6
   },
   {
    "cat": "sector",
@@ -237,7 +265,21 @@
      "t": "sec"
     }
    ],
-   "heat": 253.9
+   "heat": 292.7
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-25 00:42",
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+     "t": "agg"
+    }
+   ],
+   "heat": 292.6
   },
   {
    "cat": "sector",
@@ -251,7 +293,35 @@
      "t": "sec"
     }
    ],
-   "heat": 253.8
+   "heat": 292.6
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-24 11:02",
+   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+   "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns ov…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+     "t": "sec"
+    }
+   ],
+   "heat": 292.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-24 21:54",
+   "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+     "t": "agg"
+    }
+   ],
+   "heat": 292.2
   },
   {
    "cat": "sector",
@@ -265,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 252.7
+   "heat": 291.5
   },
   {
    "cat": "sector",
@@ -279,21 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 251.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 23:42",
-   "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
-   "summary": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 251.6
+   "heat": 290.7
   },
   {
    "cat": "sector",
@@ -307,7 +363,21 @@
      "t": "sec"
     }
    ],
-   "heat": 251.5
+   "heat": 290.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-22 09:00",
+   "title": "CX Daily: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+   "summary": "CX Daily: China’s AI Industry Races to Rebuild Its Chip Supply Chain &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3ZNRTlrVTYyRVpqNGYwM2VRUEduU1Z0WkIwZFNFbXdQRzdXNGdnY2U4clhGSXZPUG5TMWYyN2JCYTh3OS1aLXJoQXFzWXBxNHpZVFZGaFdSSThVYVN4OU9OamhGSXRibjMySTZKcTZQd2dsd0NRLTQtOFhfaU9IQ0VHTzlreENpMXExYW9OYldXQ3N5ZHZ5ZTl2SjFSX0Fsd0FpTXJ5cTZpdW5TMkVJMmg3SVM4OHZIZXpCLXJ0azRZUnlpczEw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 288.0
   },
   {
    "cat": "sector",
@@ -321,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 248.0
+   "heat": 288.0
   },
   {
    "cat": "sector",
@@ -335,83 +405,13 @@
      "t": "sec"
     }
    ],
-   "heat": 248.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-24 23:00",
-   "title": "Nvidia’s Jensen Huang, Alice Huang and the MSS Spy Playbook",
-   "summary": "Jensen Huang’s affair with an alleged Chinese intelligence asset has raised a lot of questions: What was her mission? What exactly did she steal? How could Nvidia’s CEO be so easy …",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-24/nvidia-s-jensen-huang-alice-huang-and-the-mss-spy-playbook",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-24 21:31",
-   "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
-   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions inves…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-24 05:37",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 244.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 13:01",
-   "title": "S&P Global downgrades Nvidia rating over management oversight failures - The Economic Times",
-   "summary": "S&P Global downgrades Nvidia rating over management oversight failures &nbsp;&nbsp; The Economic Times",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOHBsMUg3dTl3LVdHTWNiZUVCUlhJRmR3eUx0ajB2WDZIdmNPazlFM3M0ZXROSmxVcV84WlVNTmdlNEhlRnBJQ2gxbkg3S2trSHM0T2lYdE1WX1c2Tnlad2pWNHpOMHhkcE52SU4waFBfSFlPODdiNGNiS3FtNnk4ekk0SUcwUlFTeGhSem9iMHFhS3NQMVV1S2xWRmtMLXl3Y0NOTER6djlMc2liOFBsS21fT1M2RWY5d0ZqNmNBR280aE9nS2oydHpERW9HcjUwdFVEek1EOW9DU2IwQkJHTnRvTGFhNmhLX1RsVGc1cm3SAfYBQVVfeXFMTnpwRTY0aTdrQndlZFF1ZTcxVGJRMVdqbnl0eU1XajkwbGkxa1FhRVJ0el8tNW5FV3gxd0xZRnNyMmZTTHo5cFdULUltcmxrTjVMbUpxdHlsZVNoS0FsNXZhODVzc2FMc3gyeUtSOVdpN2lEQUQwNjhmMnJOMC16a1NjV0JxOEJNSnViZFlaXzhCWHA0V1lxMEZyUUZpaHVwdDlqXzlRRTRYMXFqbk5oNlVJOXU0Y0VHZHJWV1JteVIwalExVDkzTzdjX3NpVWRmSEVfZEdiSmZ3ZDhtaHFUSFJFQTdWUjVlTzd2MFZVUTVuVHdwQzZR?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 241.8
+   "heat": 288.0
   },
   {
    "cat": "stock",
-   "time": "2026-12-24 23:41",
-   "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-   "summary": "On this episode of Stock Movers: - Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares sur…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 119.6
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-25 02:05",
-   "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates",
-   "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+   "time": "2026-12-25 02:39",
+   "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+   "summary": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
    "srcs": [
     {
      "n": "CNBC",
@@ -419,7 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 116.0
+   "heat": 86.9
   },
   {
    "cat": "stock",
@@ -433,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.9
+   "heat": 86.8
   },
   {
    "cat": "stock",
@@ -447,35 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.9
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-25 01:09",
-   "title": "Holiday Storm Hampers Travel, Stocks Higher on China Truce, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-24/holiday-storm-hampers-travel-stocks-higher-on-china-truce-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 115.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-25 00:48",
-   "title": "Stock Movers: USA Rare Earth, SK Hynix, Altria (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-24/stock-movers-usa-rare-earth-sk-hynix-altria-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 115.8
+   "heat": 86.7
   },
   {
    "cat": "stock",
@@ -489,7 +461,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.8
+   "heat": 86.6
   },
   {
    "cat": "stock",
@@ -503,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.7
+   "heat": 86.5
   },
   {
    "cat": "stock",
@@ -517,7 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.6
+   "heat": 86.5
   },
   {
    "cat": "stock",
@@ -531,7 +503,7 @@
      "t": "sec"
     }
    ],
-   "heat": 115.5
+   "heat": 86.4
   },
   {
    "cat": "stock",
@@ -545,13 +517,13 @@
      "t": "sec"
     }
    ],
-   "heat": 115.5
+   "heat": 86.3
   },
   {
    "cat": "stock",
    "time": "2026-12-24 22:20",
-   "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-   "summary": "US stocks traded around session highs ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that left the S&amp;P 500 Index on track for its…",
+   "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+   "summary": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&amp;P 500 Index deliver its first…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
@@ -559,21 +531,35 @@
      "t": "sec"
     }
    ],
-   "heat": 115.4
+   "heat": 86.2
   },
   {
    "cat": "stock",
-   "time": "2026-12-24 21:35",
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
-   "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C &nbsp;&nbsp; Benzinga",
+   "time": "2026-12-24 19:30",
+   "title": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations - Seeking Alpha",
+   "summary": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations &nbsp;&nbsp; Seeking Alpha",
    "srcs": [
     {
      "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZsYS15RVdaVERIVTZZTkdaWFNkeFBCWFJTUmpiSE1Cd3dLTHRSRHh4NzRWNll4VVdWNExkbFhFRTk2R0I1SndfcFBtTUt6aTZNdm9Sa2JqdWdUQmljb29tcnpzZjlrVW0xMGNXNGhfVTdxWlRpLTZwaHVPQXpRaFhxbEMzd202Uko0RGMxeVdxbHRsMEZHSk1RYmVoMVNOZkVB?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 115.2
+   "heat": 85.8
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-24 18:31",
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appet…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+     "t": "sec"
+    }
+   ],
+   "heat": 85.6
   },
   {
    "cat": "stock",
@@ -587,7 +573,49 @@
      "t": "sec"
     }
    ],
-   "heat": 114.3
+   "heat": 85.2
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-24 15:45",
+   "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) - The Motley Fool",
+   "summary": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) &nbsp;&nbsp; The Motley Fool",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 85.1
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-24 06:23",
+   "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
+   "summary": "The S&amp;P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+     "t": "sec"
+    }
+   ],
+   "heat": 83.6
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-23 20:43",
+   "title": "The Top S&P 500 Stock Of 2026 - Seeking Alpha",
+   "summary": "The Top S&P 500 Stock Of 2026 &nbsp;&nbsp; Seeking Alpha",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OSVotMjVjNHd2dXVxeEU3WFRSdGhpS1FWbktnalV0NnVTNDEzRVdEaTljaEVjcEppSjhaNS0xVzBRN0tSRWI4dWpMNlhOZ0d3dFh5N2kydy1kRkR0dEhCQmNLeURvTzloaWxvSG9fR1Bpa0ZzM0xQYXVvWUowSmc?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 82.0
   },
   {
    "cat": "global",
@@ -601,7 +629,21 @@
      "t": "sec"
     }
    ],
-   "heat": 47.8
+   "heat": 50.7
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-24 22:21",
+   "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
+     "t": "agg"
+    }
+   ],
+   "heat": 48.2
   },
   {
    "cat": "global",
@@ -615,7 +657,7 @@
      "t": "agg"
     }
    ],
-   "heat": 41.8
+   "heat": 40.7
   },
   {
    "cat": "global",
@@ -629,7 +671,7 @@
      "t": "agg"
     }
    ],
-   "heat": 40.8
+   "heat": 39.6
   },
   {
    "cat": "global",
@@ -643,7 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 40.2
+   "heat": 39.1
   },
   {
    "cat": "global",
@@ -657,7 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 40.0
+   "heat": 38.8
   },
   {
    "cat": "global",
@@ -671,7 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 39.9
+   "heat": 38.8
   },
   {
    "cat": "global",
@@ -685,7 +727,7 @@
      "t": "sec"
     }
    ],
-   "heat": 39.4
+   "heat": 38.3
   },
   {
    "cat": "global",
@@ -703,17 +745,31 @@
   },
   {
    "cat": "global",
-   "time": "2026-12-22 14:49",
-   "title": "Gold Under Pressure: Could a Pre-Christmas Sell-Off Trigger a Deeper Decline?",
+   "time": "2026-12-24 22:26",
+   "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+     "t": "agg"
+    }
+   ],
+   "heat": 20.2
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-25 04:12",
+   "title": "EUR/USD Analysis: Falling Energy Prices Support Euro Recovery",
    "summary": "",
    "srcs": [
     {
      "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/gold-under-pressure-could-a-prechristmas-selloff-trigger-a-deeper-decline-200694056",
+     "u": "https://www.investing.com/analysis/eurusd-analysis-falling-energy-prices-support-euro-recovery-200694238",
      "t": "agg"
     }
    ],
-   "heat": 34.0
+   "heat": 17.2
   },
   {
    "cat": "global",
@@ -727,13 +783,13 @@
      "t": "agg"
     }
    ],
-   "heat": 21.1
+   "heat": 16.0
   },
   {
    "cat": "global",
    "time": "2026-12-24 07:10",
    "title": "Latest Oil Market News and Analysis for Dec. 24",
-   "summary": "Oil slipped slightly with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+   "summary": "Oil wavered with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
    "srcs": [
     {
      "n": "Bloomberg Markets",
@@ -741,35 +797,7 @@
      "t": "sec"
     }
    ],
-   "heat": 20.8
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-24 17:34",
-   "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-     "t": "agg"
-    }
-   ],
-   "heat": 20.6
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-24 13:00",
-   "title": "US Oil Rig Count Continues to Creep Up",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/us-oil-rig-count-continues-to-creep-up-200694183",
-     "t": "agg"
-    }
-   ],
-   "heat": 19.8
+   "heat": 15.7
   },
   {
    "cat": "global",
@@ -783,21 +811,21 @@
      "t": "agg"
     }
    ],
-   "heat": 12.4
+   "heat": 15.2
   },
   {
    "cat": "global",
-   "time": "2026-12-23 16:29",
-   "title": "Euro Options See a Sharp Reversal as March Calls Overtake Puts",
+   "time": "2026-12-24 13:00",
+   "title": "US Oil Rig Count Continues to Creep Up",
    "summary": "",
    "srcs": [
     {
-     "n": "Investing.com(外汇)",
-     "u": "https://www.investing.com/analysis/euro-options-see-a-sharp-reversal-as-march-calls-overtake-puts-200694144",
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/us-oil-rig-count-continues-to-creep-up-200694183",
      "t": "agg"
     }
    ],
-   "heat": 8.4
+   "heat": 14.7
   },
   {
    "cat": "crypto",
@@ -811,21 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 91.0
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-24 06:15",
-   "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-   "summary": "&#9654; Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-     "t": "sec"
-    }
-   ],
-   "heat": 76.7
+   "heat": 89.9
   },
   {
    "cat": "crypto",
@@ -839,7 +853,21 @@
      "t": "sec"
     }
    ],
-   "heat": 71.2
+   "heat": 74.1
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-24 06:15",
+   "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+   "summary": "&#9654; Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+     "t": "sec"
+    }
+   ],
+   "heat": 71.5
   },
   {
    "cat": "crypto",
@@ -853,21 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.8
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-24 00:00",
-   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-   "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would coun…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-     "t": "sec"
-    }
-   ],
-   "heat": 67.6
+   "heat": 70.6
   },
   {
    "cat": "crypto",
@@ -881,7 +895,35 @@
      "t": "sec"
     }
    ],
-   "heat": 61.5
+   "heat": 56.3
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-25 03:30",
+   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+   "summary": "&#9654; Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christ…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+     "t": "sec"
+    }
+   ],
+   "heat": 55.1
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-25 01:30",
+   "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+   "summary": "&#9654; Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin inv…",
+   "srcs": [
+    {
+     "n": "BitcoinMagazine(加密货币)",
+     "u": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+     "t": "sec"
+    }
+   ],
+   "heat": 54.8
   },
   {
    "cat": "crypto",
@@ -895,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.7
+   "heat": 54.6
   },
   {
    "cat": "crypto",
@@ -909,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.5
+   "heat": 53.4
   },
   {
    "cat": "crypto",
@@ -923,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.9
+   "heat": 51.7
   },
   {
    "cat": "crypto",
@@ -937,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.5
+   "heat": 51.4
   },
   {
    "cat": "crypto",
@@ -951,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.9
+   "heat": 50.7
   },
   {
    "cat": "crypto",
@@ -965,21 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.8
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-23 23:59",
-   "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-   "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opp…",
-   "srcs": [
-    {
-     "n": "BitcoinMagazine(加密货币)",
-     "u": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-     "t": "sec"
-    }
-   ],
-   "heat": 51.6
+   "heat": 50.6
   },
   {
    "cat": "crypto",
@@ -993,21 +1021,21 @@
      "t": "sec"
     }
    ],
-   "heat": 41.7
+   "heat": 40.6
   },
   {
    "cat": "crypto",
-   "time": "2026-12-25 02:00",
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "time": "2026-12-25 08:22",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "srcs": [
     {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
      "t": "sec"
     }
    ],
-   "heat": 40.0
+   "heat": 39.9
   },
   {
    "cat": "sector",
@@ -1021,21 +1049,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-24 18:05",
-   "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5103998",
-     "t": "agg"
-    }
-   ],
-   "heat": 112.7
+   "heat": 245.0
   }
  ]
 }
