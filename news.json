@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 01:11",
+ "updated": "2026-12-27 05:15",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 37.8
+   "heat": 37.2
   },
   {
    "cat": "macro",
@@ -55,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 25.8
+   "heat": 25.1
   },
   {
    "cat": "macro",
@@ -69,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 23.9
+   "heat": 23.2
   },
   {
    "cat": "macro",
@@ -143,6 +143,48 @@
   },
   {
    "cat": "macro",
+   "time": "2026-12-25 18:17",
+   "title": "18:14:16【央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能】",
+   "summary": "18:14:16【央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能】 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zR0dvUXFBOWQ2ZlF0dzcwN2dzYmRSZlZJU0E1TVZpeW5QSlNvRDBfY2JtdXhMV3VwX1N5SF94TUpHQzZJa0o1TA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 6.2
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-25 01:27",
+   "title": "债市收盘| 净回笼2405亿元，10年国债上行超1BP - 财联社电报",
+   "summary": "债市收盘| 净回笼2405亿元，10年国债上行超1BP &nbsp;&nbsp; 财联社电报",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9iMS1TNXdPNHpqa2VJbFNHR0pZY2NPdWpTQWdMWnF4bVJrSjJKNE1UQmhreElaWVdkMnpPZG1CejlrNWgxV3c?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 4.0
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-22 21:55",
+   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "summary": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal &nbsp;&nbsp; Benzinga",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 4.0
+  },
+  {
+   "cat": "macro",
    "time": "2026-12-23 18:05",
    "title": "USD/JPY Eyes 162.36 as US Yield Advantage Keeps Yen Under Pressure",
    "summary": "",
@@ -181,7 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.2
+   "heat": 254.6
   },
   {
    "cat": "sector",
@@ -195,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 229.3
+   "heat": 248.7
   },
   {
    "cat": "sector",
@@ -209,7 +251,21 @@
      "t": "sec"
     }
    ],
-   "heat": 228.5
+   "heat": 248.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 23:42",
+   "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
+   "summary": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 248.0
   },
   {
    "cat": "sector",
@@ -223,7 +279,21 @@
      "t": "sec"
     }
    ],
-   "heat": 228.0
+   "heat": 248.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 13:01",
+   "title": "S&P Global downgrades Nvidia rating over management oversight failures - The Economic Times",
+   "summary": "S&P Global downgrades Nvidia rating over management oversight failures &nbsp;&nbsp; The Economic Times",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOHBsMUg3dTl3LVdHTWNiZUVCUlhJRmR3eUx0ajB2WDZIdmNPazlFM3M0ZXROSmxVcV84WlVNTmdlNEhlRnBJQ2gxbkg3S2trSHM0T2lYdE1WX1c2Tnlad2pWNHpOMHhkcE52SU4waFBfSFlPODdiNGNiS3FtNnk4ekk0SUcwUlFTeGhSem9iMHFhS3NQMVV1S2xWRmtMLXl3Y0NOTER6djlMc2liOFBsS21fT1M2RWY5d0ZqNmNBR280aE9nS2oydHpERW9HcjUwdFVEek1EOW9DU2IwQkJHTnRvTGFhNmhLX1RsVGc1cm3SAfYBQVVfeXFMTnpwRTY0aTdrQndlZFF1ZTcxVGJRMVdqbnl0eU1XajkwbGkxa1FhRVJ0el8tNW5FV3gxd0xZRnNyMmZTTHo5cFdULUltcmxrTjVMbUpxdHlsZVNoS0FsNXZhODVzc2FMc3gyeUtSOVdpN2lEQUQwNjhmMnJOMC16a1NjV0JxOEJNSnViZFlaXzhCWHA0V1lxMEZyUUZpaHVwdDlqXzlRRTRYMXFqbk5oNlVJOXU0Y0VHZHJWV1JteVIwalExVDkzTzdjX3NpVWRmSEVfZEdiSmZ3ZDhtaHFUSFJFQTdWUjVlTzd2MFZVUTVuVHdwQzZR?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 248.0
   },
   {
    "cat": "sector",
@@ -237,7 +307,35 @@
      "t": "sec"
     }
    ],
-   "heat": 228.0
+   "heat": 248.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-27 04:05",
+   "title": "Report: Air Force Tankers in FL, Russia Renews Ukraine Attacks",
+   "summary": "Source: Bloomberg, 4:48",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-27 01:40",
+   "title": "Report: Air Force Tankers Land in FL, Russia Renews Kyiv Attacks",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
+     "t": "sec"
+    }
+   ],
+   "heat": 243.4
   },
   {
    "cat": "sector",
@@ -251,7 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.8
+   "heat": 243.1
   },
   {
    "cat": "sector",
@@ -265,7 +363,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.7
+   "heat": 243.0
   },
   {
    "cat": "sector",
@@ -279,7 +377,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.5
+   "heat": 242.8
   },
   {
    "cat": "sector",
@@ -293,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.3
+   "heat": 242.6
   },
   {
    "cat": "sector",
@@ -307,63 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 227.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 19:29",
-   "title": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-26/russia-attacks-kyiv-after-truce-ends-finland-airspace-violated",
-     "t": "sec"
-    }
-   ],
-   "heat": 227.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 17:31",
-   "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Un",
-   "summary": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 &nbsp;&nbsp; The Globe and Mail",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQNVRVWFVFUWdwaHRBa3plcHFFUXdTZlpRc2FNRWZRSndLVTdoYU1oNDVvTVVQaUtNdUhiRzVqQ0VJVndBcFpGdjdmNkdmaWtRdHI4VlliT0VNTU1MaE9ZMVVKWlBCd0hBVWJpdXByblNBeGtZcE5BUTNLQzFkaTByamw5QldUaEpNVDZ3R0pCYnhPeDhrZnlSRTVaSWZKck9FcnZRQTlFamI4REhBcU1FTlBSbWJKeXA1Z282ZllLN3lmbDlqLURNekJTR0NuaHZkMlVQeFA5eUJLdkdFeTVRcnR4MHNzN0pyTXZkU3Y2VkJiaWVDZnh3S2JtX0xDcHNRcUp5c0tnNjRfc3AxNmJMV2xLcXBIRlMzU1BRMzh1amtFYV85ckJyaW8tSlJNLVVOR3FHTmdvMF95X0NQbTlyRQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 226.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 14:19",
-   "title": "Ecuador landslides triggered by heavy rains kill 17",
-   "summary": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 226.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 14:00",
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 226.1
+   "heat": 242.5
   },
   {
    "cat": "stock",
@@ -377,7 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.5
+   "heat": 70.8
   },
   {
    "cat": "stock",
@@ -391,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.6
+   "heat": 69.9
   },
   {
    "cat": "stock",
@@ -405,7 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.0
+   "heat": 69.3
   },
   {
    "cat": "stock",
@@ -419,7 +461,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.7
+   "heat": 67.0
   },
   {
    "cat": "stock",
@@ -433,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.0
+   "heat": 65.4
   },
   {
    "cat": "stock",
@@ -447,7 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 64.2
+   "heat": 64.0
   },
   {
    "cat": "stock",
@@ -577,20 +619,6 @@
   },
   {
    "cat": "global",
-   "time": "2026-12-25 00:59",
-   "title": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 - The Dark Side Of The Boom",
-   "summary": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 &nbsp;&nbsp; The Dark Side Of The Boom",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0NwaHI4ZzU4ZlZrd1VGUWdHZFA0YlZwUm9vSlBxRHd0aDVDNW9CeHM2bFlsMExVdUFwZmhVNTlCSWFPTWVKcEFrZTNyQ3VoTzNEMEp6VUU4REYxZTRuT2MteTlNMHJCdnZfWXN0cktfOUgxb2dMcUVxTEF4azFiVmRRcU9aT3c?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 32.0
-  },
-  {
-   "cat": "global",
    "time": "2026-12-25 18:17",
    "title": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
    "summary": "",
@@ -601,7 +629,7 @@
      "t": "agg"
     }
    ],
-   "heat": 28.8
+   "heat": 24.2
   },
   {
    "cat": "global",
@@ -615,7 +643,7 @@
      "t": "sec"
     }
    ],
-   "heat": 28.0
+   "heat": 24.0
   },
   {
    "cat": "global",
@@ -629,49 +657,7 @@
      "t": "sec"
     }
    ],
-   "heat": 28.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-25 00:54",
-   "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226",
-     "t": "agg"
-    }
-   ],
-   "heat": 26.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-24 18:45",
-   "title": "Gold’s Festive Surge: A Glimmer of Recovery in a Fragile Market",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/golds-festive-surge-a-glimmer-of-recovery-in-a-fragile-market-200694209",
-     "t": "agg"
-    }
-   ],
-   "heat": 26.0
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-24 15:37",
-   "title": "Gold Finds Its Footing: Can the Bounce Last?",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-finds-its-footing-can-the-bounce-last-200694197",
-     "t": "agg"
-    }
-   ],
-   "heat": 26.0
+   "heat": 24.0
   },
   {
    "cat": "global",
@@ -685,7 +671,91 @@
      "t": "sec"
     }
    ],
-   "heat": 23.4
+   "heat": 22.8
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-25 00:54",
+   "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226",
+     "t": "agg"
+    }
+   ],
+   "heat": 22.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-24 18:45",
+   "title": "Gold’s Festive Surge: A Glimmer of Recovery in a Fragile Market",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/golds-festive-surge-a-glimmer-of-recovery-in-a-fragile-market-200694209",
+     "t": "agg"
+    }
+   ],
+   "heat": 22.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-24 15:37",
+   "title": "Gold Finds Its Footing: Can the Bounce Last?",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/gold-finds-its-footing-can-the-bounce-last-200694197",
+     "t": "agg"
+    }
+   ],
+   "heat": 22.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-27 04:05",
+   "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 19.8
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-26 06:13",
+   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 16.2
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-26 06:01",
+   "title": "Charley Ellis on the Power of Compounding",
+   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 16.1
   },
   {
    "cat": "global",
@@ -699,7 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 14.5
+   "heat": 14.0
   },
   {
    "cat": "global",
@@ -731,6 +801,20 @@
   },
   {
    "cat": "global",
+   "time": "2026-12-25 11:34",
+   "title": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹",
+   "summary": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFNzQ0MUJLampIMjlPN0JLbDJSclBuV3RxMXBlV2czbUYyYndWSm9iMkJNVXNCNk5Dd0dISHc4TUNzdGhwbF9jWg?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 9.1
+  },
+  {
+   "cat": "global",
    "time": "2026-12-25 19:36",
    "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
    "summary": "",
@@ -741,49 +825,7 @@
      "t": "agg"
     }
    ],
-   "heat": 13.1
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-26 06:13",
-   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 12.8
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-26 06:01",
-   "title": "Charley Ellis on the Power of Compounding",
-   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 12.8
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-25 16:50",
-   "title": "Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/wall-street-is-betting-on-cheaper-oil-in-2027--somebody-had-better-tell-tehran-200694245",
-     "t": "agg"
-    }
-   ],
-   "heat": 8.6
+   "heat": 8.4
   },
   {
    "cat": "crypto",
@@ -797,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 79.4
+   "heat": 78.7
   },
   {
    "cat": "crypto",
@@ -811,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 72.0
+   "heat": 68.0
   },
   {
    "cat": "crypto",
@@ -825,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 60.1
+   "heat": 55.5
   },
   {
    "cat": "crypto",
@@ -839,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.8
+   "heat": 55.1
   },
   {
    "cat": "crypto",
@@ -853,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.5
+   "heat": 54.8
   },
   {
    "cat": "crypto",
@@ -867,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.8
+   "heat": 54.1
   },
   {
    "cat": "crypto",
@@ -881,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.6
+   "heat": 53.9
   },
   {
    "cat": "crypto",
@@ -895,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.4
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -909,21 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.1
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-25 00:26",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "srcs": [
-    {
-     "n": "Cointelegraph(加密货币)",
-     "u": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "t": "sec"
-    }
-   ],
-   "heat": 56.0
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -937,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.0
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -951,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.0
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -965,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.0
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -979,7 +1007,21 @@
      "t": "sec"
     }
    ],
-   "heat": 56.0
+   "heat": 52.0
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-27 02:00",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "srcs": [
+    {
+     "n": "Cointelegraph(加密货币)",
+     "u": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "t": "sec"
+    }
+   ],
+   "heat": 31.5
   },
   {
    "cat": "crypto",
@@ -993,7 +1035,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.1
+   "heat": 30.5
   },
   {
    "cat": "sector",
@@ -1007,7 +1049,7 @@
      "t": "agg"
     }
    ],
-   "heat": 224.0
+   "heat": 239.3
   }
  ]
 }
