@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:46",
+ "updated": "2026-12-26 17:16",
  "items": [
   {
    "cat": "macro",
@@ -13,7 +13,7 @@
      "t": "agg"
     }
    ],
-   "heat": 60.6
+   "heat": 59.2
   },
   {
    "cat": "macro",
@@ -31,6 +31,20 @@
   },
   {
    "cat": "macro",
+   "time": "2026-12-26 11:58",
+   "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+   "summary": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central …",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+     "t": "sec"
+    }
+   ],
+   "heat": 43.1
+  },
+  {
+   "cat": "macro",
    "time": "2026-12-26 00:32",
    "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
    "summary": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns &nbsp;&nbsp; BeInCrypto",
@@ -41,7 +55,21 @@
      "t": "sec"
     }
    ],
-   "heat": 42.6
+   "heat": 41.2
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-26 07:33",
+   "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
+     "t": "agg"
+    }
+   ],
+   "heat": 40.4
   },
   {
    "cat": "macro",
@@ -55,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 41.7
+   "heat": 40.2
   },
   {
    "cat": "macro",
@@ -69,35 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 41.6
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-25 17:13",
-   "title": "Danny Meyer on What it Takes to Scale a Restaurant",
-   "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he's had his fair share of successes — Shake Shack — and some failures…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 41.4
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-25 17:00",
-   "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-   "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 41.4
+   "heat": 40.2
   },
   {
    "cat": "macro",
@@ -153,7 +153,7 @@
      "t": "sec"
     }
    ],
-   "heat": 29.7
+   "heat": 28.3
   },
   {
    "cat": "macro",
@@ -209,21 +209,7 @@
      "t": "sec"
     }
    ],
-   "heat": 13.7
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-25 11:35",
-   "title": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
-   "summary": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing …",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
-     "t": "sec"
-    }
-   ],
-   "heat": 268.5
+   "heat": 12.3
   },
   {
    "cat": "sector",
@@ -237,21 +223,7 @@
      "t": "sec"
     }
    ],
-   "heat": 268.1
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-25 21:00",
-   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-     "t": "agg"
-    }
-   ],
-   "heat": 268.0
+   "heat": 254.6
   },
   {
    "cat": "sector",
@@ -265,7 +237,7 @@
      "t": "sec"
     }
    ],
-   "heat": 267.2
+   "heat": 253.8
   },
   {
    "cat": "sector",
@@ -279,7 +251,7 @@
      "t": "sec"
     }
    ],
-   "heat": 264.0
+   "heat": 252.0
   },
   {
    "cat": "sector",
@@ -293,7 +265,7 @@
      "t": "sec"
     }
    ],
-   "heat": 264.0
+   "heat": 252.0
   },
   {
    "cat": "sector",
@@ -307,7 +279,77 @@
      "t": "sec"
     }
    ],
-   "heat": 264.0
+   "heat": 252.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-23 13:01",
+   "title": "S&P Global downgrades Nvidia rating over management oversight failures - The Economic Times",
+   "summary": "S&P Global downgrades Nvidia rating over management oversight failures &nbsp;&nbsp; The Economic Times",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOHBsMUg3dTl3LVdHTWNiZUVCUlhJRmR3eUx0ajB2WDZIdmNPazlFM3M0ZXROSmxVcV84WlVNTmdlNEhlRnBJQ2gxbkg3S2trSHM0T2lYdE1WX1c2Tnlad2pWNHpOMHhkcE52SU4waFBfSFlPODdiNGNiS3FtNnk4ekk0SUcwUlFTeGhSem9iMHFhS3NQMVV1S2xWRmtMLXl3Y0NOTER6djlMc2liOFBsS21fT1M2RWY5d0ZqNmNBR280aE9nS2oydHpERW9HcjUwdFVEek1EOW9DU2IwQkJHTnRvTGFhNmhLX1RsVGc1cm3SAfYBQVVfeXFMTnpwRTY0aTdrQndlZFF1ZTcxVGJRMVdqbnl0eU1XajkwbGkxa1FhRVJ0el8tNW5FV3gxd0xZRnNyMmZTTHo5cFdULUltcmxrTjVMbUpxdHlsZVNoS0FsNXZhODVzc2FMc3gyeUtSOVdpN2lEQUQwNjhmMnJOMC16a1NjV0JxOEJNSnViZFlaXzhCWHA0V1lxMEZyUUZpaHVwdDlqXzlRRTRYMXFqbk5oNlVJOXU0Y0VHZHJWV1JteVIwalExVDkzTzdjX3NpVWRmSEVfZEdiSmZ3ZDhtaHFUSFJFQTdWUjVlTzd2MFZVUTVuVHdwQzZR?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 244.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-26 15:55",
+   "title": "Japanese Airlines Cancel Over 100 Flights as Cold Snap Sets In",
+   "summary": "Japan Airlines and All Nippon Airways canceled a combined 117 flights on Saturday as a cold snap spread snow across Japan’s western coastline, hindering takeoffs and landings.",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-26/japanese-airlines-cancel-over-100-flights-as-cold-snap-sets-in",
+     "t": "sec"
+    }
+   ],
+   "heat": 239.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-26 14:19",
+   "title": "Ecuador landslides triggered by heavy rains kill 17",
+   "summary": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 239.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-26 14:00",
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 239.5
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-26 09:30",
+   "title": "Weekend Long Read: Chinese Town’s Ancient Acrobatics Offers a Global Career Springboard",
+   "summary": "Weekend Long Read: Chinese Town’s Ancient Acrobatics Offers a Global Career Springboard &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzdzQjUtYVpMMG9TVmFUbzMtcnI4S01yb0N1NFJwUk9xcEt5dkhsNkpXZEtibDdwMnF5RnFudW4yMmo5Tm94WVRhaWFTdHhsbldfaHQtV2otcTY2X2J4eVZfQ0xlS2gtbmc4OWNQcWZ0RWR1TlZqZTk2XzVROTJQMXIySXFiTGIwdFlEWkZINXg4NkVoemxKQmFMd3JMdGNPS0ZMdGgwaEQwOUhIdlhTVzZnRjk1UzBDWVVXd216SFhHRmlmX1l0dGJfUWJVVEhuNVVoNkNkNA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 238.7
   },
   {
    "cat": "sector",
@@ -321,7 +363,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.8
+   "heat": 238.4
   },
   {
    "cat": "sector",
@@ -335,7 +377,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.7
+   "heat": 238.3
   },
   {
    "cat": "sector",
@@ -349,21 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 05:04",
-   "title": "Finn Suspects Russia Air Violation, Crimea Bridge Reopens, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.4
+   "heat": 238.1
   },
   {
    "cat": "sector",
@@ -377,49 +405,21 @@
      "t": "sec"
     }
    ],
-   "heat": 247.3
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 00:38",
-   "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-   "summary": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-25 22:34",
-   "title": "当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意",
-   "summary": "当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ENV9uUENGTE9WaVk0RlNWZ3ZOMW9tOUxReGFjUjNhWmxNRWpLRWdlZ0JYZmpla1lLbTQ3Ym9SWk9ST1l1Wmh1OQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 246.3
+   "heat": 237.9
   },
   {
    "cat": "stock",
-   "time": "2026-12-25 13:08",
-   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-   "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent …",
+   "time": "2026-12-26 13:17",
+   "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+   "summary": "Economy And Stock Market Outlook For 2027 (Upgrade) &nbsp;&nbsp; Seeking Alpha",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 88.7
+   "heat": 67.3
   },
   {
    "cat": "stock",
@@ -433,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 87.9
+   "heat": 66.5
   },
   {
    "cat": "stock",
@@ -447,7 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 86.4
+   "heat": 65.0
   },
   {
    "cat": "stock",
@@ -461,21 +461,7 @@
      "t": "sec"
     }
    ],
-   "heat": 84.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-25 21:20",
-   "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-     "t": "agg"
-    }
-   ],
-   "heat": 84.1
+   "heat": 63.4
   },
   {
    "cat": "stock",
@@ -489,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 83.0
+   "heat": 61.6
   },
   {
    "cat": "stock",
@@ -503,21 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.8
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-24 23:21",
-   "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 82.4
+   "heat": 61.4
   },
   {
    "cat": "stock",
@@ -531,7 +503,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.4
+   "heat": 61.0
   },
   {
    "cat": "stock",
@@ -545,21 +517,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.1
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-24 16:05",
-   "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) - Nasdaq",
-   "summary": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) &nbsp;&nbsp; Nasdaq",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHhZc0I1QXJaT2psRVFGd25XNEN0dXNvaW1HS3Y2ZmFwLUZ4d2pzek5vLTE2dTVqcnFSVEx0TEFETTltVkxDbVR1dHhNajhpbnE1ZGRKcGtoZ0Q0WEllYlBrZDBHbktNYmRBanNjaW85VGdwRC10dTdXOV9QSkV0Yl9tMExWd1g2ME1JcURwMFZtVUFvbGdmb29jck9Id1Jz?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 81.2
+   "heat": 60.7
   },
   {
    "cat": "stock",
@@ -573,7 +531,7 @@
      "t": "sec"
     }
    ],
-   "heat": 81.2
+   "heat": 60.0
   },
   {
    "cat": "stock",
@@ -587,7 +545,7 @@
      "t": "sec"
     }
    ],
-   "heat": 80.0
+   "heat": 60.0
   },
   {
    "cat": "stock",
@@ -601,7 +559,7 @@
      "t": "sec"
     }
    ],
-   "heat": 80.0
+   "heat": 60.0
   },
   {
    "cat": "stock",
@@ -615,7 +573,49 @@
      "t": "sec"
     }
    ],
-   "heat": 80.0
+   "heat": 60.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-23 01:22",
+   "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia, - The Economic",
+   "summary": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia, &nbsp;&nbsp; The Economic Times",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZHU4dEJVZF91X09iRWR3UkNVTE1Uc1JybWxpUGtoTFBnTmZsZlBnYVBmMzdKV3Q0R3gybm95M0E3TmxpS3JnZ09wWUxScjhTdlN0OUJpbVprNzJmWkVuVlhaTEZNb2dwaHhGbGhSbUFJcV93cFZYX2MzTlZmbnZxYWFkX084Uk1wLWhSTmNYenhSRW5LT3M2RWxiV2g1Y3FCRGUwVUFkdExHTDU3ZUhyT191UlhtS3BiYWZJNlE0aVI3eFVWSG5zUVlRZDlVSHAxV3l3a2xHZWNXUU84N1Rtd3VrMzk5bFZrdWdUelFHcU8tY1dZaGVucUVFYUxsbDhTdHRaSTcyVUt6RnBqYXNUUHB2WUJuSmVabFBCZU03XzU5MjNCQ2p5WnI3U25JUFpPVlN5T1dUOEJyMk5sUTdYX185ODZNbUZ6YURJR3hNT05aOEYwelY5ZU50djljeEVmQzVyUlZsSDlKeDktUjRCNmFwT2lmeFNLY25yNVN6TjdWb1ZLcFHSAYsDQVVfeXFMTXpCM1hsdUpialV1cElmTUdfSVRGTFpOYUNwTmtJOUZENjI2LWxpQzhtcXRRM3VwNnZRWHlwbi1FUmI2ODFoRFdBS3pCczUtZ1pTUFpkT1FwTGNVN182NFlLN1BCXzBZSUtaY1NZMXhNWVFkemVjdUMzOFIxQ3U5Q2x6OGZid3dmcDBCUXktVzVUY3hZSHRTWTVHWS0tUE1oM196bVJFZGsyUVA3OXo3YmEtdFFkUmtXdmgxcUVCZ2ttTXVhQ3NKeVIxczJtblRoRGd1bWF1aW15QTIwSEp6OFdhTTFrTlNiODZtMFdBdjh5ZWRsTV8xX0xqdTZrTUcxV0gzenNTdVdkVEF1RlBEaU55UTJ2N1Y3UE1aTzJic3V1ZUROaDV6d1p3aGVVTWNOc0lDdlZJY25MYnNtcktVbWZCcUNQbG4wWXdNTUMwT3FHZnVsSGo0NU5xZjhlX3RBSTI4RDNGRWhLaUNCaXRXLW9UNUgyWGR6U2l2ODRjRWpteUk0WF8tdFp6b2s?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 60.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-22 18:35",
+   "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. - Nasdaq",
+   "summary": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. &nbsp;&nbsp; Nasdaq",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1dpLVFsdXByanFHdkpDOW9jQ3BGZnRYcVJSOUY3V1E0UnFUWkVaTENvaGJVRmVEVGR5V3ltaVAyWE9hVFhEQmsySUhlWHhzZzZwbFUwaG01ajdNZU1BbUFSX211QzlXcHprUDQ4QTdSRV9URVVzcWhKeVRXek45elNxWWp1cEQ5dW1uTFhPZmxWNmZKOGtXcThSS3Y5UQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 60.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-20 20:40",
+   "title": "Gas Prices Have Fallen 20% Since October. History Says Here’s What That Could Mean for Stocks in 2027. - Nasdaq",
+   "summary": "Gas Prices Have Fallen 20% Since October. History Says Here’s What That Could Mean for Stocks in 2027. &nbsp;&nbsp; Nasdaq",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQems2aXZuSEZXM2xlRWRkY0hlZmVlaFJBX2swS3p6Y3BES2RLVUlnLWw5MTc5OFdNVlpXXzBGQXNXTjM3c1ptdXQ3bE5hWTNXMUlsMlRJcmdfdzM2MG84X0F2OUNacEZLZ213MHdrSnFfaUhVS3puMHB5ck5LQkRVSHNORWpWNkozY2hEbzhWUjFXUDB6WTBDQWFxcmhWaVRlY2FxZHFjUUJLLXNCdlI2QWRB?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 60.0
   },
   {
    "cat": "global",
@@ -629,7 +629,7 @@
      "t": "sec"
     }
    ],
-   "heat": 34.7
+   "heat": 33.3
   },
   {
    "cat": "global",
@@ -643,21 +643,7 @@
      "t": "agg"
     }
    ],
-   "heat": 31.6
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-25 00:54",
-   "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226",
-     "t": "agg"
-    }
-   ],
-   "heat": 28.7
+   "heat": 30.2
   },
   {
    "cat": "global",
@@ -689,6 +675,20 @@
   },
   {
    "cat": "global",
+   "time": "2026-12-25 00:54",
+   "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226",
+     "t": "agg"
+    }
+   ],
+   "heat": 27.3
+  },
+  {
+   "cat": "global",
    "time": "2026-12-24 18:45",
    "title": "Gold’s Festive Surge: A Glimmer of Recovery in a Fragile Market",
    "summary": "",
@@ -699,7 +699,7 @@
      "t": "agg"
     }
    ],
-   "heat": 27.7
+   "heat": 26.2
   },
   {
    "cat": "global",
@@ -713,7 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 27.1
+   "heat": 26.0
   },
   {
    "cat": "global",
@@ -727,7 +727,7 @@
      "t": "agg"
     }
    ],
-   "heat": 15.8
+   "heat": 14.4
   },
   {
    "cat": "global",
@@ -741,7 +741,7 @@
      "t": "sec"
     }
    ],
-   "heat": 15.6
+   "heat": 14.2
   },
   {
    "cat": "global",
@@ -755,7 +755,7 @@
      "t": "sec"
     }
    ],
-   "heat": 15.5
+   "heat": 14.1
   },
   {
    "cat": "global",
@@ -769,35 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 13.2
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-25 11:34",
-   "title": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹",
-   "summary": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFNzQ0MUJLampIMjlPN0JLbDJSclBuV3RxMXBlV2czbUYyYndWSm9iMkJNVXNCNk5Dd0dISHc4TUNzdGhwbF9jWg?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 12.5
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-25 16:50",
-   "title": "Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/wall-street-is-betting-on-cheaper-oil-in-2027--somebody-had-better-tell-tehran-200694245",
-     "t": "agg"
-    }
-   ],
-   "heat": 11.3
+   "heat": 11.8
   },
   {
    "cat": "global",
@@ -811,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.2
+   "heat": 10.0
   },
   {
    "cat": "global",
@@ -828,6 +800,34 @@
    "heat": 10.0
   },
   {
+   "cat": "global",
+   "time": "2026-12-25 16:50",
+   "title": "Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/wall-street-is-betting-on-cheaper-oil-in-2027--somebody-had-better-tell-tehran-200694245",
+     "t": "agg"
+    }
+   ],
+   "heat": 9.9
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-22 21:47",
+   "title": "Trading the S&P 500 - Forex.com",
+   "summary": "Trading the S&P 500 &nbsp;&nbsp; Forex.com",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZ1ZZLTM5Y3l2N3RNNEZTMzRGTVFQVXJFRkZPc3VmNWk4dkx0ZEZyVzZMU09MQXBJU3Z5U1RROVYwUGtSa3E0NE1ueUZQNzBHb0VOYUNwZUhZMS1sb0FSYUU2TDJvWkpIX2FKRg?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 8.0
+  },
+  {
    "cat": "crypto",
    "time": "2026-12-24 20:24",
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -839,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 93.9
+   "heat": 92.5
   },
   {
    "cat": "crypto",
@@ -853,21 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 82.1
-  },
-  {
-   "cat": "crypto",
-   "time": "2026-12-26 00:04",
-   "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-     "t": "agg"
-    }
-   ],
-   "heat": 80.5
+   "heat": 80.7
   },
   {
    "cat": "crypto",
@@ -895,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.9
+   "heat": 69.5
   },
   {
    "cat": "crypto",
@@ -909,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.5
+   "heat": 69.1
   },
   {
    "cat": "crypto",
@@ -923,7 +909,21 @@
      "t": "sec"
     }
    ],
-   "heat": 70.2
+   "heat": 68.8
+  },
+  {
+   "cat": "crypto",
+   "time": "2026-12-26 08:31",
+   "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+     "t": "agg"
+    }
+   ],
+   "heat": 68.5
   },
   {
    "cat": "crypto",
@@ -937,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 69.5
+   "heat": 68.1
   },
   {
    "cat": "crypto",
@@ -951,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 69.3
+   "heat": 67.9
   },
   {
    "cat": "crypto",
@@ -965,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 67.1
+   "heat": 65.7
   },
   {
    "cat": "crypto",
@@ -979,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.8
+   "heat": 65.4
   },
   {
    "cat": "crypto",
@@ -993,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 66.6
+   "heat": 65.2
   },
   {
    "cat": "crypto",
@@ -1039,17 +1039,17 @@
   },
   {
    "cat": "sector",
-   "time": "2026-12-24 14:56",
-   "title": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？",
-   "summary": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？ &nbsp;&nbsp; 财联社",
+   "time": "2026-12-25 22:34",
+   "title": "当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意",
+   "summary": "当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意 &nbsp;&nbsp; 财联社",
    "srcs": [
     {
      "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjYk94djZzNl91UUVqLXNDMF9tcUJVRF9pdk1SekNUTVdBTzk4TTJIdlRBcTEtUFlEN1BSWWJrTEZuQjdFUmk1UA?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ENV9uUENGTE9WaVk0RlNWZ3ZOMW9tOUxReGFjUjNhWmxNRWpLRWdlZ0JYZmpla1lLbTQ3Ym9SWk9ST1l1Wmh1OQ?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 241.0
+   "heat": 236.9
   }
  ]
 }
