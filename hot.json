@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 20:25",
+ "updated": "2026-12-28 03:20",
  "items": [
   {
    "cat": "sector",
@@ -13,21 +13,7 @@
      "t": "sec"
     }
    ],
-   "heat": 263.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-26 20:37",
-   "title": "Russia Renews Ukraine Attacks, China Warns of Chip Bill 'Chaos'",
-   "summary": "Source: Bloomberg, 5:22",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-26/russia-renews-ukraine-attacks-china-warns-of-chip-bill-chaos",
-     "t": "sec"
-    }
-   ],
-   "heat": 260.0
+   "heat": 242.3
   },
   {
    "cat": "sector",
@@ -41,21 +27,21 @@
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-25 04:07",
-   "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
-   "summary": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% &nbsp;&nbsp; Coinpaper",
+   "time": "2026-12-23 23:42",
+   "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
+   "summary": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
   },
   {
    "cat": "sector",
@@ -69,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
   },
   {
    "cat": "sector",
@@ -83,21 +69,35 @@
      "t": "sec"
     }
    ],
-   "heat": 256.0
+   "heat": 236.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-27 17:31",
-   "title": "China Completes Its US Trade-Barrier Investigations",
-   "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+   "time": "2026-12-27 22:52",
+   "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+   "summary": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ …",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
      "t": "sec"
     }
    ],
-   "heat": 255.5
+   "heat": 231.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-27 21:42",
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 231.1
   },
   {
    "cat": "sector",
@@ -111,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.3
+   "heat": 230.2
   },
   {
    "cat": "sector",
@@ -125,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.2
+   "heat": 230.1
   },
   {
    "cat": "sector",
@@ -139,7 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 255.1
+   "heat": 230.0
   }
  ]
 }
