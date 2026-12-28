@@ -1,33 +1,61 @@
 {
- "updated": "2026-12-28 08:27",
+ "updated": "2026-12-28 18:40",
  "items": [
   {
    "cat": "sector",
-   "time": "2026-12-27 17:13",
-   "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-   "summary": "The race to be the leader in the next-generation memory chips just got more intense.",
+   "time": "2026-12-28 10:29",
+   "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+   "summary": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvi…",
    "srcs": [
     {
      "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
      "t": "sec"
     }
    ],
-   "heat": 273.5
+   "heat": 322.6
   },
   {
    "cat": "sector",
-   "time": "2026-12-27 23:42",
-   "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
-   "summary": "",
+   "time": "2026-12-28 17:37",
+   "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+   "summary": "US equity futures fell after President Donald Trump said he won’t block new legislation that curbs China’s access to AI chips and on news that the US launched an airstrike on milit…",
    "srcs": [
     {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-     "t": "agg"
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+     "t": "sec"
     }
    ],
-   "heat": 272.5
+   "heat": 319.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-28 14:44",
+   "title": "Trump Won't Block AI Chip Curbs, Singapore Charges Megaspeed",
+   "summary": "Source: Bloomberg, 5:40",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-28/trump-won-t-block-ai-chip-curbs-singapore-charges-megaspeed",
+     "t": "sec"
+    }
+   ],
+   "heat": 319.3
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-28 11:49",
+   "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
+   "summary": "Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings in the year’s final trading week, capping a blowout ye…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+     "t": "sec"
+    }
+   ],
+   "heat": 318.9
   },
   {
    "cat": "sector",
@@ -41,49 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 268.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-25 04:07",
-   "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
-   "summary": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% &nbsp;&nbsp; Coinpaper",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 268.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-24 14:41",
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 268.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-23 23:42",
-   "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
-   "summary": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVAtZlBXZlZTcnVoa3JpckRmSXRiRjdyN2pxWEp3eWhUR1RnTTBhSmtqZVVCQjE5UWl1UWlEejh0dlpsdW9fS1ZvNk05YXFoekg4VXFxbWRoVHl4cl9VWFYzaG1SNGtGM3VfNEdfbnFDdkdvYzV5NHFfR1NfdkZzSy1yVU5CZHBEbUd0VE51VnE5N0tIQkZ6VjhFV29zLTYxRHNYdVBLeW9hQjVFamxpMHE2ZHNOelBzeXhPVUVBaw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 268.0
+   "heat": 312.0
   },
   {
    "cat": "sector",
@@ -97,49 +83,63 @@
      "t": "sec"
     }
    ],
-   "heat": 268.0
+   "heat": 312.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-28 07:05",
-   "title": "Latest Oil Market News and Analysis for Dec. 28",
-   "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as ta…",
+   "time": "2026-12-28 17:37",
+   "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+   "summary": "Singapore has brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
    "srcs": [
     {
      "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
      "t": "sec"
     }
    ],
-   "heat": 247.8
+   "heat": 291.8
   },
   {
    "cat": "sector",
-   "time": "2026-12-28 07:00",
-   "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
-   "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the rul…",
+   "time": "2026-12-28 18:33",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
      "t": "sec"
     }
    ],
-   "heat": 247.8
+   "heat": 276.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-28 06:59",
-   "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
-   "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+   "time": "2026-12-28 17:52",
+   "title": "Year in Review: AI’s Trillion-Dollar Boom Faces a Reality Check",
+   "summary": "Year in Review: AI’s Trillion-Dollar Boom Faces a Reality Check &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEE0eFJNWE91ZERPM3NfOUFQSVlabUxzcDdmanV6aDlyMW9jZW5hODBPWkxSSm9hQmEzMk9KZHc4OW9Kb3UwY3R6dEpOY0NoNjFmT0NtUkNmYUVZZXhyeXh2cHAtSEVqVmUzbVBzbnhSYVR3b09peFpoTk91eEFXenA4UmtSOG1FeUd4OWxLMmo1dHdCRGM5ZWl3cnV3LUdxRkRKQVJVNWlzVHlNQmg3VVlNaVhLNms?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 247.8
+   "heat": 275.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-28 16:56",
+   "title": "Equity Futures Fall, Dollar Gains as US Hits Cuba",
+   "summary": "US equity futures declined and the dollar gained after the US launched a \"precision strike\" against Cuba. Bloomberg's David Savage breaks down the situation. (Source: Bloomberg)",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 275.7
   }
  ]
 }
