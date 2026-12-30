@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-30 12:23",
+ "updated": "2026-12-30 21:28",
  "items": [
+  {
+   "cat": "sector",
+   "time": "2026-12-30 16:21",
+   "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+   "summary": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsu…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+     "t": "sec"
+    }
+   ],
+   "heat": 283.1
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-30 14:23",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 282.8
+  },
   {
    "cat": "sector",
    "time": "2026-12-30 12:03",
@@ -13,133 +41,105 @@
      "t": "sec"
     }
    ],
-   "heat": 287.9
+   "heat": 282.4
   },
   {
    "cat": "sector",
-   "time": "2026-12-30 11:03",
-   "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
-   "summary": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
-     "t": "sec"
-    }
-   ],
-   "heat": 287.8
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-29 18:06",
-   "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-   "summary": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan &nbsp;&nbsp; Caixin Global",
-   "srcs": [
-    {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 285.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-30 03:48",
-   "title": "Oracle borrowing up to $16 billion to buy OpenAI’s Jalapeño chips, the Information reports",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
-     "t": "agg"
-    }
-   ],
-   "heat": 284.6
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-30 03:36",
-   "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-     "t": "agg"
-    }
-   ],
-   "heat": 284.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-30 03:06",
-   "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
-     "t": "agg"
-    }
-   ],
-   "heat": 284.5
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-30 12:20",
-   "title": "Trump Touts Cuba Talks, Google AI Hack Raises Cyber Fears, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-30/trump-touts-cuba-talks-google-ai-hack-raises-cyber-fears-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 284.0
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-30 12:09",
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "time": "2026-12-30 21:15",
+   "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+   "summary": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
    "srcs": [
     {
      "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "u": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
      "t": "sec"
     }
    ],
-   "heat": 284.0
+   "heat": 280.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-30 11:40",
-   "title": "Trump Upbeat on Cuba Talks, Google AI Hack Stokes Fears, More",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-30 21:12",
+   "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+   "summary": "Two LNG tankers have altered course away from Florida Straits, a major conduit for American LNG exports, and are heading into the Yucatan Channel following US strikes on Cuba. Elle…",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-30/trump-upbeat-on-cuba-talks-google-ai-hack-stokes-fears-more",
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
      "t": "sec"
     }
    ],
-   "heat": 283.9
+   "heat": 280.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-30 10:40",
-   "title": "Trump Praises Rubio's Cuba Talks, AI CEOs to Testify, More",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2026-12-30 21:12",
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-30/trump-praises-rubio-s-cuba-talks-ai-ceos-to-testify-more",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
      "t": "sec"
     }
    ],
-   "heat": 283.7
+   "heat": 280.0
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-30 21:03",
+   "title": "Tech Faces ‘Rocky Ride’ Ahead in DC, Says Cleo Capital’s Kunst",
+   "summary": "Sarah Kunst, founder and general partner at Cleo Capital, explains why she sees tech’s navigation of Washington, DC, as the biggest story to watch in the industry in the year ahead…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-30/tech-faces-rocky-ride-in-dc-says-cleo-capital-s-kunst-video",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.9
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-30 20:02",
+   "title": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
+   "summary": "The neocloud rode a roller coaster in 2026 as faith in demand for AI climbed and dived",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-30 20:01",
+   "title": "Private Capital Players Await the Quake after Tremors in 2026",
+   "summary": "Lenders, investors braced for the default dam to break",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/newsletters/2026-12-30/private-capital-players-await-the-quake-after-tremors-in-2026",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.8
+  },
+  {
+   "cat": "sector",
+   "time": "2026-12-30 19:21",
+   "title": "Google AI Hack Stokes Fears, Trump Hints at Cuba-Iran Link, More",
+   "summary": "Source: Bloomberg, 6:35",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2026-12-30/google-ai-hack-stokes-fears-trump-hints-at-cuba-iran-link-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 279.6
   }
  ]
 }
