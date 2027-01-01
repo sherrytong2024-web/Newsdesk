@@ -1,33 +1,61 @@
 {
- "updated": "2027-01-01 09:45",
+ "updated": "2027-01-01 18:30",
  "items": [
   {
    "cat": "macro",
-   "time": "2026-12-31 03:43",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "time": "2027-01-01 13:12",
+   "title": "New York Rings In 2027, US to Raise Canada Auto Tariffs, More",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/new-york-rings-in-2027-us-to-raise-canada-auto-tariffs-more",
      "t": "sec"
     }
    ],
-   "heat": 63.0
+   "heat": 63.1
   },
   {
    "cat": "macro",
-   "time": "2026-12-31 08:23",
-   "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
-   "summary": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost thr…",
+   "time": "2027-01-01 12:03",
+   "title": "US to Hike Canada Auto Tariffs, Trump: No Imminent Iran Action",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-hike-canada-auto-tariffs-trump-no-imminent-iran-action",
      "t": "sec"
     }
    ],
-   "heat": 55.8
+   "heat": 62.9
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 11:07",
+   "title": "US to Boost Canada Auto Tariffs, Trump: Nothing Imminent on Iran",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-boost-canada-auto-tariffs-trump-nothing-imminent-on-iran",
+     "t": "sec"
+    }
+   ],
+   "heat": 62.8
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 09:50",
+   "title": "US to Boost Canada Auto Tariffs, Stocks Slide to End 2026, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-boost-canada-auto-tariffs-stocks-slide-to-end-2026-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 62.6
   },
   {
    "cat": "macro",
@@ -41,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.8
+   "heat": 62.4
   },
   {
    "cat": "macro",
@@ -55,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.7
+   "heat": 62.3
   },
   {
    "cat": "macro",
@@ -69,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 51.6
+   "heat": 62.1
   },
   {
    "cat": "macro",
@@ -83,7 +111,21 @@
      "t": "sec"
     }
    ],
-   "heat": 51.6
+   "heat": 62.1
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 17:29",
+   "title": "Copper’s Tariff Rally: The Charts Knew Before the News",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513",
+     "t": "agg"
+    }
+   ],
+   "heat": 61.8
   },
   {
    "cat": "macro",
@@ -97,25 +139,11 @@
      "t": "sec"
     }
    ],
-   "heat": 50.9
+   "heat": 61.5
   },
   {
    "cat": "macro",
-   "time": "2027-01-01 03:05",
-   "title": "Oil Jumps on Risk of Iran Strike, Trump's Copper Tariff, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-31/oil-jumps-on-risk-of-iran-strike-trump-s-copper-tariff-more-mybxpbvp",
-     "t": "sec"
-    }
-   ],
-   "heat": 50.9
-  },
-  {
-   "cat": "macro",
-   "time": "2027-01-01 00:36",
+   "time": "2027-01-01 09:48",
    "title": "US raises tariff on Canadian autos, intensifying trade war",
    "summary": "",
    "srcs": [
@@ -125,21 +153,7 @@
      "t": "agg"
     }
    ],
-   "heat": 48.5
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-31 23:45",
-   "title": "Copper’s Tariff Rally: The Charts Knew Before the News",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513",
-     "t": "agg"
-    }
-   ],
-   "heat": 48.3
+   "heat": 60.5
   },
   {
    "cat": "macro",
@@ -153,7 +167,7 @@
      "t": "agg"
     }
    ],
-   "heat": 47.7
+   "heat": 58.2
   },
   {
    "cat": "macro",
@@ -167,7 +181,7 @@
      "t": "agg"
     }
    ],
-   "heat": 47.1
+   "heat": 57.6
   },
   {
    "cat": "macro",
@@ -181,35 +195,105 @@
      "t": "agg"
     }
    ],
-   "heat": 46.9
+   "heat": 57.4
   },
   {
-   "cat": "macro",
-   "time": "2026-12-31 00:27",
-   "title": "With Fed Minutes Due and a 5% Ten Year Yield, Which of 4 Holdings Feels It Most: SPDR S&P 500 ETF (NYSEARCA:SPY), Macy's",
-   "summary": "With Fed Minutes Due and a 5% Ten Year Yield, Which of 4 Holdings Feels It Most: SPDR S&P 500 ETF (NYSEARCA:SPY), Macy's (NYSE:M), World Acceptance (NASDAQ:WRLD) or SPDR S&P Homebu…",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOU2ttRW5LeHVLRGRrWmItdXc5THN4aUV5V0VGcl96eWdtWV82X3AyZDFWNEFlQ0JKM3REcGRHZWhXTEl0NkZHM0dIZmxiY1hWZUZYNWJuWF9MbGx6a043V2ZlSkRDVUgycXZ0VlliRjNrRDdZbmZGTWpIU2phU3QtMEN2Sm5od2E1WjZicXh6RzFDbVZtU3dFbVdoYlZNZ0tKQ09OUzBxUlp1ekgyVTBhMTFLR0FGX0I3RjNGaDBDb2stVzJncHlLX3BEYUpqd2s2YjFTclB0clE1VlhGS09BX2tLeW42NXcxWnhBUlZxVVc3MnlHSVpMWnl5STFibWhWS2wtbkpuUDJPZ21oeG9aZC1ra29XcUIzeW5uRFdIWkxiNDVKcnVZZHVncGg2aVJuXzJxZVRDWENUQld0cEFpaFlQRFZpdw?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 46.4
-  },
-  {
-   "cat": "macro",
-   "time": "2027-01-01 08:50",
-   "title": "California Says Yes to Trump’s Federal School Choice Program",
-   "summary": "California will participate in President Donald Trump’s new controversial school choice program as Gavin Newsom becomes the latest Democratic governor to opt his state into the ini…",
+   "cat": "sector",
+   "time": "2027-01-01 18:00",
+   "title": "2027 Wall Street Market Predictions: Big Take Podcast",
+   "summary": "It’s that time of year again. Wall Street firms release their outlooks on what they expect to happen in the new year. And markets editor Sam Potter sifts through dozens of these ou…",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/articles/2027-01-01/california-trump-federal-school-choice-program-education-freedom-tax-credit",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/2027-wall-street-market-predictions-big-take-podcast",
      "t": "sec"
     }
    ],
-   "heat": 39.8
+   "heat": 235.9
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 15:47",
+   "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+   "summary": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.5
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 14:15",
+   "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+   "summary": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.3
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 13:01",
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.1
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 12:35",
+   "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+   "summary": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real es…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.0
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 12:26",
+   "title": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
+   "summary": "Two high-profile brands owned by billionaire Solomon Lew’s Premier Investments Ltd, and Sigma Healthcare Ltd-owned pharmacy chain Chemist Warehouse, are among the latest Australian…",
+   "srcs": [
+    {
+     "n": "Bloomberg Tech",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets",
+     "t": "sec"
+    }
+   ],
+   "heat": 235.0
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-01 09:00",
+   "title": "CX Daily: Profits Remain Elusive Even as China’s Virtual Power Plants Surge",
+   "summary": "CX Daily: Profits Remain Elusive Even as China’s Virtual Power Plants Surge &nbsp;&nbsp; Caixin Global",
+   "srcs": [
+    {
+     "n": "财新(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkNSbEFQZVdGdlFtQUR3SkNuVVdsZUJyZklteUljOFJuV2ExNmprWVhXYV9Sd0QxZnlRaEM4ejJUYkx3QXhCdlUweHFNUTgybm5nWUowREU5QzdUUk83bDdOUUZ1b29pQTJ4bS1LMTBsVERlV19OQzRpQldkTVRoWVVrMDhYV0NrMU9iR0ZKQkFrQWpERUZRTG1EaTZQUjhlZWlnNmtrY3dVajJiZ21CVHNUWnNMbEctRkV3WDhNcmxEZTYzVFhR?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 234.4
   },
   {
    "cat": "sector",
@@ -223,35 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 247.5
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 05:13",
-   "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
-   "summary": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, …",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 247.2
-  },
-  {
-   "cat": "sector",
-   "time": "2026-12-25 20:25",
-   "title": "20:25:03【小摩：AI算力订单格局分化 算力供应链走向多元竞争】",
-   "summary": "20:25:03【小摩：AI算力订单格局分化 算力供应链走向多元竞争】 &nbsp;&nbsp; 财联社",
-   "srcs": [
-    {
-     "n": "财联社电报(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wSVpxOEpiUGliX2tXMVY0R3dlaWpvQW9OZTBOdldBMjVLT0RXRnhrcUtEcG5FRWNoWkRTNDFiRHBzcFJJMzF1Ng?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 244.0
+   "heat": 234.0
   },
   {
    "cat": "sector",
@@ -265,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.4
+   "heat": 234.0
   },
   {
    "cat": "sector",
@@ -279,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.4
+   "heat": 233.9
   },
   {
    "cat": "sector",
@@ -293,7 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.3
+   "heat": 233.9
   },
   {
    "cat": "sector",
@@ -307,21 +363,7 @@
      "t": "sec"
     }
    ],
-   "heat": 243.3
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 02:53",
-   "title": "Wall Street Forecasts S&P 500 Gains in 2027 - Peradaban.id",
-   "summary": "Wall Street Forecasts S&P 500 Gains in 2027 &nbsp;&nbsp; Peradaban.id",
-   "srcs": [
-    {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMVRrZUJYVzI5dEJQSWpEZGppelVhSUxtQUN2aGZfLVI0RlhOYThIbmZOSDVSTEdhaGdTSFN2akFHQlBPV1l0WTlSRUdZYjYwR2JwNHpDMGoxRWdnWVRHTTR0Wmc?oc=5",
-     "t": "sec"
-    }
-   ],
-   "heat": 242.9
+   "heat": 233.8
   },
   {
    "cat": "sector",
@@ -335,63 +377,35 @@
      "t": "sec"
     }
    ],
-   "heat": 242.7
+   "heat": 233.2
   },
   {
-   "cat": "sector",
-   "time": "2027-01-01 01:37",
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "cat": "stock",
+   "time": "2027-01-01 17:42",
+   "title": "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall - Coinpaper",
+   "summary": "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall &nbsp;&nbsp; Coinpaper",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDNfLWpXaTVQb3pKUmk3WG1PVThKUWc1WGJDZ1VWQnJZeGZ4bFdGSkxyUVA0QU01dW96X0RzekRNNmFsbG44aC0xWmJCM3NWS3Z0Nnd3Vy1fdC1qeF95cEtZcXVETVhwZVFOaTNoemNTOHhqWDZsbHhNSUJLcERraVlFOVJKaVBNX1hsV3BTOGpweG5WbWl0Ukw1QlVSb2JlTkFjYTdn?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 242.6
+   "heat": 111.9
   },
   {
-   "cat": "sector",
-   "time": "2027-01-01 01:13",
-   "title": "Country Garden Halts Offshore Debt Payments a Year After Restructuring",
-   "summary": "Country Garden Halts Offshore Debt Payments a Year After Restructuring &nbsp;&nbsp; Caixin Global",
+   "cat": "stock",
+   "time": "2027-01-01 13:42",
+   "title": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year ",
+   "summary": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year &nbsp;&nbsp; Livemint",
    "srcs": [
     {
-     "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMklvVl9CZkRfZ20zSFZkdVNvcGlUdFR1b1lXdzEwOG9vUHIteHo0SzhKTlBMSTJqcjRxalJoYTJETU5fQzB5TXlxX0o2ZnptMTFLdGtxNmZHNGJ0ZXpFN283aXhKY2pnYXJtXzNwR0RLOVdTN3ZGSWRCa2lNai14V0VOd0lqSHA5RWF6MkFYQ0JfQ1g0Y0ZVWVBIRXhOdEY5UGhacDZVV2VwQW44b09pSG9BNUllT1RPZ05YRm8wOUpYakE?oc=5",
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHNTWTFEWktZaS1XNWsxY1I0bU81U2tyT251TkN6UHhoLXBUeWJNd203RWZpcS1XQTJjYmx3RFBDVFl2cUdXa280MkNrU3FXdENHMXJfUjBfVlEtODE2YnVKU3o2SFFmSm0tQWE0MkZOYTJpZ1AyLTZYc0xnSU5hZm5Qclh5OUtLVmNITnZCcnlUdVA1a0t4ZlEtYUZSOHhEU3RuaV81Tk1MTlFobHFRdTYyeVRBSF9sSlViVzBRUdIBxAFBVV95cUxQdFljZUNXaUJVRlRhZkdQQkxGWEdrREZzdWRadVdlZDhza29KYXRuMHVUbGxkTlFPMGU0NEJPUEFCYmQ1cVplenJaMHR1MENsVHliSVQtYTExZ1I3czktNUZTaW1qcWxFQi1zbWpQblVtN3FhTk9jWHRDYUdtSnNLS04xOTJCXzdwcXBkTHJjR2VncmJDNUs5SG14Q2NxT0Q5bnExNE84aE55QS1sa1JyNFdkTjlSQVVYYzRKOXR4NHl0R3Nt?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 242.6
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 01:03",
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 242.5
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 00:20",
-   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-   "srcs": [
-    {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-     "t": "sec"
-    }
-   ],
-   "heat": 242.4
+   "heat": 111.2
   },
   {
    "cat": "stock",
@@ -405,7 +419,7 @@
      "t": "sec"
     }
    ],
-   "heat": 127.5
+   "heat": 110.1
   },
   {
    "cat": "stock",
@@ -419,7 +433,7 @@
      "t": "sec"
     }
    ],
-   "heat": 127.3
+   "heat": 109.9
   },
   {
    "cat": "stock",
@@ -433,35 +447,7 @@
      "t": "sec"
     }
    ],
-   "heat": 127.3
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 05:11",
-   "title": "Stocks Close Lower, Worst Final Trading Day Since 1996, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-31/stocks-close-lower-worst-final-trading-day-since-1996-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 127.2
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 04:34",
-   "title": "Stock Movers: Nike, Am. Airlines Sink, Moderna Soars (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-31/stock-movers-nike-am-airlines-sink-moderna-soars-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 127.1
+   "heat": 109.9
   },
   {
    "cat": "stock",
@@ -475,21 +461,7 @@
      "t": "sec"
     }
    ],
-   "heat": 127.0
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 03:13",
-   "title": "Stock Movers: Copper, Anthropic, Micron (Podcast)",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-31/stock-movers-copper-anthropic-micron-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 126.9
+   "heat": 109.5
   },
   {
    "cat": "stock",
@@ -503,7 +475,7 @@
      "t": "sec"
     }
    ],
-   "heat": 126.8
+   "heat": 109.4
   },
   {
    "cat": "stock",
@@ -517,7 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 126.8
+   "heat": 109.3
   },
   {
    "cat": "stock",
@@ -531,7 +503,7 @@
      "t": "sec"
     }
    ],
-   "heat": 126.5
+   "heat": 109.1
   },
   {
    "cat": "stock",
@@ -545,7 +517,7 @@
      "t": "sec"
     }
    ],
-   "heat": 126.4
+   "heat": 108.9
   },
   {
    "cat": "stock",
@@ -559,7 +531,7 @@
      "t": "sec"
     }
    ],
-   "heat": 126.3
+   "heat": 108.9
   },
   {
    "cat": "stock",
@@ -573,7 +545,7 @@
      "t": "sec"
     }
    ],
-   "heat": 125.9
+   "heat": 108.4
   },
   {
    "cat": "stock",
@@ -587,7 +559,21 @@
      "t": "sec"
     }
    ],
-   "heat": 125.5
+   "heat": 108.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-28 19:00",
+   "title": "US Stocks Rode an Earnings Boom in 2026. What’s Next? - Morningstar",
+   "summary": "US Stocks Rode an Earnings Boom in 2026. What’s Next? &nbsp;&nbsp; Morningstar",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 108.0
   },
   {
    "cat": "stock",
@@ -601,7 +587,7 @@
      "t": "sec"
     }
    ],
-   "heat": 124.7
+   "heat": 107.2
   },
   {
    "cat": "global",
@@ -615,21 +601,21 @@
      "t": "agg"
     }
    ],
-   "heat": 56.2
+   "heat": 54.8
   },
   {
    "cat": "global",
-   "time": "2027-01-01 04:07",
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "time": "2027-01-01 18:06",
+   "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+   "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more r…",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
      "t": "sec"
     }
    ],
-   "heat": 39.1
+   "heat": 35.9
   },
   {
    "cat": "global",
@@ -643,7 +629,21 @@
      "t": "agg"
     }
    ],
-   "heat": 35.4
+   "heat": 34.0
+  },
+  {
+   "cat": "global",
+   "time": "2027-01-01 17:40",
+   "title": "2027 Metals Outlook: Gold Buys Time, Copper Buys Capacity",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/2027-metals-outlook-gold-buys-time-copper-buys-capacity-200694519",
+     "t": "agg"
+    }
+   ],
+   "heat": 33.9
   },
   {
    "cat": "global",
@@ -657,21 +657,35 @@
      "t": "sec"
     }
    ],
-   "heat": 35.3
+   "heat": 33.9
   },
   {
    "cat": "global",
-   "time": "2027-01-01 04:02",
-   "title": "Fear of Iran Strike Moves Oil Higher, Trump Bans Chinese Autos",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2027-01-01 04:07",
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2026-12-31/fear-of-iran-strike-moves-oil-higher-trump-bans-chinese-autos",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
      "t": "sec"
     }
    ],
-   "heat": 35.0
+   "heat": 33.6
+  },
+  {
+   "cat": "global",
+   "time": "2027-01-01 15:43",
+   "title": "Gold’s Year-End Close Points to Deepening Bearish Momentum",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/golds-yearend-close-points-to-deepening-bearish-momentum-200694521",
+     "t": "agg"
+    }
+   ],
+   "heat": 33.5
   },
   {
    "cat": "global",
@@ -685,7 +699,7 @@
      "t": "sec"
     }
    ],
-   "heat": 34.3
+   "heat": 32.8
   },
   {
    "cat": "global",
@@ -699,21 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 32.6
-  },
-  {
-   "cat": "global",
-   "time": "2027-01-01 01:08",
-   "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
-     "t": "agg"
-    }
-   ],
-   "heat": 32.6
+   "heat": 31.2
   },
   {
    "cat": "global",
@@ -727,7 +727,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.5
+   "heat": 30.1
   },
   {
    "cat": "global",
@@ -741,21 +741,7 @@
      "t": "sec"
     }
    ],
-   "heat": 31.4
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-31 15:06",
-   "title": "Gold Needs a 57% Rally to Revisit Its January High",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/gold-needs-a-57-rally-to-revisit-its-january-high-200694485",
-     "t": "agg"
-    }
-   ],
-   "heat": 30.9
+   "heat": 30.0
   },
   {
    "cat": "global",
@@ -769,7 +755,7 @@
      "t": "agg"
     }
    ],
-   "heat": 30.8
+   "heat": 29.4
   },
   {
    "cat": "global",
@@ -797,7 +783,7 @@
      "t": "agg"
     }
    ],
-   "heat": 15.5
+   "heat": 14.0
   },
   {
    "cat": "global",
@@ -811,7 +797,7 @@
      "t": "agg"
     }
    ],
-   "heat": 11.7
+   "heat": 10.2
   },
   {
    "cat": "crypto",
@@ -825,7 +811,7 @@
      "t": "sec"
     }
    ],
-   "heat": 70.1
+   "heat": 68.6
   },
   {
    "cat": "crypto",
@@ -853,7 +839,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.6
+   "heat": 57.2
   },
   {
    "cat": "crypto",
@@ -867,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 57.4
+   "heat": 56.0
   },
   {
    "cat": "crypto",
@@ -881,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 57.1
+   "heat": 55.7
   },
   {
    "cat": "crypto",
@@ -895,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.6
+   "heat": 55.1
   },
   {
    "cat": "crypto",
@@ -909,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 56.1
+   "heat": 54.6
   },
   {
    "cat": "crypto",
@@ -923,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.5
+   "heat": 54.0
   },
   {
    "cat": "crypto",
@@ -937,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.5
+   "heat": 54.0
   },
   {
    "cat": "crypto",
@@ -951,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.5
+   "heat": 54.0
   },
   {
    "cat": "crypto",
@@ -965,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.2
+   "heat": 52.7
   },
   {
    "cat": "crypto",
@@ -979,7 +965,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.1
+   "heat": 52.7
   },
   {
    "cat": "crypto",
@@ -993,7 +979,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.0
+   "heat": 52.6
   },
   {
    "cat": "crypto",
@@ -1007,7 +993,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.6
+   "heat": 26.2
   },
   {
    "cat": "crypto",
@@ -1021,7 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 26.7
+   "heat": 25.2
   },
   {
    "cat": "sector",
@@ -1035,21 +1021,35 @@
      "t": "sec"
     }
    ],
-   "heat": 240.0
+   "heat": 232.0
   },
   {
    "cat": "sector",
-   "time": "2026-12-31 17:38",
-   "title": "Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds",
-   "summary": "Analysis: China Looks to Domestic Demand as Export Engine Faces Headwinds &nbsp;&nbsp; Caixin Global",
+   "time": "2027-01-01 01:13",
+   "title": "Country Garden Halts Offshore Debt Payments a Year After Restructuring",
+   "summary": "Country Garden Halts Offshore Debt Payments a Year After Restructuring &nbsp;&nbsp; Caixin Global",
    "srcs": [
     {
      "n": "财新(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ3plcmI1UXpKOFVEcGRuZ0U1WFFmSFNJNjVtTmhjdlhsMkdXZTh6VUg5V2gyWC12YWZEN2loWm54S2R3ZG1zXzVsWEVxQ01IZWJZd1NDSWpqcFhMU0VzY0hoR0J4ZHVRd1paY01McFdKMkRTTGViVWpsRGpZeEp3d1Qxd0ZoT29tUFUtNjBfbmpRSnNtNC04NzV1dkI0SUh1X0Jxa0RZdWdOa0dUU3A1SEN5TXdxbE1YbzRrdEE3ZkE5bzNwd1E?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMklvVl9CZkRfZ20zSFZkdVNvcGlUdFR1b1lXdzEwOG9vUHIteHo0SzhKTlBMSTJqcjRxalJoYTJETU5fQzB5TXlxX0o2ZnptMTFLdGtxNmZHNGJ0ZXpFN283aXhKY2pnYXJtXzNwR0RLOVdTN3ZGSWRCa2lNai14V0VOd0lqSHA5RWF6MkFYQ0JfQ1g0Y0ZVWVBIRXhOdEY5UGhacDZVV2VwQW44b09pSG9BNUllT1RPZ05YRm8wOUpYakE?oc=5",
      "t": "sec"
     }
    ],
-   "heat": 241.3
+   "heat": 233.1
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 08:52",
+   "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+     "t": "agg"
+    }
+   ],
+   "heat": 36.4
   }
  ]
 }
