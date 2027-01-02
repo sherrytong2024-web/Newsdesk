@@ -1,75 +1,47 @@
 {
- "updated": "2027-01-02 03:16",
+ "updated": "2027-01-02 09:46",
  "items": [
   {
    "cat": "macro",
-   "time": "2027-01-02 01:03",
+   "time": "2027-01-02 04:04",
    "title": "Trump: Nothing Imminent on Iran, Trump Boosts Tariffs, More",
    "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
      "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/trump-nothing-imminent-on-iran-trump-boosts-tariffs-more",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/trump-nothing-imminent-on-iran-trump-boosts-tariffs-more-mydf878b",
      "t": "sec"
     }
    ],
-   "heat": 51.6
+   "heat": 39.0
   },
   {
    "cat": "macro",
-   "time": "2027-01-01 13:12",
-   "title": "New York Rings In 2027, US to Raise Canada Auto Tariffs, More",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2027-01-02 09:45",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/new-york-rings-in-2027-us-to-raise-canada-auto-tariffs-more",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
      "t": "sec"
     }
    ],
-   "heat": 49.7
+   "heat": 36.0
   },
   {
    "cat": "macro",
-   "time": "2027-01-01 12:03",
-   "title": "US to Hike Canada Auto Tariffs, Trump: No Imminent Iran Action",
-   "summary": "Source: Bloomberg, 0:00",
+   "time": "2027-01-01 19:11",
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-hike-canada-auto-tariffs-trump-no-imminent-iran-action",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+     "t": "agg"
     }
    ],
-   "heat": 49.5
-  },
-  {
-   "cat": "macro",
-   "time": "2027-01-01 11:07",
-   "title": "US to Boost Canada Auto Tariffs, Trump: Nothing Imminent on Iran",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-boost-canada-auto-tariffs-trump-nothing-imminent-on-iran",
-     "t": "sec"
-    }
-   ],
-   "heat": 49.3
-  },
-  {
-   "cat": "macro",
-   "time": "2027-01-01 09:50",
-   "title": "US to Boost Canada Auto Tariffs, Stocks Slide to End 2026, More",
-   "summary": "Source: Bloomberg, 0:00",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/us-to-boost-canada-auto-tariffs-stocks-slide-to-end-2026-more",
-     "t": "sec"
-    }
-   ],
-   "heat": 49.1
+   "heat": 35.6
   },
   {
    "cat": "macro",
@@ -83,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 48.7
+   "heat": 35.6
   },
   {
    "cat": "macro",
@@ -97,63 +69,21 @@
      "t": "agg"
     }
    ],
-   "heat": 48.4
+   "heat": 35.3
   },
   {
    "cat": "macro",
-   "time": "2027-01-01 03:21",
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "time": "2027-01-02 05:01",
+   "title": "Trump Weighs Iran Strikes, Congress Briefed on Cuba, More",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/trump-weighs-iran-strikes-congress-briefed-on-cuba-more",
      "t": "sec"
     }
    ],
-   "heat": 48.0
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-31 19:51",
-   "title": "US Copper Tariffs Deepen Global Supply Divide",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/us-copper-tariffs-deepen-global-supply-divide-200694506",
-     "t": "agg"
-    }
-   ],
-   "heat": 44.8
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-31 16:23",
-   "title": "Copper Price Surge Masks the Real Economics of Trump’s 15% Tariff",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/copper-price-surge-masks-the-real-economics-of-trumps-15-tariff-200694496",
-     "t": "agg"
-    }
-   ],
-   "heat": 44.2
-  },
-  {
-   "cat": "macro",
-   "time": "2026-12-31 15:05",
-   "title": "Copper’s 15% Tariff Meets a US Stockpile Large Enough for a Year",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(商品)",
-     "u": "https://www.investing.com/analysis/coppers-15-tariff-meets-a-us-stockpile-large-enough-for-a-year-200694484",
-     "t": "agg"
-    }
-   ],
-   "heat": 44.0
+   "heat": 35.2
   },
   {
    "cat": "macro",
@@ -167,21 +97,63 @@
      "t": "sec"
     }
    ],
-   "heat": 40.0
+   "heat": 34.9
   },
   {
    "cat": "macro",
-   "time": "2027-01-01 22:00",
-   "title": "Stocks are a cushion, not a spending spree, Fed economist finds (SP500) - Seeking Alpha",
-   "summary": "Stocks are a cushion, not a spending spree, Fed economist finds (SP500) &nbsp;&nbsp; Seeking Alpha",
+   "time": "2027-01-01 03:21",
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
    "srcs": [
     {
-     "n": "S&P Global(Google聚合)",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmpiclE5RjZ2T2JWbV9WS0gycG5wc3NXQ0pHWThlbzBwa0cwWTRQWk9MUGN5SHlJdHZqdnF1cXhGMnFlVmhaWDBzMzBHblJuTXpnQmxrLWxlTmRmUVVUVjhUT09aR2dncFhNTUsyck5PVGQxMXRLY2pFYy1fTWNYTC0zckhJLXVlWmw1SHR1WGNSajNZMFpzWHRKaFJKa0VG?oc=5",
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
      "t": "sec"
     }
    ],
-   "heat": 39.1
+   "heat": 34.9
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 23:16",
+   "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+   "summary": "Multistrategy hedge fund giant D.E. Shaw &amp; Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts…",
+   "srcs": [
+    {
+     "n": "Bloomberg Markets",
+     "u": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+     "t": "sec"
+    }
+   ],
+   "heat": 34.2
+  },
+  {
+   "cat": "macro",
+   "time": "2027-01-01 22:47",
+   "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+     "t": "agg"
+    }
+   ],
+   "heat": 32.2
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-31 19:51",
+   "title": "US Copper Tariffs Deepen Global Supply Divide",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/us-copper-tariffs-deepen-global-supply-divide-200694506",
+     "t": "agg"
+    }
+   ],
+   "heat": 31.7
   },
   {
    "cat": "macro",
@@ -195,7 +167,35 @@
      "t": "agg"
     }
    ],
-   "heat": 36.6
+   "heat": 31.5
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-31 16:23",
+   "title": "Copper Price Surge Masks the Real Economics of Trump’s 15% Tariff",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/copper-price-surge-masks-the-real-economics-of-trumps-15-tariff-200694496",
+     "t": "agg"
+    }
+   ],
+   "heat": 31.1
+  },
+  {
+   "cat": "macro",
+   "time": "2026-12-31 15:05",
+   "title": "Copper’s 15% Tariff Meets a US Stockpile Large Enough for a Year",
+   "summary": "",
+   "srcs": [
+    {
+     "n": "Investing.com(商品)",
+     "u": "https://www.investing.com/analysis/coppers-15-tariff-meets-a-us-stockpile-large-enough-for-a-year-200694484",
+     "t": "agg"
+    }
+   ],
+   "heat": 30.9
   },
   {
    "cat": "macro",
@@ -209,21 +209,49 @@
      "t": "sec"
     }
    ],
-   "heat": 32.5
+   "heat": 28.0
   },
   {
    "cat": "sector",
-   "time": "2027-01-01 05:13",
-   "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
-   "summary": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, …",
+   "time": "2027-01-02 09:04",
+   "title": "US: Combat Operations Against Iran Ongoing, More",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-02/us-combat-operations-against-iran-ongoing-more",
      "t": "sec"
     }
    ],
-   "heat": 236.3
+   "heat": 227.9
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-02 08:03",
+   "title": "US, Israel Launch Strikes Against Iran, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-02/us-israel-launch-strikes-against-iran-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.7
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-02 07:05",
+   "title": "Axios: US, Israel Launch Fresh Air Strikes in Iran, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/axios-us-israel-launch-fresh-air-strikes-in-iran-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.6
   },
   {
    "cat": "sector",
@@ -237,7 +265,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -251,7 +279,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -265,7 +293,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -279,7 +307,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.1
+   "heat": 226.0
   },
   {
    "cat": "sector",
@@ -293,7 +321,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.8
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -307,7 +335,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.8
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -321,21 +349,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.7
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 18:00",
-   "title": "2027 Wall Street Market Predictions: Big Take Podcast",
-   "summary": "It’s that time of year again. Wall Street firms release their outlooks on what they expect to happen in the new year. And markets editor Sam Potter sifts through dozens of these ou…",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/2027-wall-street-market-predictions-big-take-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 234.5
+   "heat": 225.6
   },
   {
    "cat": "sector",
@@ -349,35 +363,21 @@
      "t": "sec"
     }
    ],
-   "heat": 234.5
+   "heat": 225.4
   },
   {
    "cat": "sector",
-   "time": "2027-01-01 15:47",
-   "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
-   "summary": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at…",
+   "time": "2027-01-02 01:18",
+   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+     "t": "agg"
     }
    ],
-   "heat": 234.1
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 14:15",
-   "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "summary": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-     "t": "sec"
-    }
-   ],
-   "heat": 233.8
+   "heat": 224.6
   },
   {
    "cat": "sector",
@@ -391,7 +391,7 @@
      "t": "sec"
     }
    ],
-   "heat": 233.6
+   "heat": 224.5
   },
   {
    "cat": "stock",
@@ -405,7 +405,7 @@
      "t": "sec"
     }
    ],
-   "heat": 106.4
+   "heat": 89.3
   },
   {
    "cat": "stock",
@@ -419,21 +419,21 @@
      "t": "sec"
     }
    ],
-   "heat": 105.7
+   "heat": 88.7
   },
   {
    "cat": "stock",
-   "time": "2027-01-01 07:00",
-   "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-   "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of O…",
+   "time": "2027-01-01 21:54",
+   "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+   "summary": "",
    "srcs": [
     {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-     "t": "sec"
+     "n": "Investing.com(综合)",
+     "u": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+     "t": "agg"
     }
    ],
-   "heat": 104.6
+   "heat": 88.0
   },
   {
    "cat": "stock",
@@ -447,63 +447,7 @@
      "t": "agg"
     }
    ],
-   "heat": 104.4
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 05:44",
-   "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-   "summary": "The “bear market in diversification” continues to live up to its name.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-     "t": "sec"
-    }
-   ],
-   "heat": 104.4
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 16:36",
-   "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-     "t": "agg"
-    }
-   ],
-   "heat": 104.2
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 15:55",
-   "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
-     "t": "agg"
-    }
-   ],
-   "heat": 104.1
-  },
-  {
-   "cat": "stock",
-   "time": "2027-01-01 15:07",
-   "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
-   "summary": "",
-   "srcs": [
-    {
-     "n": "Investing.com(综合)",
-     "u": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
-     "t": "agg"
-    }
-   ],
-   "heat": 104.0
+   "heat": 87.4
   },
   {
    "cat": "stock",
@@ -517,7 +461,21 @@
      "t": "sec"
     }
    ],
-   "heat": 104.0
+   "heat": 87.0
+  },
+  {
+   "cat": "stock",
+   "time": "2027-01-01 01:55",
+   "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for St",
+   "summary": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027 &nbsp;&nbsp; Eastern Progress",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaEE3OFg4dExKSEU1XzhuTF9BS1ZIYWRWeEdJdC14UEw5Q0VCX3VJMG85aGZncUNPWUNsUmhXc1NmUlFqeVhraUd5MjRSbGpZdDQ4M0VMMEliU2c0NkdySkJVRGdCSm1CbnpPU3hYNkJsT2h3YWl5aHhXNkRJaGZOd2pyTmR5YlA4Yzl5a3ZuTkpZQ2RVQmpsQW44alROcG1yeWhCOFZKMnRid1pHSlA1aUdjQmg3ZDVPRXlqWGtsNjJjc05PQWwxSmg5TUQ5LV9NZzAzcS12TjJ2R0hMSDZiamZGRl9FRThxNWtBT09ZTlBIbzBmTERISzEyNA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 86.7
   },
   {
    "cat": "stock",
@@ -531,7 +489,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.6
+   "heat": 86.5
   },
   {
    "cat": "stock",
@@ -545,21 +503,7 @@
      "t": "sec"
     }
    ],
-   "heat": 103.0
-  },
-  {
-   "cat": "stock",
-   "time": "2026-12-31 18:42",
-   "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
-   "summary": "An index of emerging-market stocks posted a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-     "t": "sec"
-    }
-   ],
-   "heat": 102.6
+   "heat": 85.9
   },
   {
    "cat": "stock",
@@ -573,7 +517,7 @@
      "t": "sec"
     }
    ],
-   "heat": 101.8
+   "heat": 84.7
   },
   {
    "cat": "stock",
@@ -587,7 +531,7 @@
      "t": "sec"
     }
    ],
-   "heat": 101.4
+   "heat": 84.3
   },
   {
    "cat": "stock",
@@ -601,7 +545,63 @@
      "t": "sec"
     }
    ],
-   "heat": 100.7
+   "heat": 84.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-31 05:05",
+   "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry - Bloomberg.com",
+   "summary": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry &nbsp;&nbsp; Bloomberg.com",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 84.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-30 12:51",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "srcs": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "t": "sec"
+    }
+   ],
+   "heat": 84.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-30 04:29",
+   "title": "Stock Market Sectors 101: A Guide to All 11 Sectors - US News Money",
+   "summary": "Stock Market Sectors 101: A Guide to All 11 Sectors &nbsp;&nbsp; US News Money",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlpDTW5LUFpnY25GdFZOUmxxbjg2ZzFoVlVaaU1idUdWZ01Ecnpjc0dURi0zWjBiUEp4QWozeDBHSGlOd3ZUYU53X0xBZEEwXzFkOGJYQl9xRlJWVklyX0trQ21kSzlHZmtoSklURVZBX1pEbThQYmRVaG45aE9VSTNpUFdheXVpWHF6Qk5FdGtHRkJoWkRQZjd3?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 84.0
+  },
+  {
+   "cat": "stock",
+   "time": "2026-12-30 01:53",
+   "title": "Will the stock market crash at last in 2027? - The Economist",
+   "summary": "Will the stock market crash at last in 2027? &nbsp;&nbsp; The Economist",
+   "srcs": [
+    {
+     "n": "S&P Global(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 84.0
   },
   {
    "cat": "global",
@@ -615,7 +615,7 @@
      "t": "agg"
     }
    ],
-   "heat": 53.3
+   "heat": 44.2
   },
   {
    "cat": "global",
@@ -629,7 +629,7 @@
      "t": "sec"
     }
    ],
-   "heat": 39.2
+   "heat": 38.1
   },
   {
    "cat": "global",
@@ -657,7 +657,7 @@
      "t": "agg"
     }
    ],
-   "heat": 36.4
+   "heat": 35.3
   },
   {
    "cat": "global",
@@ -671,7 +671,7 @@
      "t": "agg"
     }
    ],
-   "heat": 36.1
+   "heat": 35.0
   },
   {
    "cat": "global",
@@ -685,7 +685,7 @@
      "t": "agg"
     }
    ],
-   "heat": 33.7
+   "heat": 32.6
   },
   {
    "cat": "global",
@@ -713,7 +713,7 @@
      "t": "agg"
     }
    ],
-   "heat": 31.9
+   "heat": 30.8
   },
   {
    "cat": "global",
@@ -727,21 +727,7 @@
      "t": "sec"
     }
    ],
-   "heat": 30.5
-  },
-  {
-   "cat": "global",
-   "time": "2027-01-01 05:42",
-   "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-   "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-     "t": "sec"
-    }
-   ],
-   "heat": 28.4
+   "heat": 21.4
   },
   {
    "cat": "global",
@@ -755,7 +741,7 @@
      "t": "sec"
     }
    ],
-   "heat": 28.1
+   "heat": 19.1
   },
   {
    "cat": "global",
@@ -769,21 +755,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.4
-  },
-  {
-   "cat": "global",
-   "time": "2026-12-31 06:16",
-   "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
-   "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve…",
-   "srcs": [
-    {
-     "n": "Bloomberg Markets",
-     "u": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-     "t": "sec"
-    }
-   ],
-   "heat": 24.5
+   "heat": 18.3
   },
   {
    "cat": "global",
@@ -797,7 +769,7 @@
      "t": "agg"
     }
    ],
-   "heat": 12.6
+   "heat": 11.5
   },
   {
    "cat": "global",
@@ -814,6 +786,34 @@
    "heat": 10.0
   },
   {
+   "cat": "global",
+   "time": "2026-12-27 14:50",
+   "title": "07:51:11 财联社12月28日电，日本11月份零售额同比增长2.2%，预估为2.5%。",
+   "summary": "07:51:11 财联社12月28日电，日本11月份零售额同比增长2.2%，预估为2.5%。 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43RHNlOUtFVnRqSkMxVDhLN25nTHI3cmkzOXJvXzdPU1R3TF9Sa3VRVFhOQzRYaWQ3NmlKNU00U1ZfdFNOQl9oWQ?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 8.0
+  },
+  {
+   "cat": "global",
+   "time": "2026-12-27 03:33",
+   "title": "20:05:04【日本多地大雪致大量航班取消和列车停运】",
+   "summary": "20:05:04【日本多地大雪致大量航班取消和列车停运】 &nbsp;&nbsp; 财联社",
+   "srcs": [
+    {
+     "n": "财联社电报(Google聚合)",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaMVJtT05TWHVIbVA2ZHAzcE9ucWppMVYzbWIyOUp4SHEtQUdWZHBrQUsxbUdRSDRFblhhbHJkM2RuSE9XOGFESA?oc=5",
+     "t": "sec"
+    }
+   ],
+   "heat": 8.0
+  },
+  {
    "cat": "crypto",
    "time": "2027-01-01 21:31",
    "title": "Here’s what happened in crypto today",
@@ -825,7 +825,7 @@
      "t": "sec"
     }
    ],
-   "heat": 71.0
+   "heat": 70.0
   },
   {
    "cat": "crypto",
@@ -853,7 +853,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.5
+   "heat": 58.4
   },
   {
    "cat": "crypto",
@@ -867,7 +867,7 @@
      "t": "sec"
     }
    ],
-   "heat": 59.0
+   "heat": 58.0
   },
   {
    "cat": "crypto",
@@ -881,7 +881,7 @@
      "t": "sec"
     }
    ],
-   "heat": 58.8
+   "heat": 57.8
   },
   {
    "cat": "crypto",
@@ -895,7 +895,7 @@
      "t": "sec"
     }
    ],
-   "heat": 55.7
+   "heat": 54.6
   },
   {
    "cat": "crypto",
@@ -909,7 +909,7 @@
      "t": "sec"
     }
    ],
-   "heat": 54.5
+   "heat": 53.4
   },
   {
    "cat": "crypto",
@@ -923,7 +923,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.6
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -937,7 +937,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.5
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -951,7 +951,7 @@
      "t": "sec"
     }
    ],
-   "heat": 52.5
+   "heat": 52.0
   },
   {
    "cat": "crypto",
@@ -1007,7 +1007,7 @@
      "t": "sec"
     }
    ],
-   "heat": 27.7
+   "heat": 26.6
   },
   {
    "cat": "crypto",
@@ -1021,7 +1021,7 @@
      "t": "sec"
     }
    ],
-   "heat": 23.8
+   "heat": 22.7
   },
   {
    "cat": "sector",
@@ -1035,7 +1035,7 @@
      "t": "sec"
     }
    ],
-   "heat": 232.0
+   "heat": 224.0
   },
   {
    "cat": "sector",
@@ -1049,7 +1049,7 @@
      "t": "sec"
     }
    ],
-   "heat": 232.0
+   "heat": 224.0
   }
  ]
 }

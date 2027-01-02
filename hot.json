@@ -1,19 +1,47 @@
 {
- "updated": "2027-01-02 03:16",
+ "updated": "2027-01-02 09:46",
  "items": [
   {
    "cat": "sector",
-   "time": "2027-01-01 05:13",
-   "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
-   "summary": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, …",
+   "time": "2027-01-02 09:04",
+   "title": "US: Combat Operations Against Iran Ongoing, More",
+   "summary": "Source: Bloomberg, 0:00",
    "srcs": [
     {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-02/us-combat-operations-against-iran-ongoing-more",
      "t": "sec"
     }
    ],
-   "heat": 236.3
+   "heat": 227.9
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-02 08:03",
+   "title": "US, Israel Launch Strikes Against Iran, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-02/us-israel-launch-strikes-against-iran-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.7
+  },
+  {
+   "cat": "sector",
+   "time": "2027-01-02 07:05",
+   "title": "Axios: US, Israel Launch Fresh Air Strikes in Iran, More",
+   "summary": "Source: Bloomberg, 0:00",
+   "srcs": [
+    {
+     "n": "Bloomberg Business",
+     "u": "https://www.bloomberg.com/news/audio/2027-01-01/axios-us-israel-launch-fresh-air-strikes-in-iran-more",
+     "t": "sec"
+    }
+   ],
+   "heat": 227.6
   },
   {
    "cat": "sector",
@@ -27,7 +55,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -41,7 +69,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -55,7 +83,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.7
+   "heat": 226.6
   },
   {
    "cat": "sector",
@@ -69,7 +97,7 @@
      "t": "sec"
     }
    ],
-   "heat": 235.1
+   "heat": 226.0
   },
   {
    "cat": "sector",
@@ -83,7 +111,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.8
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -97,7 +125,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.8
+   "heat": 225.7
   },
   {
    "cat": "sector",
@@ -111,35 +139,7 @@
      "t": "sec"
     }
    ],
-   "heat": 234.7
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 18:00",
-   "title": "2027 Wall Street Market Predictions: Big Take Podcast",
-   "summary": "It’s that time of year again. Wall Street firms release their outlooks on what they expect to happen in the new year. And markets editor Sam Potter sifts through dozens of these ou…",
-   "srcs": [
-    {
-     "n": "Bloomberg Business",
-     "u": "https://www.bloomberg.com/news/audio/2027-01-01/2027-wall-street-market-predictions-big-take-podcast",
-     "t": "sec"
-    }
-   ],
-   "heat": 234.5
-  },
-  {
-   "cat": "sector",
-   "time": "2027-01-01 17:59",
-   "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
-   "summary": "Billionaire Gautam Adani outlined plans to offer artificial intelligence models and computing power as services, moving beyond data centers as part of five “generational bets” that…",
-   "srcs": [
-    {
-     "n": "Bloomberg Tech",
-     "u": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
-     "t": "sec"
-    }
-   ],
-   "heat": 234.5
+   "heat": 225.6
   }
  ]
 }
